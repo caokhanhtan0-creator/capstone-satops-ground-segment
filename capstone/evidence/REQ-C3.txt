@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 25 items / 22 deselected / 3 selected
+
+ground-network-twin/tests/test_twin.py::test_station_failure_mid_pass PASSED [ 33%]
+capstone/integration/test_run_capstone.py::test_e3_station_outage_svalbard PASSED [ 66%]
+capstone/integration/test_integration_review_r1.py::test_6_mid_pass_outage_keeps_partial_bytes PASSED [100%]
+
+======================= 3 passed, 22 deselected in 1.02s =======================

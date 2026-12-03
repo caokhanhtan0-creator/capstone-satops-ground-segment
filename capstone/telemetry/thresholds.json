@@ -1,0 +1,13 @@
+{
+  "provenance": "simulated_mission_placeholder_thresholds",
+  "note": "Drift = bus_temp_c at least drift_residual_degc above the normal value for the same orbit phase (orbit_baseline.json, built from normal-only seeds 21-28 by build_orbit_baseline.py) for drift_persist_steps rows in a row. The earlier 'keeps rising' window rule fired on the normal orbit warm-up (13 flags on normal_seed11) and was removed.",
+  "range_persistence_steps": 2,
+  "ground_crc_fail_window": 4,
+  "ground_crc_fail_min_bad": 2,
+  "corrupted_burst_min_bad": 3,
+  "orbit_baseline_file": "orbit_baseline.json",
+  "drift_residual_degc": 1.0,
+  "drift_persist_steps": 3,
+  "flatline_window": 6,
+  "uptime_stall_window": 4
+}

@@ -1,0 +1,13 @@
+split,mode,case,seed,fault_family,domain,true_onset_utc,first_flag_utc,latency_sec,first_reasons,triggered_by,detected,false_alarms,false_alarm_reasons,total_flags,data_type
+holdout,basic,holdout_301,301,ground_link_crc_drop,ground_chain,2026-11-27T02:42:00Z,2026-11-27T02:43:00Z,60,out_of_range:rssi_dbm,range_check,yes,0,,77,simulated
+holdout,basic,holdout_302,302,benign_mode_change,none,2026-11-27T02:44:00Z,,,,none,n/a (decoy),0,,0,simulated
+holdout,basic,holdout_303,303,corrupted_frame_burst,none,2026-11-27T01:08:00Z,,,,none,no,0,,0,simulated
+holdout,basic,holdout_304,304,battery_voltage_sag,spacecraft,2026-11-27T01:34:00Z,2026-11-27T01:35:00Z,60,out_of_range:batt_v,range_check,yes,0,,145,simulated
+holdout,basic,holdout_305,305,slow_drift,spacecraft,2026-11-27T01:46:00Z,2026-11-27T02:58:00Z,4320,out_of_range:bus_temp_c,range_check,yes,0,,62,simulated
+holdout,basic,holdout_306,306,flatline_or_counter_stall,none,2026-11-27T02:50:00Z,,,,none,no,0,,0,simulated
+holdout,basic,holdout_307,307,ground_link_crc_drop,ground_chain,2026-11-27T03:10:00Z,2026-11-27T03:11:00Z,60,out_of_range:rssi_dbm,range_check,yes,0,,49,simulated
+holdout,basic,holdout_308,308,benign_mode_change,none,2026-11-27T01:47:00Z,,,,none,n/a (decoy),0,,0,simulated
+holdout,basic,holdout_309,309,corrupted_frame_burst,none,2026-11-27T01:16:00Z,,,,none,no,0,,0,simulated
+holdout,basic,holdout_310,310,battery_voltage_sag,spacecraft,2026-11-27T01:17:00Z,2026-11-27T01:18:00Z,60,out_of_range:batt_v,range_check,yes,0,,162,simulated
+holdout,basic,holdout_311,311,slow_drift,spacecraft,2026-11-27T02:07:00Z,2026-11-27T03:14:00Z,4020,out_of_range:bus_temp_c,range_check,yes,0,,46,simulated
+holdout,basic,holdout_312,312,flatline_or_counter_stall,none,2026-11-27T01:37:00Z,,,,none,no,0,,0,simulated

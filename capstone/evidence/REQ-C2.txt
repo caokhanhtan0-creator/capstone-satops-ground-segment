@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 21 items / 16 deselected / 5 selected
+
+satops-pipeline/tests/test_step4_plan.py::test_stale_tle_gives_skipped PASSED [ 20%]
+capstone/integration/test_run_capstone.py::test_e2_stale_tle_49h_vs_47h PASSED [ 40%]
+capstone/integration/test_integration_review_r1.py::test_5_unknown_or_impossible_tle_age_fails_closed[nan] PASSED [ 60%]
+capstone/integration/test_integration_review_r1.py::test_5_unknown_or_impossible_tle_age_fails_closed[-5.0] PASSED [ 80%]
+capstone/integration/test_integration_review_r1.py::test_5_unknown_or_impossible_tle_age_fails_closed[inf] PASSED [100%]
+
+======================= 5 passed, 16 deselected in 1.12s =======================

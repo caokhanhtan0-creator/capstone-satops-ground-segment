@@ -1,0 +1,114 @@
+{
+  "dry_run": false,
+  "total_real_cases": 8,
+  "accepted": 0,
+  "rejected": 8,
+  "failed": 0,
+  "invented_numbers_total": 0,
+  "cases": [
+    {
+      "source_type": "real_beacon",
+      "incident_id": "REAL-BEACON-CELESTA-6357042",
+      "status": "rejected",
+      "request_id": "req_011ChNtPCQYhx3Zyr6uWWUas",
+      "usage": {
+        "input_tokens": 2419,
+        "output_tokens": 903
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_3_20261120T023210Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtPrV1VMfRA13J5QXrS",
+      "usage": {
+        "input_tokens": 2158,
+        "output_tokens": 1270
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_3_20261120T134201Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtQmdLnuNPp8oG76661",
+      "usage": {
+        "input_tokens": 2073,
+        "output_tokens": 951
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_3_20261121T020850Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtRUjNdxfN4bSzooM1r",
+      "usage": {
+        "input_tokens": 2158,
+        "output_tokens": 962
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_3_20261121T131901Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtSC8zp6eDaKbasf33z",
+      "usage": {
+        "input_tokens": 2158,
+        "output_tokens": 885
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_4_20261119T065204Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtSsiFsyL2fNfurB1Rk",
+      "usage": {
+        "input_tokens": 2123,
+        "output_tokens": 1037
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_4_20261119T191933Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtTfJf6HwinCb2pQe3G",
+      "usage": {
+        "input_tokens": 2158,
+        "output_tokens": 966
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    },
+    {
+      "source_type": "pipeline_sidecar",
+      "incident_id": "REAL-PASS-METEOR-M2_4_20261121T074828Z",
+      "status": "rejected",
+      "request_id": "req_011ChNtUQsXrAAZhogUHDQmz",
+      "usage": {
+        "input_tokens": 2158,
+        "output_tokens": 1042
+      },
+      "summary": null,
+      "hypotheses": null,
+      "unknowns": null
+    }
+  ]
+}

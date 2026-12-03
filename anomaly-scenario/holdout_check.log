@@ -1,0 +1,10 @@
+# python3.11 anomaly-scenario/holdout_check.py 60   (Python 3.11.13, unseeded: make_scenario.py uses secrets, so counts per family vary by run)
+
+family                 runs  detected  median latency (min)  runs w/ false alarms
+battery_degradation      13        13                    60                     0
+solar_attitude_fault      9         9                     1                     0
+stuck_on_load            16        16                     0                     0
+sensor_bias               8         8                     0                     0
+ground_chain_fault       14         0                     -                     0
+
+Total runs: 60, skipped: 0

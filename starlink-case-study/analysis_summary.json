@@ -1,0 +1,162 @@
+{
+  "tle_file": "starlink_20261125T091933Z.tle",
+  "total_satellites": 10590,
+  "assumptions": {
+    "min_elevation_deg": 25.0,
+    "circular_orbit_assumption": true,
+    "earth_mu_km3_s2": 398600.4418,
+    "earth_radius_km": 6378.137,
+    "observer_hanoi": {
+      "lat_deg": 21.0285,
+      "lon_deg": 105.8542,
+      "alt_m": 20.0
+    }
+  },
+  "part_b_shells": [
+    {
+      "cluster": "Shell 1: ~53.2 deg Main (460-480 km)",
+      "inclination_range_deg": "53.04 - 53.21",
+      "altitude_range_km": "460.00 - 478.33",
+      "period_range_min": "93.79 - 94.17",
+      "satellite_count": 3661,
+      "pct_of_file": 34.57
+    },
+    {
+      "cluster": "Shell 2: ~43.0 deg Mid-Latitude (478-490 km)",
+      "inclination_range_deg": "42.99 - 43.02",
+      "altitude_range_km": "480.49 - 488.06",
+      "period_range_min": "94.21 - 94.37",
+      "satellite_count": 3218,
+      "pct_of_file": 30.39
+    },
+    {
+      "cluster": "Shell 3: ~97.3 deg SSO Polar (460-470 km)",
+      "inclination_range_deg": "97.26 - 97.29",
+      "altitude_range_km": "465.35 - 466.03",
+      "period_range_min": "93.90 - 93.92",
+      "satellite_count": 1298,
+      "pct_of_file": 12.26
+    },
+    {
+      "cluster": "Shell 5: ~350 km VLEO / DTC (43 & 53.2 deg, 345-362 km)",
+      "inclination_range_deg": "42.99 - 53.21",
+      "altitude_range_km": "345.01 - 361.81",
+      "period_range_min": "91.44 - 91.78",
+      "satellite_count": 746,
+      "pct_of_file": 7.04
+    },
+    {
+      "cluster": "Shell 4: ~70.0 deg High-Latitude (470-480 km)",
+      "inclination_range_deg": "69.99 - 70.01",
+      "altitude_range_km": "471.57 - 477.93",
+      "period_range_min": "94.03 - 94.16",
+      "satellite_count": 465,
+      "pct_of_file": 4.39
+    }
+  ],
+  "part_b_outliers": [
+    {
+      "cluster": "Outlier: Orbit-raising or decaying transit (362-460 km)",
+      "inclination_range_deg": "42.98 - 97.59",
+      "altitude_range_km": "362.11 - 459.85",
+      "period_range_min": "91.78 - 93.79",
+      "satellite_count": 767,
+      "pct_of_file": 7.24,
+      "sample_satellites": [
+        "STARLINK-1608",
+        "STARLINK-2465",
+        "STARLINK-2549",
+        "STARLINK-2673",
+        "STARLINK-1156"
+      ]
+    },
+    {
+      "cluster": "Outlier: Higher-altitude legacy shells (> 480 km)",
+      "inclination_range_deg": "42.99 - 97.62",
+      "altitude_range_km": "480.15 - 574.59",
+      "period_range_min": "94.21 - 96.16",
+      "satellite_count": 261,
+      "pct_of_file": 2.46,
+      "sample_satellites": [
+        "STARLINK-3566",
+        "STARLINK-6197",
+        "STARLINK-3661",
+        "STARLINK-1477",
+        "STARLINK-4769"
+      ]
+    },
+    {
+      "cluster": "Outlier: Final deorbit / below VLEO (< 345 km)",
+      "inclination_range_deg": "42.97 - 97.59",
+      "altitude_range_km": "144.73 - 344.87",
+      "period_range_min": "87.38 - 91.43",
+      "satellite_count": 137,
+      "pct_of_file": 1.29,
+      "sample_satellites": [
+        "STARLINK-1347",
+        "STARLINK-1596",
+        "STARLINK-1361",
+        "STARLINK-1270",
+        "STARLINK-1321"
+      ]
+    },
+    {
+      "cluster": "Outlier: Non-standard inclination / transitional band",
+      "inclination_range_deg": "43.00 - 97.45",
+      "altitude_range_km": "347.92 - 477.48",
+      "period_range_min": "91.50 - 94.15",
+      "satellite_count": 37,
+      "pct_of_file": 0.35,
+      "sample_satellites": [
+        "STARLINK-4426",
+        "STARLINK-4397",
+        "STARLINK-5062",
+        "STARLINK-4385",
+        "STARLINK-4421"
+      ]
+    }
+  ],
+  "part_b_outlier_total": 1202,
+  "part_c_hanoi": {
+    "fixed_snapshot_utc": "2026-11-25T09:00:00Z",
+    "snapshot_count_above_25deg": 33,
+    "snapshot_top_satellite": {
+      "time_utc": "2026-11-25T09:00:00Z",
+      "norad_id": 54801,
+      "name": "STARLINK-5429",
+      "elevation_deg": 74.62,
+      "azimuth_deg": 232.17,
+      "slant_range_km": 487.19
+    },
+    "day_24h_start_utc": "2026-11-25T00:00:00Z",
+    "day_24h_step_minutes": 5,
+    "day_24h_samples": 288,
+    "day_24h_min_count": 26,
+    "day_24h_avg_count": 39.55,
+    "day_24h_max_count": 57,
+    "handover_1h_10s": {
+      "start_utc": "2026-11-25T09:00:00Z",
+      "duration_minutes": 60,
+      "step_seconds": 10,
+      "samples": 361,
+      "total_switches": 118,
+      "unique_best_satellites": 119,
+      "min_dwell_seconds": 10,
+      "median_dwell_seconds": 30.0,
+      "max_dwell_seconds": 70,
+      "avg_dwell_seconds": 30.34
+    },
+    "handover_1h_5s": {
+      "start_utc": "2026-11-25T09:00:00Z",
+      "duration_minutes": 60,
+      "step_seconds": 5,
+      "samples": 721,
+      "total_switches": 120,
+      "unique_best_satellites": 121,
+      "min_dwell_seconds": 5,
+      "median_dwell_seconds": 30.0,
+      "max_dwell_seconds": 65,
+      "avg_dwell_seconds": 29.79
+    }
+  }
+}

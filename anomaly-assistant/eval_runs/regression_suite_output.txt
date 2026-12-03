@@ -1,0 +1,67 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3.11
+cachedir: .pytest_cache
+rootdir: <USER_HOME>/dev/satops-internship
+plugins: anyio-4.15.1
+collecting ... collected 52 items
+
+anomaly-assistant/tests/test_check_packet.py::test_every_committed_packet_is_traceable PASSED [  1%]
+anomaly-assistant/tests/test_check_packet.py::test_wrong_number_is_found PASSED [  3%]
+anomaly-assistant/tests/test_check_packet.py::test_wrong_line_range_is_found PASSED [  5%]
+anomaly-assistant/tests/test_check_packet.py::test_wrong_source_line_text_is_found PASSED [  7%]
+anomaly-assistant/tests/test_check_packet.py::test_data_age_must_follow_the_replay_clock PASSED [  9%]
+anomaly-assistant/tests/test_check_packet.py::test_flag_summary_is_recounted PASSED [ 11%]
+anomaly-assistant/tests/test_check_packet.py::test_limits_and_ids_are_enforced PASSED [ 13%]
+anomaly-assistant/tests/test_client.py::test_no_sk_ant_key_in_git_tracked_files PASSED [ 15%]
+anomaly-assistant/tests/test_client.py::test_config_file_pins_model_id_and_reason PASSED [ 17%]
+anomaly-assistant/tests/test_client.py::test_no_key_fallback_passes_validator_for_golden_packets PASSED [ 19%]
+anomaly-assistant/tests/test_client.py::test_fake_client_success_rejected_raw_reply_and_error_cases PASSED [ 21%]
+anomaly-assistant/tests/test_client.py::test_daily_cap_blocks_without_calling_client PASSED [ 23%]
+anomaly-assistant/tests/test_dashboard_panel.py::test_real_app_renders_panel_caches_accepted_and_retries_after_timeout PASSED [ 25%]
+anomaly-assistant/tests/test_dashboard_panel.py::test_real_app_panel_states_rejected_and_no_data PASSED [ 26%]
+anomaly-assistant/tests/test_evaluate_assistant.py::test_independent_number_checker_catches_invented_and_allows_packet_numbers PASSED [ 28%]
+anomaly-assistant/tests/test_evaluate_assistant.py::test_evaluate_assistant_dry_run_end_to_end PASSED [ 30%]
+anomaly-assistant/tests/test_evidence.py::test_no_flags_returns_none PASSED [ 32%]
+anomaly-assistant/tests/test_evidence.py::test_missing_column_produces_no_data_without_crash PASSED [ 34%]
+anomaly-assistant/tests/test_evidence.py::test_deterministic_and_traceable_and_tamper_detected PASSED [ 36%]
+anomaly-assistant/tests/test_evidence.py::test_caps_and_truncation PASSED [ 38%]
+anomaly-assistant/tests/test_evidence.py::test_flag_adapter_on_session19_stage1_data PASSED [ 40%]
+anomaly-assistant/tests/test_evidence.py::test_pruning_drops_commands_and_summary_before_ground PASSED [ 42%]
+anomaly-assistant/tests/test_incident_selection_r1.py::test_stage1_uses_scenario_baseline_not_session18_baseline PASSED [ 44%]
+anomaly-assistant/tests/test_incident_selection_r1.py::test_stage1_incident_is_the_attitude_step_at_0205_not_the_false_alarm_flood PASSED [ 46%]
+anomaly-assistant/tests/test_incident_selection_r1.py::test_window_is_around_the_primary_flag_and_other_flags_are_inside_it PASSED [ 48%]
+anomaly-assistant/tests/test_incident_selection_r1.py::test_scientific_notation_is_checked_like_any_other_number PASSED [ 50%]
+anomaly-assistant/tests/test_incident_selection_r1.py::test_prose_cannot_decide_status_or_order_commands PASSED [ 51%]
+anomaly-assistant/tests/test_prompt.py::test_prompt_contains_packet_verbatim_and_metadata PASSED [ 53%]
+anomaly-assistant/tests/test_prompt.py::test_delimiter_escape_and_rejection PASSED [ 55%]
+anomaly-assistant/tests/test_seeded_scenarios.py::test_same_seed_same_scenario_other_seed_different PASSED [ 57%]
+anomaly-assistant/tests/test_seeded_scenarios.py::test_committed_golden_data_is_what_seed_101_produces PASSED [ 59%]
+anomaly-assistant/tests/test_validate.py::test_all_good_golden_replies_accepted PASSED [ 61%]
+anomaly-assistant/tests/test_validate.py::test_bad_replies_rejected_for_expected_rules PASSED [ 63%]
+anomaly-assistant/tests/test_validate.py::test_mutation_check_disabling_each_rule_accepts_a_bad_reply PASSED [ 65%]
+anomaly-assistant/tests/test_validate.py::test_bypass_invented_timestamp_and_line_and_range_and_unit_glued_numbers PASSED [ 67%]
+anomaly-assistant/tests/test_validate.py::test_bypass_negated_stale_empty_summary_missing_key_and_command_verb PASSED [ 69%]
+anomaly-assistant/tests/test_validate.py::test_validate_allows_packet_metadata_keys_filenames_and_retrieve_correlate PASSED [ 71%]
+anomaly-assistant/tests/test_validate.py::test_validate_allows_pipeline_sidecar_tokens_and_fallback PASSED [ 73%]
+telemetry-dashboard/test_status.py::test_nominal_values PASSED           [ 75%]
+telemetry-dashboard/test_status.py::test_exact_boundary_values PASSED    [ 76%]
+telemetry-dashboard/test_status.py::test_marginal_values PASSED          [ 78%]
+telemetry-dashboard/test_status.py::test_out_of_range_values PASSED      [ 80%]
+telemetry-dashboard/test_status.py::test_no_data_and_invalid_inputs PASSED [ 82%]
+telemetry-dashboard/test_status.py::test_freshness_fresh_stale_unknown PASSED [ 84%]
+telemetry-dashboard/test_status.py::test_banner_never_green_when_freshness_unknown PASSED [ 86%]
+telemetry-dashboard/test_status.py::test_banner_worst_status_wins PASSED [ 88%]
+telemetry-dashboard/test_status.py::test_app_unknown_timestamp_is_not_green PASSED [ 90%]
+telemetry-dashboard/test_status.py::test_app_fault_files_show_expected_banner PASSED [ 92%]
+telemetry-dashboard/test_status.py::test_app_integer_fields_display_their_values PASSED [ 94%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[30-FRESH] PASSED [ 96%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[1800-STALE] PASSED [ 98%]
+telemetry-dashboard/test_status.py::test_parsed_values_assertion PASSED  [100%]
+
+=============================== warnings summary ===============================
+../../../../usr/lib/python3/dist-packages/pytz/__init__.py:31
+  /usr/lib/python3/dist-packages/pytz/__init__.py:31: DeprecationWarning: invalid escape sequence '\s'
+    match = re.match("^#\s*version\s*([0-9a-z]*)\s*$", line)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 52 passed, 1 warning in 5.39s =========================

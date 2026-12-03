@@ -1,0 +1,57 @@
+{
+  "station": {
+    "name": "Hanoi",
+    "latitude_deg": 21.03,
+    "longitude_deg": 105.85,
+    "altitude_m": 15.0
+  },
+  "tle": {
+    "url_template": "https://celestrak.org/NORAD/elements/gp.php?CATNR={norad_id}&FORMAT=tle",
+    "timeout_s": 15,
+    "retry_count": 2,
+    "user_agent": "satops-pipeline/1.0"
+  },
+  "satellites": [
+    {
+      "name": "METEOR-M2 3",
+      "norad_id": 57166,
+      "frequency_hz": 137900000,
+      "pipeline_id": "meteor_m2-x_lrpt"
+    },
+    {
+      "name": "METEOR-M2 4",
+      "norad_id": 59051,
+      "frequency_hz": 137900000,
+      "pipeline_id": "meteor_m2-x_lrpt"
+    }
+  ],
+  "scheduling": {
+    "min_max_elevation_deg": 30.0,
+    "pre_aos_margin_s": 60,
+    "post_los_margin_s": 60,
+    "min_inter_pass_gap_s": 10,
+    "tle_max_age_hours": 72,
+    "refresh_interval_hours": 6
+  },
+  "sdr": {
+    "source": "rtlsdr",
+    "sample_rate_hz": 1024000,
+    "gain_db": 19.7,
+    "baseband_format": "cs16"
+  },
+  "execution": {
+    "capture_timeout_margin_s": 30,
+    "decode_timeout_s": 300
+  },
+  "quality": {
+    "min_cadu_frames": 100,
+    "min_cadu_frames_is_placeholder": true,
+    "min_sample_completeness_ratio": 0.95,
+    "degraded_completeness_threshold_is_placeholder": true
+  },
+  "storage": {
+    "min_free_safety_gib": 10.0,
+    "keep_captured_iq_hours": 48,
+    "keep_failed_iq_hours": 168
+  }
+}

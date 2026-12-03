@@ -1,0 +1,16 @@
+{
+    "zscore_k": 3.5,
+    "persistence_samples": 3,
+    "spike_threshold": 10.0,
+    "flatline_window": 10,
+    "flatline_std_threshold": 0.001,
+    "uptime_tolerance_s": 5,
+    "expected_modes": [
+        "NOMINAL",
+        "COMMANDED_PASS"
+    ],
+    "attitude_step_dps": 0.03,
+    "attitude_ref_window": 30,
+    "solar_peak_ratio": 0.85,
+    "solar_min_orbit_rows": 80
+}

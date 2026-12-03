@@ -1,0 +1,15 @@
+{
+  "tle_name": "CAPSTONE-500KM-SSO-STANDIN",
+  "tle_line1": "1 99500U 26050A   26331.00000000  .00001000  00000-0  50000-4 0  9991",
+  "tle_line2": "2 99500  97.4018  45.0000 0000100   0.0000   0.0000 15.21936487    101",
+  "raan_deg": 45.0,
+  "epoch_utc": "2026-11-27T00:00:00Z",
+  "window_start_utc": "2026-11-27T00:00:00Z",
+  "window_end_utc": "2026-11-28T00:00:00Z",
+  "step_s": 10,
+  "min_elevation_deg": 10.0,
+  "tle_age_hours": 6.0,
+  "stale_limit_hours": 48.0,
+  "provenance": "stand-in_simulated",
+  "tle_stale": false
+}

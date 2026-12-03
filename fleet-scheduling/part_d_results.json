@@ -1,0 +1,141 @@
+{
+  "strategy": "weighted_dp",
+  "horizon_minutes": 1440.0,
+  "scenarios": {
+    "1_station_hanoi": {
+      "stations": [
+        "Hanoi"
+      ],
+      "station_count": 1,
+      "strategy": "weighted_dp",
+      "candidate_windows_in_subset": 17,
+      "served_windows": 15,
+      "dropped_windows": 2,
+      "total_contact_minutes_used": 122.21,
+      "total_assumed_data_mb": 1087.63,
+      "total_value": 1210.27,
+      "longest_gap_minutes_per_satellite": {
+        "METEOR-M2 3": 659.52,
+        "METEOR-M2 4": 639.27,
+        "NOAA 19": 566.73,
+        "NOAA 20 (JPSS-1)": 641.37,
+        "ISS (ZARYA)": 791.23
+      },
+      "station_utilisation_pct": {
+        "Hanoi": 8.49
+      },
+      "busiest_station": "Hanoi",
+      "busiest_station_utilisation_pct": 8.49
+    },
+    "2_stations_hanoi_nairobi": {
+      "stations": [
+        "Hanoi",
+        "Nairobi"
+      ],
+      "station_count": 2,
+      "strategy": "weighted_dp",
+      "candidate_windows_in_subset": 31,
+      "served_windows": 28,
+      "dropped_windows": 3,
+      "total_contact_minutes_used": 234.98,
+      "total_assumed_data_mb": 2109.03,
+      "total_value": 2361.1625,
+      "longest_gap_minutes_per_satellite": {
+        "METEOR-M2 3": 351.87,
+        "METEOR-M2 4": 450.98,
+        "NOAA 19": 354.02,
+        "NOAA 20 (JPSS-1)": 343.62,
+        "ISS (ZARYA)": 791.23
+      },
+      "station_utilisation_pct": {
+        "Hanoi": 8.49,
+        "Nairobi": 7.83
+      },
+      "busiest_station": "Hanoi",
+      "busiest_station_utilisation_pct": 8.49
+    },
+    "3_stations_all": {
+      "stations": [
+        "Hanoi",
+        "Nairobi",
+        "Svalbard"
+      ],
+      "station_count": 3,
+      "strategy": "weighted_dp",
+      "candidate_windows_in_subset": 83,
+      "served_windows": 70,
+      "dropped_windows": 13,
+      "total_contact_minutes_used": 607.3,
+      "total_assumed_data_mb": 5702.11,
+      "total_value": 6384.649,
+      "longest_gap_minutes_per_satellite": {
+        "METEOR-M2 3": 201.5,
+        "METEOR-M2 4": 450.98,
+        "NOAA 19": 116.8,
+        "NOAA 20 (JPSS-1)": 178.25,
+        "ISS (ZARYA)": 791.23
+      },
+      "station_utilisation_pct": {
+        "Hanoi": 8.49,
+        "Nairobi": 7.83,
+        "Svalbard": 25.86
+      },
+      "busiest_station": "Svalbard",
+      "busiest_station_utilisation_pct": 25.86
+    },
+    "outage_svalbard_lost_replan": {
+      "stations": [
+        "Hanoi",
+        "Nairobi"
+      ],
+      "station_count": 2,
+      "strategy": "weighted_dp",
+      "candidate_windows_in_subset": 31,
+      "served_windows": 28,
+      "dropped_windows": 3,
+      "total_contact_minutes_used": 234.98,
+      "total_assumed_data_mb": 2109.03,
+      "total_value": 2361.1625,
+      "longest_gap_minutes_per_satellite": {
+        "METEOR-M2 3": 351.87,
+        "METEOR-M2 4": 450.98,
+        "NOAA 19": 354.02,
+        "NOAA 20 (JPSS-1)": 343.62,
+        "ISS (ZARYA)": 791.23
+      },
+      "station_utilisation_pct": {
+        "Hanoi": 8.49,
+        "Nairobi": 7.83
+      },
+      "busiest_station": "Hanoi",
+      "busiest_station_utilisation_pct": 8.49
+    },
+    "outage_hanoi_lost_replan": {
+      "stations": [
+        "Nairobi",
+        "Svalbard"
+      ],
+      "station_count": 2,
+      "strategy": "weighted_dp",
+      "candidate_windows_in_subset": 66,
+      "served_windows": 55,
+      "dropped_windows": 11,
+      "total_contact_minutes_used": 485.09,
+      "total_assumed_data_mb": 4614.48,
+      "total_value": 5174.379,
+      "longest_gap_minutes_per_satellite": {
+        "METEOR-M2 3": 204.28,
+        "METEOR-M2 4": 649.72,
+        "NOAA 19": 305.32,
+        "NOAA 20 (JPSS-1)": 405.0,
+        "ISS (ZARYA)": 1170.55
+      },
+      "station_utilisation_pct": {
+        "Nairobi": 7.83,
+        "Svalbard": 25.86
+      },
+      "busiest_station": "Svalbard",
+      "busiest_station_utilisation_pct": 25.86
+    }
+  }
+}

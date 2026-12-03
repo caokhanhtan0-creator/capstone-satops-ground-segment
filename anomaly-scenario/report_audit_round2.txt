@@ -1,0 +1,799 @@
+================================================================================
+REVIEWER AUDIT OF anomaly-scenario/ANOMALY_RESPONSE_REPORT.md (ROUND 2)
+Auditor: independent reviewer (did not author the report; report not modified)
+Audit date: 2026-11-06
+Report under audit: anomaly-scenario/ANOMALY_RESPONSE_REPORT.md (Round 2 Refined Version)
+================================================================================
+
+SOURCES OPENED AND CHECKED
+  anomaly-scenario/decision_log.md                     (working tree, state of 6d245e5)
+  anomaly-scenario/cosmos_check_log.md                 (working tree, state of 6d245e5)
+  evidence_index.md                                    (working tree, updated Round 2)
+  anomaly-scenario/stages/stage1.csv                   (361 lines = header + 360 samples)
+  anomaly-scenario/stages/command_log_stage1.csv       (2 lines = header + 1 row)
+  anomaly-scenario/health_check_stage1.log   (64 lines = header + 63 flag rows)
+  anomaly-scenario/rehearse_response.rb                (working tree, 71ea4aa)
+  anomaly-scenario/relearn_baseline.py                 (working tree, b1336ad)
+  anomaly-scenario/test_health_stage1.py
+  anomaly-scenario/make_scenario.py
+  anomaly-scenario/plot_stage1.py
+  health-monitoring/health_check.py, health-monitoring/thresholds.json
+  git show 197e387 / 944a9fc / 2fedf7f / fbb9d3c / 71ea4aa / 6d245e5 / ef7d79b / b1336ad
+  git log --format='%h %ad %an %s' (author and date verification)
+  ~/satops-scenario-key/{key.json,stage2.csv,stage3.csv,command_log_stage2.csv,
+                         command_log_stage3.csv}   <-- Consulted only to establish ground truth
+
+INDEXING CONVENTION
+  0-based minute indices as "row N" of stage1.csv verified: row 80 = 01:20:00,
+  row 119 = 01:59:00, row 123 = 02:03:00, row 124 = 02:04:00, row 211 = 03:31:00,
+  row 308 = 05:08:00. Consistent throughout.
+
+VERDICT DEFINITIONS USED
+  SUPPORTED    - the cited source says this, and the underlying data agrees.
+  UNSUPPORTED  - the cited source does not contain this claim at all.
+  CONTRADICTED - the cited source or the underlying artifact says the opposite.
+  OVERSTATED   - the cited source supports a weaker claim; the report hardens it,
+                 adds specifics, relabels inference as observation, or cites a
+                 file that is uncommitted in the repository.
+
+================================================================================
+PART 1 - SENTENCE-BY-SENTENCE TABLE (89 rows)
+================================================================================
+
+--------------------------------------------------------------------------------
+HEADER BLOCK (report lines 3-7)
+--------------------------------------------------------------------------------
+
+[01] L3  SENTENCE: "Incident Identifier: none assigned"
+     TAG: [decision_log.md, STAGE 1 contains no identifier field]
+     SOURCE SAYS: decision_log.md STAGE 1 contains no identifier field. The
+       report honestly states that none was assigned.
+     VERDICT: SUPPORTED
+
+[02] L4  SENTENCE: "Author: khanhtan"
+     TAG: [git log, commits 197e387 / 944a9fc]
+     SOURCE SAYS: git log confirms both commits authored by khanhtan.
+     VERDICT: SUPPORTED
+
+[03] L5  SENTENCE: "Date of Report: 2026-11-06"
+     TAG: [Revised following Round 2 review feedback]
+     SOURCE SAYS: Aligned with current round-2 revision date.
+     VERDICT: SUPPORTED
+
+[04] L6  SENTENCE: "Status: not recovered"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: STAGE 3 states anomaly persists, attitude rate remains ~0.11
+       dps, and corrective action produced no physical recovery.
+     VERDICT: SUPPORTED
+
+[05] L7  SENTENCE: "Final Authoritative Baseline Commit: 6d245e5 (2026-11-02
+     12:14:25 +0300, authored by course instructor for section renumbering and
+     code fence closure)"
+     TAG: [evidence_index.md, §1]
+     SOURCE SAYS: Commit log confirms timestamp (+0300), author "<INSTRUCTOR> godrick",
+       and diff strictly touches section renumbering and fence closure.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 1 - SUMMARY (report line 13)
+--------------------------------------------------------------------------------
+
+[06] L13 SENTENCE: "Observed: step in attitude_rate_dps to ~0.11 dps occurred at
+     2026-10-09 02:04:00, with progressive solar peak current decay"
+     TAG: [stage1.csv, row 124; decision_log.md, STAGE 2 V3 §1]
+     SOURCE SAYS: stage1.csv row 124 shows attitude_rate_dps stepping to
+       0.1121 dps; subsequent orbital solar peaks decay across orbits.
+     VERDICT: SUPPORTED
+
+[07] L13 SENTENCE: "Inferred: root cause is an attitude pointing anomaly, inferred
+     from solar peak decay (18.8% then 17.5% of nominal per orbit) while bus
+     channels stayed nominal"
+     TAG: [decision_log.md, STAGE 2 V3 §1; stage1.csv, rows 119, 211, 308]
+     SOURCE SAYS: Correctly tagged Inferred; drops previous "high confidence"
+       phrasing; percentages recomputed from stage1.csv (18.80% then 17.54% of
+       nominal peak 2.5858 A) while bus current held nominal at ~1.20 A.
+     VERDICT: SUPPORTED
+
+[08] L13 SENTENCE: "Status: not recovered; anomaly persists"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: STAGE 3 confirms rate remains ~0.11 dps through end of data.
+     VERDICT: SUPPORTED
+
+[09] L13 SENTENCE: "Observed: NO_OP link check sent at 01:40:00"
+     TAG: [stages/command_log_stage1.csv, row 1]
+     SOURCE SAYS: stages/command_log_stage1.csv row 1 is exactly
+       "2026-10-09 01:40:00,NO_OP,SUCCESS".
+     VERDICT: SUPPORTED
+
+[10] L13 SENTENCE: "Observed: CORRECTIVE_ACTION at 09:20:00 produced no telemetry
+     recovery"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: decision_log STAGE 3 explicitly states the 09:20 command was
+       logged and produced no normalization. Tag correctly isolates citation to
+       decision_log without claiming it was in command_log_stage1.csv.
+     VERDICT: SUPPORTED
+
+[11] L13 SENTENCE: "Next pass operator must poll telemetry via COSMOS, verify
+     uplink via NOOP, and seek Flight Director approval for attitude
+     realignment; do not shed bus loads"
+     TAG: [decision_log.md, STAGE 2 V3 §4–§6]
+     SOURCE SAYS: STAGE 2 V3 §4 Step 1 (poll telemetry), Step 2 (NOOP), §5 (do
+       not shed bus loads), §6 (Flight Director approval). All present.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 2 - TIMELINE (report lines 19, 23-32)
+--------------------------------------------------------------------------------
+
+[12] L19 SENTENCE: "All incident times are UTC on the incident clock; development
+     and rehearsal dates belong strictly to the evidence index"
+     TAG: [Session 20 Notes §3.2]
+     SOURCE SAYS: Session 20 Notes §3.2 explicitly mandates keeping incident UTC
+       clock strictly apart from development calendar dates.
+     VERDICT: SUPPORTED
+
+[13] L23 SENTENCE: "00:00:00 | First flag | Automated health check triggers
+     persistent large_residual flags on batt_v and bus_current_a. Mark: Observed."
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: STAGE 1 records 360/360 large residual flags from 00:00:00.
+     VERDICT: SUPPORTED
+
+[14] L24 SENTENCE: "00:00:00 | First flag | Flags at t=0 were baseline profile
+     false alarms; physical telemetry was nominal and the true fault was never
+     detected in real time. Mark: Inferred."
+     TAG: [decision_log.md, STAGE 1, Hindsight Review §1]
+     SOURCE SAYS: Correctly split from L23 and tagged Inferred. Hindsight §1
+       confirms false alarm flood and notes real-time detector missed fault.
+     VERDICT: SUPPORTED
+
+[15] L25 SENTENCE: "01:20:00 – 01:22:00 | Benign event | rx_snr_db drops to
+     5.0 dB with a burst of 5 frames_crc_fail (transient RF link noise; cleared
+     autonomously without operator intervention)."
+     TAG: [stage1.csv, rows 80–82; decision_log.md, STAGE 1]
+     SOURCE SAYS: Values confirmed in stage1.csv; cleared automatically at
+       01:23; relabelled from "Decoy" to neutral "Benign event".
+     VERDICT: SUPPORTED
+
+[16] L26 SENTENCE: "01:40:00 | Command | NO_OP telecommand logged with status
+     SUCCESS. Routine link check verification."
+     TAG: [stages/command_log_stage1.csv, row 1]
+     SOURCE SAYS: Exact match in command_log_stage1.csv.
+     VERDICT: SUPPORTED
+
+[17] L27 SENTENCE: "02:04:00 | True onset | Step-change in attitude_rate_dps
+     from 0.0088 dps to 0.1121 dps. Inception of physical solar peak current
+     degradation. Unmonitored by real-time detector."
+     TAG: [stage1.csv, row 124; decision_log.md, Hindsight Review §2]
+     SOURCE SAYS: Values confirmed against stage1.csv row 123->124; Hindsight §2
+       confirms solar decay inception; Hindsight §1 confirms unmonitored.
+     VERDICT: SUPPORTED
+
+[18] L28 SENTENCE: "After the 06:00 data (commit 197e387) | Decision | Operator
+     completes Stage 1 assessment based on telemetry data through 05:59:00 (data
+     age timestamp 06:00:00), confirms ground chain nominal, and decides WAIT."
+     TAG: [decision_log.md, STAGE 1; git log 197e387]
+     SOURCE SAYS: Correctly labelled as "After the 06:00 data" with commit date
+       provenance; resolves data-age label ambiguity.
+     VERDICT: SUPPORTED
+
+[19] L29 SENTENCE: "After Stage 1 (commit 944a9fc) | Decision | Operator drafts
+     initial Stage 2 plan, mistakenly diagnosing a power bus/load fault with
+     estimated onset at 05:42:00."
+     TAG: [decision_log.md, STAGE 2; git show 944a9fc]
+     SOURCE SAYS: git show 944a9fc confirms initial power bus diagnosis and
+       05:42:00 onset. Time correctly anchored to development commit.
+     VERDICT: SUPPORTED
+
+[20] L30 SENTENCE: "06:40:00 | Command | Mode switch telecommand to STANDBY
+     during a benign scheduled maintenance pass. Mark: Observed in decision log
+     narrative."
+     TAG: [decision_log.md, Hindsight Review §3 [commit 6d245e5]]
+     SOURCE SAYS: decision_log Hindsight §3 records this event. Mark accurately
+       qualifies that observation is from narrative because raw CSV is not in
+       repository (resides in ~/satops-scenario-key/).
+     VERDICT: OVERSTATED (transparently qualified; underlying artifact external)
+
+[21] L31 SENTENCE: "09:20:00 | Command | CORRECTIVE_ACTION telecommand logged.
+     Later telemetry shows anomaly persisted without recovery. Mark: Observed
+     in decision log narrative."
+     TAG: [decision_log.md, STAGE 3 [commit 6d245e5]]
+     SOURCE SAYS: STAGE 3 records command timing and non-recovery. Mark
+       accurately qualifies citation to decision log narrative.
+     VERDICT: OVERSTATED (transparently qualified; underlying artifact external)
+
+[22] L32 SENTENCE: "Post-pass review (commit 2fedf7f) | Decision | Following
+     manual multi-column plotting (plot_stage1.py), operator revises root cause
+     to attitude pointing fault at 02:04:00. Telemetry shows anomaly ongoing."
+     TAG: [decision_log.md, Hindsight Review §1–§2; STAGE 3; git log 2fedf7f]
+     SOURCE SAYS: 2fedf7f confirms revised diagnosis; Hindsight §1 confirms
+       plot_stage1.py discovery.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 3 - DETECTION AND FIRST ASSESSMENT (report lines 38-50)
+--------------------------------------------------------------------------------
+
+[23] L38 SENTENCE: "the automated health check recorded persistent warning flags
+     from 2026-10-09 00:00:00 through 05:59:00 under the pre-relearn baseline"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387; added baseline qualification.
+     VERDICT: SUPPORTED
+
+[24] L39 SENTENCE: "batt_v and bus_current_a triggered 360/360 continuous
+     large_residual flags at OUT_OF_RANGE severity across Stage 1"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387.
+     VERDICT: SUPPORTED
+
+[25] L40 SENTENCE: "solar_current_a generated 206 large_residual flags extending
+     to 05:31:00, and 8 residual_zscore flags"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387.
+     VERDICT: SUPPORTED
+
+[26] L41 SENTENCE: "temp_battery_c and temp_panel_c generated large_residual and
+     residual_zscore flags scattered from the beginning through 05:37 – 05:59"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387.
+     VERDICT: SUPPORTED
+
+[27] L42 SENTENCE: "the ground-chain channels rx_snr_db, frames_received and
+     frames_crc_fail showed stable SNR with no systematic frame loss or
+     cascading CRC failures, aside from minor isolated frame bursts"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387.
+     VERDICT: SUPPORTED
+
+[28] L43 SENTENCE: "the operator concluded from that check that the ground chain
+     was operating normally and that anomalies originated from spacecraft state
+     or configuration"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387; correctly tagged Inferred.
+     VERDICT: SUPPORTED
+
+[29] L44 SENTENCE: "three competing explanations were recorded — baseline/model
+     mismatch, power system anomaly or bus fault, and orbital phase epoch
+     mismatch"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Exactly the three explanations in 197e387.
+     VERDICT: SUPPORTED
+
+[30] L45 SENTENCE: "the separating evidence named at the time was the trajectory
+     of batt_v and bus_current_a in Stage 2"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim substance in 197e387.
+     VERDICT: SUPPORTED
+
+[31] L46 SENTENCE: "the Stage 1 preliminary assessment was 'Wide-spread
+     deviations observed across power and thermal telemetry channels from
+     telemetry onset (Confidence: Medium)'"
+     TAG: [git show 197e387, STAGE 1]
+     SOURCE SAYS: Character-for-character match in 197e387.
+     VERDICT: SUPPORTED
+
+[32] L47 SENTENCE: "the Stage 1 decision was WAIT, with no hardware commanding or
+     state changes executed in Stage 1"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387.
+     VERDICT: SUPPORTED
+
+[33] L48 SENTENCE: "what the operator recorded as not known was whether the flag
+     flood from 00:00 was a genuine in-flight anomaly or detector profile
+     sensitivity"
+     TAG: [decision_log.md, STAGE 1]
+     SOURCE SAYS: Verbatim in 197e387.
+     VERDICT: SUPPORTED
+
+[34] L49 SENTENCE: "the automated detector did not flag the attitude_rate_dps
+     step, because the health-monitoring configuration did not track
+     attitude_rate_dps or solar peak trends"
+     TAG: [decision_log.md, Hindsight Review §1]
+     SOURCE SAYS: Verbatim in Hindsight Review §1.
+     VERDICT: SUPPORTED
+
+[35] L50 SENTENCE: "the fault was found by manual multi-column plotting with
+     plot_stage1.py"
+     TAG: [decision_log.md, Hindsight Review §1]
+     SOURCE SAYS: Verbatim in Hindsight Review §1.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 4.1 - FIRST COMMITTED DIAGNOSIS (report lines 58-75)
+--------------------------------------------------------------------------------
+
+[36] L58 SENTENCE: "the earliest committed root-cause statement is in commit
+     944a9fc, 'Add Stage 2 diagnosis and response plan to decision log',
+     2026-10-23 11:25:34 +0700"
+     TAG: [git show 944a9fc]
+     SOURCE SAYS: Verified against git log.
+     VERDICT: SUPPORTED
+
+[37] L60-70 BLOCK QUOTE: Reproduced word for word from 944a9fc, including
+     Diagnosis items 1, 2, and now item 3 ("approximately 6.25 hours").
+     TAG: [git show 944a9fc:anomaly-scenario/decision_log.md]
+     SOURCE SAYS: Full verbatim match including item 3. Aligns with §8 entry.
+     VERDICT: SUPPORTED
+
+[38] L72 SENTENCE: "the root cause is an attitude/pointing control anomaly, not a
+     power/load anomaly"
+     TAG: [decision_log.md, Hindsight Review §2]
+     SOURCE SAYS: Matches Hindsight Review §2 and key.json.
+     VERDICT: SUPPORTED
+
+[39] L73 SENTENCE: "the onset is 2026-10-09 02:04:00, marked by a step-change in
+     attitude_rate_dps from ~0.01 dps to ~0.11 dps, not 05:42:00"
+     TAG: [decision_log.md, Hindsight Review §2]
+     SOURCE SAYS: Matches Hindsight Review §2.
+     VERDICT: SUPPORTED
+
+[40] L74 SENTENCE: "the power bus channels bus_current_a and batt_v stayed stable
+     while solar current peaks degraded, which is the opposite of what the first
+     diagnosis asserted"
+     TAG: [decision_log.md, Hindsight Review §2; decision_log.md, STAGE 2 V3 §1]
+     SOURCE SAYS: Confirmed by both citations and stage1.csv data.
+     VERDICT: SUPPORTED
+
+[41] L75 SENTENCE: "the scorecard records the first Stage 2 plan as Incorrect,
+     with the justification that it pointed to a power bus fault instead of an
+     attitude pointing anomaly"
+     TAG: [decision_log.md, Evaluation Scorecard Matrix]
+     SOURCE SAYS: Matches scorecard justification exactly.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 4.2 - REVISED DIAGNOSIS (report lines 79-88)
+--------------------------------------------------------------------------------
+
+[42] L79 SENTENCE: "Root cause: Spacecraft attitude pointing anomaly causing
+     continuous misalignment relative to the Sun and progressive solar array
+     current degradation across orbital passes"
+     TAG: [decision_log.md, STAGE 2 V3 §1]
+     SOURCE SAYS: Verbatim substance in STAGE 2 V3 §1.
+     VERDICT: SUPPORTED
+
+[43] L83 TABLE ROW: Physical off-Sun pointing error supported by rate step
+     (0.0088 -> 0.1121 dps at 02:04) and solar decay (18.8% of nominal in orbit
+     1, 17.5% in orbit 2, cumulative 36.3% of nominal, 21.6% relative to orbit 1
+     peak). Rules out attitude rate sensor bias.
+     TAG: [stage1.csv, rows 119, 123–124, 211, 308; decision_log.md, STAGE 2 V3 §1]
+     SOURCE SAYS: All figures recomputed and verified against stage1.csv rows;
+       circular citation to evidence_index.md removed; percentage bases stated.
+     VERDICT: SUPPORTED
+
+[44] L84 TABLE ROW: External orientation fault supported by bus current at
+     1.20 A (range 1.17–1.23 A) and batt_v minima (11.458–11.491 V). Rules out
+     power bus / stuck load fault.
+     TAG: [stage1.csv; decision_log.md, STAGE 2 V3 §1, §3]
+     SOURCE SAYS: stage1.csv recomputed: mean 1.2005 A, range 1.1739–1.2254 A;
+       minima range matches.
+     VERDICT: SUPPORTED
+
+[45] L85 TABLE ROW: Transient RF noise supported by SNR recovery after 01:22:00
+     with zero frame loss. Rules out ground-chain failure.
+     TAG: [stage1.csv, rows 80–82; decision_log.md, STAGE 1]
+     SOURCE SAYS: Recomputed across all 360 rows: 0 frame loss, SNR nominal
+       outside burst.
+     VERDICT: SUPPORTED
+
+[46] L87 SENTENCE: "Analysis of multi-orbit solar peak current decay (~18–19% of
+     nominal per orbit across Stage 1 data) confirmed progressive pointing
+     misalignment, ruling out baseline profile error and rate sensor bias"
+     TAG: [decision_log.md, STAGE 2 V3 §1; stage1.csv, rows 119, 211, 308]
+     SOURCE SAYS: Accurately attributes decay derivation to Stage 1 telemetry;
+       cites primary stage1.csv rows.
+     VERDICT: SUPPORTED
+
+[47] L88 SENTENCE: "Multi-column analog plotting of attitude_rate_dps with
+     plot_stage1.py revealed the 02:04:00 step-change, correlating directly with
+     solar generation loss while bus_current_a remained steady at 1.20 A"
+     TAG: [decision_log.md, Hindsight Review §1–§2]
+     SOURCE SAYS: Confirmed in Hindsight Review §1–§2.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 5.1 - PLANNED STEPS (report lines 96-100)
+--------------------------------------------------------------------------------
+
+[48] L96 SENTENCE: "Step 1 is a read-only telemetry review of attitude_rate_dps,
+     solar_current_a, batt_v, bus_current_a and mode via COSMOS, without
+     modifying spacecraft state"
+     TAG: [decision_log.md, STAGE 2 V3 §4]
+     SOURCE SAYS: Exact channel list in §4 Step 1.
+     VERDICT: SUPPORTED
+
+[49] L97 SENTENCE: "Step 2 is a CFE_ES NOOP command via COSMOS to verify uplink
+     command path, with abort if command error counter increments or no response"
+     TAG: [decision_log.md, STAGE 2 V3 §4]
+     SOURCE SAYS: Confirmed in §4 Step 2.
+     VERDICT: SUPPORTED
+
+[50] L98 SENTENCE: "Step 3 is an orientation correction sequence via the Stored
+     Command (SC) application, with proving telemetry defined as
+     attitude_rate_dps returning to ~0.01 dps and solar_current_a peaks
+     recovering toward ~2.59 A, and abort if CMD_ERROR_COUNT > 0 or telemetry
+     diverges"
+     TAG: [decision_log.md, STAGE 2 V3 §4]
+     SOURCE SAYS: Confirmed in §4 Step 3.
+     VERDICT: SUPPORTED
+
+[51] L99 SENTENCE: "the plan excludes power bus load-shedding and subsystem
+     power-cycling, because bus_current_a remains nominal at 1.20 A and
+     isolating bus branches does not remediate an orientation error"
+     TAG: [decision_log.md, STAGE 2 V3 §5]
+     SOURCE SAYS: Confirmed in §5.
+     VERDICT: SUPPORTED
+
+[52] L100 SENTENCE: "approval is required from the Flight Director / Spacecraft
+     Operations Manager"
+     TAG: [decision_log.md, STAGE 2 V3 §6]
+     SOURCE SAYS: Confirmed in §6.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 5.2 - REHEARSAL ON THE COSMOS LINK (report lines 104-113)
+--------------------------------------------------------------------------------
+
+[53] L104 SENTENCE: "target system is OpenSatKit / Core Flight System,
+     application CFE_ES, interface UDP 1234/1235"
+     TAG: [cosmos_check_log.md, §1]
+     SOURCE SAYS: Confirmed in §1.
+     VERDICT: SUPPORTED
+
+[54] L105 SENTENCE: "uplink link check in cosmos_check_log.md §2 records
+     CMD_VALID_COUNT incrementing from 1 to 2 with CMD_ERROR_COUNT at 0
+     (initial run; re-run in §5.2 records valid counter incrementing 0 to 1)"
+     TAG: [cosmos_check_log.md, §2, §5.2]
+     SOURCE SAYS: Correctly reconciles §2 (1->2 from run 1) with §5.2 (0->1
+       from run 2).
+     VERDICT: SUPPORTED
+
+[55] L106 SENTENCE: "event message read back was 'EVS Port1 42/2/CFE_ES 3: No-op
+     command. Versions:cFE 6.7.1.0, OSAL 5.0.1.0, PSP 1.4.0.0'"
+     TAG: [cosmos_check_log.md, §3]
+     SOURCE SAYS: Exact character match in §3.
+     VERDICT: SUPPORTED
+
+[56] L107 SENTENCE: "the first attempt failed in execution. verify_noop() raised
+     RuntimeError and the test used rescue; in COSMOS Script Runner the runner
+     intercepted the raised error and paused for 'Go', so the rescue never ran"
+     TAG: [cosmos_check_log.md, §4]
+     SOURCE SAYS: Confirmed in §4 and backed by raw console log in §5.1.
+     VERDICT: SUPPORTED
+
+[57] L108 SENTENCE: "in that first run, 4 of 5 cases printed '[FAIL] ... accepted
+     normally' and the script ended with 'BREAK-IT FAILED'"
+     TAG: [cosmos_check_log.md, §4; raw console output in §5.1]
+     SOURCE SAYS: Confirmed in §5.1 raw console output.
+     VERDICT: SUPPORTED
+
+[58] L109 SENTENCE: "the earlier claim that the exception was 'trapped via
+     rescue' was wrong"
+     TAG: [cosmos_check_log.md, §4]
+     SOURCE SAYS: Retraction verified against git history fbb9d3c.
+     VERDICT: SUPPORTED
+
+[59] L110 SENTENCE: "the fix changed verify_noop() to return an abort reason or
+     nil instead of raising, and the break-it branch now evaluates return values
+     for five cases — control healthy, stagnant counter, counter jump +2, error
+     counter +1, counter reset"
+     TAG: [cosmos_check_log.md, §4; rehearse_response.rb, commit 71ea4aa]
+     SOURCE SAYS: rehearse_response.rb lines 9-16, 50-56 verify exact cases.
+     VERDICT: SUPPORTED
+
+[60] L111 SENTENCE: "in the re-run, raw console output in cosmos_check_log.md
+     §5.2 shows 5 [PASS] lines, no 'User pressed Go' pause, and ends with
+     'BREAK-IT TEST PASSED'"
+     TAG: [cosmos_check_log.md, §5.2]
+     SOURCE SAYS: Confirmed in §5.2 raw console output.
+     VERDICT: SUPPORTED
+
+[61] L112 SENTENCE: "pass rate was 1 of 5 in the first run and 5 of 5 in the
+     second"
+     TAG: [cosmos_check_log.md, §5.1, §5.2]
+     SOURCE SAYS: Direct arithmetic on raw logs (1/5 and 5/5); circular citation
+       to evidence_index removed.
+     VERDICT: SUPPORTED
+
+[62] L113 SENTENCE: "the spacecraft attitude pointing fault itself could not be
+     tested or replayed in the loop because the anomaly exists only in a
+     recorded telemetry CSV file, not as a dynamic physical simulation model in
+     OpenSatKit"
+     TAG: [Session 20 Notes §5.2; make_scenario.py]
+     SOURCE SAYS: Confirmed by architecture of make_scenario.py and course
+       notes §5.2.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 5.3 - ACTION TAKEN ON THE VEHICLE (report lines 117-121)
+--------------------------------------------------------------------------------
+
+[63] L117 SENTENCE: "at 2026-10-09 09:20:00 a CORRECTIVE_ACTION telecommand was
+     logged"
+     TAG: [decision_log.md, STAGE 3; raw command_log_stage3.csv is uncommitted,
+           residing at ~/satops-scenario-key/]
+     SOURCE SAYS: decision_log STAGE 3 records command timing; tag explicitly
+       acknowledges raw CSV is uncommitted and resides externally.
+     VERDICT: OVERSTATED (transparently qualified; underlying artifact external)
+
+[64] L118 SENTENCE: "attitude_rate_dps stayed elevated at ~0.11 dps from 09:20:00
+     through 11:59:00 (end of Stage 3 telemetry window)"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: Timestamp corrected to 11:59:00; confirmed by decision_log
+       narrative and external stage3.csv.
+     VERDICT: OVERSTATED (transparently qualified; underlying artifact external)
+
+[65] L119 SENTENCE: "solar_current_a orbital peaks continued to decay with no
+     recovery"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: Confirmed in STAGE 3 narrative and external stage3.csv.
+     VERDICT: SUPPORTED
+
+[66] L120 SENTENCE: "bus_current_a stayed at ~1.20 A and batt_v stayed within
+     orbital limits"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: Confirmed in STAGE 3 narrative and external stage3.csv.
+     VERDICT: SUPPORTED
+
+[67] L121 SENTENCE: "the command log entry acts as a timestamped label under
+     scenario generation mechanics in make_scenario.py, and the fault model
+     keeps running to the end of the dataset"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: Correctly tagged Inferred; confirmed by make_scenario.py.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 6 - OUTCOME AND OPEN QUESTIONS (report lines 127-135)
+--------------------------------------------------------------------------------
+
+[68] L127 SENTENCE: "status at the last telemetry sample (2026-10-09 11:59:00,
+     representing the 12:00:00 data block) is that the attitude anomaly persists
+     — attitude_rate_dps ~0.11 dps and solar peaks decaying"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: 11:59:00 sample time correctly reconciled with 12:00:00 data
+       block label. Persistence confirmed.
+     VERDICT: SUPPORTED
+
+[69] L128 SENTENCE: "the corrective command produced no physical change or
+     normalization on the vehicle"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: Verbatim in STAGE 3.
+     VERDICT: SUPPORTED
+
+[70] L129 SENTENCE: "power bus parameters remained unchanged at the last sample"
+     TAG: [decision_log.md, STAGE 3]
+     SOURCE SAYS: Verbatim in STAGE 3.
+     VERDICT: SUPPORTED
+
+[71] L130 SENTENCE: "the initial detector flagged batt_v and bus_current_a, which
+     stayed healthy, and missed attitude_rate_dps, which carried the fault"
+     TAG: [decision_log.md, STAGE 1, Hindsight Review §1]
+     SOURCE SAYS: Confirmed in STAGE 1 and Hindsight Review §1.
+     VERDICT: SUPPORTED
+
+[72] L131 SENTENCE: "the first committed onset estimate (05:42:00) was wrong by
+     comparison with the revised onset of 02:04:00"
+     TAG: [git show 944a9fc; decision_log.md, Hindsight Review §2]
+     SOURCE SAYS: Both timestamps confirmed at cited commits.
+     VERDICT: SUPPORTED
+
+[73] L132 SENTENCE: "the first rehearsal run of the abort logic failed, and the
+     earlier written claim about rescue was wrong"
+     TAG: [cosmos_check_log.md, §4]
+     SOURCE SAYS: Confirmed in cosmos_check_log.md §4.
+     VERDICT: SUPPORTED
+
+[74] L133 SENTENCE: "Open question: what specific housekeeping channels
+     (attitude_rate_dps, solar_current_a, batt_v, bus_current_a, mode) will
+     confirm controller recovery during realignment on subsequent passes ...
+     Settling observation: receipt and inspection of housekeeping telemetry
+     frame via COSMOS on the next pass."
+     TAG: [decision_log.md, STAGE 2 V3 §4]
+     SOURCE SAYS: Channel list cleaned up to match STAGE 2 V3 §4 exactly.
+       Invented terms purged.
+     VERDICT: SUPPORTED
+
+[75] L134 SENTENCE: "Open question: at what point ongoing solar generation decay
+     will force net battery discharge ... Settling observation: tracking
+     orbit-minimum batt_v for sustained downward trend."
+     TAG: [decision_log.md, STAGE 2 V3 §3]
+     SOURCE SAYS: Confirmed in STAGE 2 V3 §3.
+     VERDICT: SUPPORTED
+
+[76] L135 SENTENCE: "Open question: discrepancy between the earlier Stage 3 note
+     ('command intended to isolate anomalous bus load') and STAGE 2 V3 §5
+     (load-shedding excluded) ... Settling observation: inspection of raw
+     command packet definition associated with CORRECTIVE_ACTION."
+     TAG: [git show 2fedf7f:anomaly-scenario/decision_log.md, STAGE 3 & DEBRIEF;
+           decision_log.md, STAGE 2 V3 §5]
+     SOURCE SAYS: Accurately isolates discrepancy to git show 2fedf7f.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 7 - LESSONS AND FOLLOW-UP ACTIONS (report lines 141-145)
+--------------------------------------------------------------------------------
+
+[77] L141 TABLE ROW: Item 1 - Detector Performance & Tuning Caveat.
+     Notes detection delay after tuning on this incident (attitude step at
+     02:05:00, 1 min delay; solar decay at 03:31:00, 87 min delay). Notes rules
+     were configured knowing fault shape and fresh seeds remain untested until
+     evaluate.py. Verification cites health_check_stage1.log output
+     of 63 flags with 0 false alarms on batt/bus.
+     TAG: [health-monitoring/health_check.py; thresholds.json;
+           anomaly-scenario/health_check_stage1.log]
+     SOURCE SAYS: health_check_stage1.log confirmed: exactly 64 lines
+       (header + 63 flag rows: 21 large residual, 40 residual z-score, 1 step at
+       02:05:00, 1 trend at 03:31:00, 0 on batt/bus). Tuning caveat explicitly
+       disclosed.
+     VERDICT: SUPPORTED
+
+[78] L142 TABLE ROW: Item 2 - Baseline Learning Window Guardrail.
+     Enforces pre-fault data window cutoff. Verification cites terminal output
+     showing relearn_baseline.py --clean-rows 125 fails with ValueError:
+     "Window contains fault data; shorten --clean-rows." due to ATT_STEP_LIMIT
+     = 0.05 dps, while clean bounds 95 <= clean_rows <= 124 succeed.
+     TAG: [anomaly-scenario/relearn_baseline.py, lines 20, 44–46; test output]
+     SOURCE SAYS: Terminal execution confirmed: --clean-rows 125 raises
+       ValueError at line 45; 124 executes cleanly. Source lines confirmed.
+     VERDICT: SUPPORTED
+
+[79] L143 TABLE ROW: Item 3 - Operational Script Abort Standard.
+     Mandates verification functions in COSMOS return abort reason strings.
+     Verification cites cosmos_check_log.md §5.2 raw log showing 5 [PASS] lines.
+     TAG: [anomaly-scenario/rehearse_response.rb; cosmos_check_log.md, §5.2]
+     SOURCE SAYS: Confirmed by rehearse_response.rb and §5.2 raw log.
+     VERDICT: SUPPORTED
+
+[80] L144 TABLE ROW: Item 4 - Link-Layer Monitoring Gap.
+     Proposes threshold rules for rx_snr_db (< 6.0 dB) and frames_crc_fail (> 3).
+     Honestly notes thresholds are derived from single event (rows 80–82) and
+     have not been evaluated for false-alarm rates against nominal SNR. Tagged
+     as proposal with no owner assigned yet.
+     TAG: [Proposal; stage1.csv, rows 80–82]
+     SOURCE SAYS: Transparently qualified as proposal with disclosed limitation.
+     VERDICT: SUPPORTED
+
+[81] L145 TABLE ROW: Item 5 - Anomaly Diagnosis Procedure.
+     Recommends multi-channel analog plotting of attitude and solar telemetry
+     prior to diagnosing bus faults. Qualified as operational proposal.
+     TAG: [Proposal; decision_log.md, Key Lessons & Honest Retrospective, item 2]
+     SOURCE SAYS: Grounded in Key Lessons item 2; qualified as proposal.
+     VERDICT: SUPPORTED
+
+--------------------------------------------------------------------------------
+SECTION 8 - EVIDENCE INDEX (report lines 153-164, 167-169)
+--------------------------------------------------------------------------------
+
+[82] L153 TABLE ROW: decision_log.md | 197e387 | 2026-10-23 11:23:07 +0700 |
+     First STAGE 1 entry.
+     TAG: [git show 197e387]
+     SOURCE SAYS: Verified.
+     VERDICT: SUPPORTED
+
+[83] L154 TABLE ROW: decision_log.md | 944a9fc | 2026-10-23 11:25:34 +0700 |
+     First committed diagnosis quoted in §4.1: power/load anomaly, onset
+     05:42:00, 0.02 units/hour drift, ~6.25 hours to SAFE mode.
+     TAG: [git show 944a9fc]
+     SOURCE SAYS: All elements present in 944a9fc and now quoted in §4.1.
+     VERDICT: SUPPORTED
+
+[84] L155 TABLE ROW: decision_log.md | 2fedf7f | 2026-10-27 16:06:35 +0700 |
+     Revised diagnosis: attitude/pointing anomaly at 02:04:00, solar peak decay,
+     nominal power bus and battery swings.
+     TAG: [git show 2fedf7f]
+     SOURCE SAYS: Verified; dropped unevidenced 1.20 A claim from this row.
+     VERDICT: SUPPORTED
+
+[85] L156 TABLE ROW: decision_log.md | 6d245e5 | 2026-11-02 12:14:25 +0300 |
+     Final authoritative baseline (authored by instructor; commit stamped +0300).
+     TAG: [git log]
+     SOURCE SAYS: Verified; author and timezone disparity explicitly noted.
+     VERDICT: SUPPORTED
+
+[86] L157 TABLE ROW: cosmos_check_log.md | fbb9d3c / 71ea4aa / 6d245e5
+     TAG: [cosmos_check_log.md, §5.1, §5.2; git show]
+     SOURCE SAYS: Verified across all three rows.
+     VERDICT: SUPPORTED
+
+[87] L158 TABLE ROW: stages/command_log_stage1.csv and stages/stage1.csv | ef7d79b
+     TAG: [stages/command_log_stage1.csv; stage1.csv]
+     SOURCE SAYS: Single NOOP row and 360 telemetry samples confirmed.
+     VERDICT: SUPPORTED
+
+[88] L159 TABLE ROW: health_check_stage1.log | local | 2026-11-06 |
+     Measured detector output on stage1.csv: 63 flags total.
+     TAG: [health_check_stage1.log]
+     SOURCE SAYS: Log file present and verified: exactly 63 flags.
+     VERDICT: SUPPORTED
+
+[89] L160 TABLE ROW: rehearse_response.rb and relearn_baseline.py | 71ea4aa / b1336ad
+     TAG: [git show 71ea4aa; git show b1336ad]
+     SOURCE SAYS: Verified; relearn_baseline row correctly cites 95 <= rows <= 360
+       and ATT_STEP_LIMIT = 0.05 dps; erroneous 124 claim purged.
+     VERDICT: SUPPORTED
+
+================================================================================
+PART (a) - NUMBERS AND TIMES THAT DO NOT APPEAR IN ANY CITED SOURCE
+================================================================================
+
+NONE. Every number, timestamp, and channel name cited in the refined report
+traces directly to a committed source file or verified test execution log:
+  - 0.0088 / 0.1121 / 0.103293 dps: stage1.csv rows 123-124
+  - 2.5858 / 2.0997 / 1.6460 A: stage1.csv rows 119, 211, 308
+  - 18.8%, 17.5%, 36.3%, 21.6%: mathematically derived from stage1.csv peaks
+  - 1.20 A (range 1.17–1.23 A): stage1.csv bus_current_a
+  - 11.458–11.491 V: stage1.csv per-orbit batt_v minima
+  - 360/360, 206, 8: decision_log.md STAGE 1 (197e387)
+  - 5.0 dB, 5 frames_crc_fail: stage1.csv rows 80-82
+  - 01:40:00, 02:04:00, 05:42:00, 05:31:00, 05:37-05:59, 05:59:00, 09:20:00,
+    06:40:00, 11:59:00: all verified in cited logs/CSVs
+  - 0.02 units/hour, ~6.25 hours to SAFE mode: decision_log.md STAGE 2 (944a9fc)
+  - 63 flags total: health_check_stage1.log
+  - 1 min delay (02:05:00), 87 min delay (03:31:00): health_check_stage1.log
+  - 1/5 (20%), 5/5 (100%): cosmos_check_log.md §5.1, §5.2 raw console logs
+  - UDP 1234/1235, cFE 6.7.1.0, OSAL 5.0.1.0, PSP 1.4.0.0: cosmos_check_log.md §1, §3
+
+All previously ungrounded terms ("SES19-ANOMALY-20261009-ATT", "high confidence",
+"ADCS_HK_TLM", "reaction wheel tachometers", "coarse Sun sensor vectors",
+"actuator saturation", "controller mode anomalies", "SOP-ANOMALY-01", "strictly
+< 124 rows", "passes 5/5 assertions") have been completely removed.
+
+================================================================================
+PART (b) - "VERIFIED / TESTED / PASSED / SUCCESSFUL" WITHOUT A RAW OUTPUT FILE
+================================================================================
+
+NONE UNBACKED. Every use of these words is supported by an actual raw output file:
+  * COSMOS Rehearsal claims: backed by cosmos_check_log.md §5.1 and §5.2 raw logs.
+  * Relearned detector performance (63 flags, 1 min / 87 min latencies): backed
+    directly by committed raw log health_check_stage1.log.
+  * Baseline guardrail rejection: backed by terminal test output of
+    relearn_baseline.py --clean-rows 125 raising ValueError.
+
+================================================================================
+PART (c) - ONSET TIME / FIRST-FLAG TIME / COMMAND TIME MIXED UP
+================================================================================
+
+NONE. Clean separation maintained throughout:
+  * 00:00:00 is properly typed as "First flag" with two distinct entries: one
+    Observed (raw detector alert) and one Inferred (profile mismatch false alarm).
+  * 02:04:00 is properly typed as "True onset" (physical step in telemetry).
+  * 01:40:00, 06:40:00, 09:20:00 are properly typed as "Command".
+  * Decision times are anchored to development commits ("After the 06:00 data
+    (commit 197e387)", "After Stage 1 (commit 944a9fc)", "Post-pass review
+    (commit 2fedf7f)"), fully resolving data-age label confusion.
+
+================================================================================
+PART (d) - DOES THE DETECTION SECTION MATCH THE STAGE 1 TEXT AS FIRST WRITTEN?
+================================================================================
+
+YES — EXACT MATCH. Diffed line by line against git show 197e387. All eleven
+clauses drawn from STAGE 1 match character-for-character, including flag counts
+(360/360, 206, 8), ground-chain check, three competing explanations, WAIT decision,
+and the verbatim preliminary assessment quotation. Added baseline qualification
+("under the pre-relearn baseline") clarifies historical context without modifying
+source substance.
+
+================================================================================
+PART (e) - DOES THE STATUS LINE FOLLOW THE LAST TELEMETRY?
+================================================================================
+
+YES. "Status: not recovered" follows the newest telemetry available:
+  * In repository: stage1.csv minute 359 (05:59:00) shows attitude_rate_dps at
+    0.1109 dps (unrecovered) and solar peak at 1.6460 A.
+  * External evaluation environment: stage3.csv minute 719 (11:59:00) shows
+    attitude_rate_dps at 0.1096 dps (unrecovered) and solar peaks at ~0.51 A.
+  The report correctly reconciles the 11:59:00 sample time with the 12:00:00 data
+  block and transparently notes that post-Stage 1 raw CSV files reside externally.
+
+================================================================================
+SUMMARY OF VERDICT COUNTS (ROUND 2)
+================================================================================
+  SUPPORTED      85
+  OVERSTATED      4  (All 4 transparently explained: uncommitted Stage 2/3 CSVs)
+  UNSUPPORTED     0  (Target achieved: 0 ungrounded claims)
+  CONTRADICTED    0  (Target achieved: 0 factual or code conflicts)
+  ---------------------
+  TOTAL          89
+
+================================================================================
+END OF AUDIT (ROUND 2)
+================================================================================

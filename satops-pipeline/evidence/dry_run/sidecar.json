@@ -1,0 +1,38 @@
+{
+  "pass_id": "DRYRUN_20261119T023104Z",
+  "satellite": "METEOR-M2 3",
+  "norad_id": 57166,
+  "frequency_hz": 137900000,
+  "pipeline_id": "meteor_m2-x_lrpt",
+  "aos_utc": "2026-11-19T02:31:04Z",
+  "los_utc": "2026-11-19T02:31:34Z",
+  "max_elevation_deg": 45.0,
+  "planned_duration_s": 10,
+  "triggered_at_utc": "2026-11-19T02:29:04Z",
+  "trigger_abort_reason": null,
+  "capture_command": "dd if=/tmp/noise120.cs16 of=/tmp/dryrun_env/passes/DRYRUN_20261119T023104Z/raw_baseband_tmp.cs16 bs=1M count=16",
+  "actual_start_utc": "2026-11-19T02:29:04Z",
+  "actual_stop_utc": "2026-11-19T02:29:05Z",
+  "sample_rate_hz": 1024000,
+  "baseband_format": "cs16",
+  "raw_iq_bytes": 16777216,
+  "capture_abort_reason": null,
+  "decode_command": "satdump meteor_m2-x_lrpt baseband /tmp/dryrun_env/passes/DRYRUN_20261119T023104Z/raw_baseband.cs16 /tmp/dryrun_env/passes/DRYRUN_20261119T023104Z/products --samplerate 1024000 --baseband_format cs16",
+  "tool_version": "SatDump v1.2.2",
+  "decode_started_utc": "2026-11-19T02:29:05Z",
+  "decode_ended_utc": "2026-11-19T02:29:05Z",
+  "decode_abort_reason": null,
+  "checked_at_utc": "2026-11-19T02:29:05Z",
+  "outcome": "FAILED",
+  "outcome_reasons": [
+    "no_signal_lock_or_flat_image"
+  ],
+  "checks": {
+    "cadu_bytes": 0,
+    "cadu_frames_decoded": 0,
+    "png_count": 0
+  },
+  "raw_iq_kept": true,
+  "raw_iq_delete_after_utc": "2026-11-26T02:29:05Z",
+  "stored_at_utc": "2026-11-19T02:29:05Z"
+}

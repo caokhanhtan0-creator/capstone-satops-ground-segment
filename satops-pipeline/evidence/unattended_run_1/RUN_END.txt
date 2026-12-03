@@ -1,0 +1,16 @@
+collected_at_utc: 2026-11-22T02:04:17Z
+service_base_dir: <USER_HOME>/dev/satops-internship/satops-pipeline
+run_window_utc: 2026-11-19T17:08:06Z .. 2026-11-21T17:08:06Z
+service_checkout_head: 9c846d78048810f3ee10b62e157e9481043a07f4
+service_checkout_status:
+   D logs/fault_tests.log
+
+== systemctl show
+NRestarts=0
+ExecMainStartTimestamp=Sun 2026-11-22 09:02:02 +07
+ActiveState=active
+ActiveEnterTimestamp=Sun 2026-11-22 09:02:02 +07
+
+== df -h <USER_HOME>/dev/satops-internship/satops-pipeline
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb3       227G   83G  133G  39% /

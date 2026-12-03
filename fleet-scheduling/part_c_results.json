@@ -1,0 +1,134 @@
+{
+  "assumptions": {
+    "assumptions_note": "All downlink rates, onboard backlogs, priority weights, and setup margins are simplified exercise assumptions.",
+    "antennas_per_station": 1,
+    "setup_teardown_s": 0.0,
+    "downlink_rate_mbps": {
+      "METEOR-M2 3": 1.2,
+      "METEOR-M2 4": 1.2,
+      "NOAA 19": 0.67,
+      "NOAA 20 (JPSS-1)": 2.0,
+      "ISS (ZARYA)": 0.5
+    },
+    "default_downlink_rate_mbps": 1.0,
+    "max_pass_backlog_mb": {
+      "METEOR-M2 3": 120.0,
+      "METEOR-M2 4": 120.0,
+      "NOAA 19": 80.0,
+      "NOAA 20 (JPSS-1)": 180.0,
+      "ISS (ZARYA)": 40.0
+    },
+    "default_max_pass_backlog_mb": 100.0,
+    "priority_weight": {
+      "METEOR-M2 3": 1.2,
+      "METEOR-M2 4": 1.2,
+      "NOAA 19": 1.0,
+      "NOAA 20 (JPSS-1)": 1.1,
+      "ISS (ZARYA)": 0.8
+    },
+    "default_priority_weight": 1.0
+  },
+  "max_overlap_depth_per_station": {
+    "Hanoi": 2,
+    "Nairobi": 2,
+    "Svalbard": 2
+  },
+  "strategies": {
+    "earliest_finish": {
+      "strategy": "earliest_finish",
+      "total_candidate_windows": 83,
+      "served_count": 70,
+      "dropped_count": 13,
+      "total_contact_minutes": 585.48,
+      "total_assumed_data_mb": 4963.09,
+      "total_value": 5636.694,
+      "per_station": {
+        "Hanoi": {
+          "candidate_windows": 17,
+          "served_windows": 15,
+          "dropped_windows": 2,
+          "contact_minutes": 118.81,
+          "total_value": 1114.175
+        },
+        "Nairobi": {
+          "candidate_windows": 14,
+          "served_windows": 13,
+          "dropped_windows": 1,
+          "contact_minutes": 108.47,
+          "total_value": 1115.8525
+        },
+        "Svalbard": {
+          "candidate_windows": 52,
+          "served_windows": 42,
+          "dropped_windows": 10,
+          "contact_minutes": 358.2,
+          "total_value": 3406.6665
+        }
+      }
+    },
+    "greedy_value": {
+      "strategy": "greedy_value",
+      "total_candidate_windows": 83,
+      "served_count": 70,
+      "dropped_count": 13,
+      "total_contact_minutes": 607.3,
+      "total_assumed_data_mb": 5702.11,
+      "total_value": 6384.649,
+      "per_station": {
+        "Hanoi": {
+          "candidate_windows": 17,
+          "served_windows": 15,
+          "dropped_windows": 2,
+          "contact_minutes": 122.21,
+          "total_value": 1210.27
+        },
+        "Nairobi": {
+          "candidate_windows": 14,
+          "served_windows": 13,
+          "dropped_windows": 1,
+          "contact_minutes": 112.77,
+          "total_value": 1150.8925
+        },
+        "Svalbard": {
+          "candidate_windows": 52,
+          "served_windows": 42,
+          "dropped_windows": 10,
+          "contact_minutes": 372.32,
+          "total_value": 4023.4865
+        }
+      }
+    },
+    "weighted_dp": {
+      "strategy": "weighted_dp",
+      "total_candidate_windows": 83,
+      "served_count": 70,
+      "dropped_count": 13,
+      "total_contact_minutes": 607.3,
+      "total_assumed_data_mb": 5702.11,
+      "total_value": 6384.649,
+      "per_station": {
+        "Hanoi": {
+          "candidate_windows": 17,
+          "served_windows": 15,
+          "dropped_windows": 2,
+          "contact_minutes": 122.21,
+          "total_value": 1210.27
+        },
+        "Nairobi": {
+          "candidate_windows": 14,
+          "served_windows": 13,
+          "dropped_windows": 1,
+          "contact_minutes": 112.77,
+          "total_value": 1150.8925
+        },
+        "Svalbard": {
+          "candidate_windows": 52,
+          "served_windows": 42,
+          "dropped_windows": 10,
+          "contact_minutes": 372.32,
+          "total_value": 4023.4865
+        }
+      }
+    }
+  }
+}

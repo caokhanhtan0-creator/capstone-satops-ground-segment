@@ -1,0 +1,168 @@
+{
+ "incident_id": "INC-STAGE1-ATT-001",
+ "clock": "replay (scenario time, not wall clock)",
+ "built_at_utc": "2026-10-09T04:30:00Z",
+ "newest_row_utc": "2026-10-09T02:06:00Z",
+ "data_age_s": 8640,
+ "stale_limit_s": 3600,
+ "limits": {
+  "max_evidence_items": 12,
+  "max_packet_chars": 6000
+ },
+ "window": {
+  "start_utc": "2026-10-09T01:38:00Z",
+  "end_utc": "2026-10-09T02:06:00Z"
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "flag",
+   "check": "attitude_step_rule",
+   "channel": "attitude_rate_dps",
+   "time_utc": "2026-10-09T02:05:00Z",
+   "severity": "OUT_OF_RANGE",
+   "detector_reason": "Attitude rate level changed by +0.099 dps (from ~0.010 to ~0.109); threshold 0.03 dps",
+   "reference_source": {
+    "file": "anomaly-scenario/stages/stage1.csv",
+    "first_line": 97,
+    "last_line": 126
+   },
+   "reference_median": 0.00992,
+   "recent_source": {
+    "file": "anomaly-scenario/stages/stage1.csv",
+    "first_line": 125,
+    "last_line": 127
+   },
+   "recent_median": 0.10894,
+   "delta": 0.09902,
+   "threshold": 0.03,
+   "source_ref": "anomaly-scenario/stages/stage1.csv:125-127 (recent), anomaly-scenario/stages/stage1.csv:97-126 (reference), health-monitoring/thresholds.json:12",
+   "ref_expect": [
+    {
+     "ref": "health-monitoring/thresholds.json:12",
+     "text": "attitude_step_dps"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-scenario/stages/stage1.csv",
+    "first_line": 100,
+    "last_line": 128
+   },
+   "source_ref": "anomaly-scenario/stages/stage1.csv:100-128",
+   "channels": {
+    "attitude_rate_dps": {
+     "n": 29,
+     "min": 0.00588,
+     "median": 0.0099,
+     "max": 0.11209
+    }
+   },
+   "split": {
+    "column": "attitude_rate_dps",
+    "line": 126,
+    "time_utc": "2026-10-09T02:04:00Z",
+    "before_median": 0.00945,
+    "after_median": 0.11028,
+    "delta": 0.10083
+   }
+  },
+  {
+   "id": "E3",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-scenario/stages/stage1.csv",
+    "first_line": 100,
+    "last_line": 128
+   },
+   "source_ref": "anomaly-scenario/stages/stage1.csv:100-128",
+   "channels": {
+    "bus_current_a": {
+     "n": 29,
+     "min": 1.18502,
+     "median": 1.19896,
+     "max": 1.21879
+    },
+    "batt_v": {
+     "n": 29,
+     "min": 11.49,
+     "median": 11.5463,
+     "max": 11.91151
+    }
+   }
+  },
+  {
+   "id": "E4",
+   "kind": "commands",
+   "items": [
+    {
+     "time_utc": "2026-10-09T01:40:00Z",
+     "command": "NO_OP",
+     "status": "SUCCESS",
+     "source_ref": "anomaly-scenario/stages/command_log_stage1.csv:2"
+    }
+   ],
+   "ref_expect": [
+    {
+     "ref": "anomaly-scenario/stages/command_log_stage1.csv:2",
+     "text": "NO_OP"
+    }
+   ],
+   "note": "commands logged inside the window"
+  },
+  {
+   "id": "E5",
+   "kind": "ground",
+   "source": {
+    "file": "anomaly-scenario/stages/stage1.csv",
+    "first_line": 100,
+    "last_line": 128
+   },
+   "source_ref": "anomaly-scenario/stages/stage1.csv:100-128",
+   "channels": {
+    "rx_snr_db": {
+     "n": 29,
+     "min": 13.51497,
+     "median": 14.97135,
+     "max": 16.50168
+    },
+    "frames_received": {
+     "n": 29,
+     "min": 60.0,
+     "median": 60.0,
+     "max": 60.0
+    },
+    "frames_crc_fail": {
+     "n": 29,
+     "min": 0.0,
+     "median": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  {
+   "id": "E6",
+   "kind": "flag_summary",
+   "counts_by_check": {
+    "large_residual": 108,
+    "residual_zscore": 28,
+    "attitude_step_rule": 1
+   },
+   "run": {
+    "module": "health-monitoring/health_check.py",
+    "csv": "anomaly-scenario/stages/stage1.csv",
+    "window_start": "2026-10-09 01:38:00",
+    "window_end": "2026-10-09 02:06:00"
+   },
+   "note": "all flags the detector raised inside the window, counted by rule; individual flags appear only when listed as their own item"
+  }
+ ],
+ "not_available": [
+  "reaction_wheel_speeds_rpm",
+  "gyro_bias_dps",
+  "satops_pipeline_pass_sidecar_for_window"
+ ]
+}

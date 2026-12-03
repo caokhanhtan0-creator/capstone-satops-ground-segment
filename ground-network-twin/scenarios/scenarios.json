@@ -1,0 +1,108 @@
+{
+  "fixed_before_experiment": true,
+  "description": "Fixed 8-scenario benchmark suite (S1-S5 original + S6-S8 added post-review to test e=10s, e=30s, and greedy-trap intervals without policy tuning).",
+  "horizon_s": 86400.0,
+  "scenarios": [
+    {
+      "scenario_id": "S1_normal_day",
+      "name": "S1 Normal Day",
+      "group": "original",
+      "description": "All 3 stations online for 24h, zero prediction error (e = 0 s), no mid-day urgent requests.",
+      "prediction_error_s": 0.0,
+      "outages": [],
+      "urgent_requests": []
+    },
+    {
+      "scenario_id": "S2_outage",
+      "name": "S2 Station Outage",
+      "group": "original",
+      "description": "Svalbard goes offline from 08:00:00Z (28800 s) to 16:00:00Z (57600 s), affecting 19 predicted passes.",
+      "prediction_error_s": 0.0,
+      "outages": [
+        {
+          "station": "Svalbard",
+          "start_s": 28800.0,
+          "end_s": 57600.0
+        }
+      ],
+      "urgent_requests": []
+    },
+    {
+      "scenario_id": "S3_urgent_request",
+      "name": "S3 Urgent Request",
+      "group": "original",
+      "description": "At 09:50:00Z (35400 s), METEOR-M2 4 receives 400 MB urgent backlog with cap 250 MB/pass and priority weight 3.5.",
+      "prediction_error_s": 0.0,
+      "outages": [],
+      "urgent_requests": [
+        {
+          "trigger_s": 35400.0,
+          "satellite": "METEOR-M2 4",
+          "extra_backlog_mb": 400.0,
+          "new_max_pass_backlog_mb": 250.0,
+          "new_priority_weight": 3.5
+        }
+      ]
+    },
+    {
+      "scenario_id": "S4_prediction_error",
+      "name": "S4 Prediction Error (20 s)",
+      "group": "original",
+      "description": "All stations online, but every contact window suffers e = 20.0 s boundary error at each end (40.0 s lost per pass).",
+      "prediction_error_s": 20.0,
+      "outages": [],
+      "urgent_requests": []
+    },
+    {
+      "scenario_id": "S5_combined",
+      "name": "S5 Combined Stress",
+      "group": "original",
+      "description": "Svalbard outage [28800 s, 57600 s), METEOR-M2 4 urgent request at 35400 s, and e = 10.0 s prediction error at each end.",
+      "prediction_error_s": 10.0,
+      "outages": [
+        {
+          "station": "Svalbard",
+          "start_s": 28800.0,
+          "end_s": 57600.0
+        }
+      ],
+      "urgent_requests": [
+        {
+          "trigger_s": 35400.0,
+          "satellite": "METEOR-M2 4",
+          "extra_backlog_mb": 400.0,
+          "new_max_pass_backlog_mb": 250.0,
+          "new_priority_weight": 3.5
+        }
+      ]
+    },
+    {
+      "scenario_id": "S6_error_10s",
+      "name": "S6 Prediction Error (10 s)",
+      "group": "post_review_new",
+      "description": "New scenario testing smaller symmetric prediction error e = 10.0 s at each end (20.0 s lost per pass) with all stations online.",
+      "prediction_error_s": 10.0,
+      "outages": [],
+      "urgent_requests": []
+    },
+    {
+      "scenario_id": "S7_error_30s",
+      "name": "S7 Prediction Error (30 s)",
+      "group": "post_review_new",
+      "description": "New scenario testing larger symmetric prediction error e = 30.0 s at each end (60.0 s lost per pass) with all stations online.",
+      "prediction_error_s": 30.0,
+      "outages": [],
+      "urgent_requests": []
+    },
+    {
+      "scenario_id": "S8_greedy_trap_pattern",
+      "name": "S8 Greedy-Trap Window Pattern",
+      "group": "post_review_new",
+      "windows_csv": "ground-network-twin/scenarios/s8_greedy_trap_windows.csv",
+      "description": "New scenario with 6 triple-straddling W1/W2/W3 clusters where high-value straddling pass W2 lures greedy P2 away from disjoint pair W1+W3.",
+      "prediction_error_s": 0.0,
+      "outages": [],
+      "urgent_requests": []
+    }
+  ]
+}

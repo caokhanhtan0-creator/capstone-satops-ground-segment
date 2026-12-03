@@ -1,0 +1,3229 @@
+[13:41:01 - 20/11/2026] [32m(I)    _____       __  ____                      [m
+[13:41:01 - 20/11/2026] [32m(I)   / ___/____ _/ /_/ __ \__  ______ ___  ____ [m
+[13:41:01 - 20/11/2026] [32m(I)   \__ \/ __ `/ __/ / / / / / / __ `__ \/ __ \[m
+[13:41:01 - 20/11/2026] [32m(I)  ___/ / /_/ / /_/ /_/ / /_/ / / / / / / /_/ /[m
+[13:41:01 - 20/11/2026] [32m(I) /____/\__,_/\__/_____/\__,_/_/ /_/ /_/ .___/ [m
+[13:41:01 - 20/11/2026] [32m(I)                                     /_/      [m
+[13:41:01 - 20/11/2026] [32m(I) Starting SatDump v1.2.2[m
+[13:41:01 - 20/11/2026] [32m(I) [m
+[13:41:01 - 20/11/2026] [32m(I) Loading config /usr/share/satdump/satdump_cfg.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading user settings <USER_HOME>/.config/satdump/settings.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading plugins from /usr/lib/satdump/plugins[m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/librtlsdr_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin rtlsdr_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libtubsat_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin tubsat_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libgk2a_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin gk2a_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libsimd_avx2.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin simd_avx2 loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libremote_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin remote_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libdscovr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin dscovr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libmeteosat_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin meteosat_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libfengyun4_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin fenyun4_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libwsf_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin wsf_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libelektro_arktika_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin elektro_arktika_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libmeteor_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin meteor_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libothers_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin others_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libportaudio_audio_sink.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin rtaudio_audio_sink loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libspacex_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin spacex_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libmats_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin mats_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libanalog_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin analog_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libairspy_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin airspy_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libmirisdr_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin mirisdr_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/liblandsat_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin landsat_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libcluster_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin cluster_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libdmsp_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin dmsp_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libairspyhf_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin airspyhf_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libsdrpp_server_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin spyserver_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libjason3_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin jason3_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/liboceansat_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin oceansat_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libspyserver_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin spyserver_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libproba_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin proba_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libgoes_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin goes_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libsimd_sse41.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin simd_sse41 loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libeos_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin eos_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/liblimesdr_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin limesdr_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libhackrf_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin hackrf_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libjpss_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin jpss_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libofficial_products_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin official_products_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libfengyun3_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin fengyun3_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libumka_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin umka_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libcpp_compos_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin standard_cpp_compos loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libnet_source_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin network_source_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libgcom_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin gcom_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libhimawari_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin himawari_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libstereo_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin stereo_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libcubesat_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin cubesat_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libfengyun2_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin fengyun2_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libinmarsat_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin inmarsat_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libusrp_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin usrp_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/liborbcomm_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin orbcomm_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/librtltcp_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin rtltcp_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/librfnm_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin rfnm_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libgeonetcast_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin geonetcast_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libhinode_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin hinode_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libofficial_products_loader_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin official_products_loader_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libbladerf_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin bladerf_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libnoaa_metop_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin noaa_metop_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libaws_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin aws_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libaim_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin aim_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libbluewalker3_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin bluewalker3_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libplutosdr_sdr_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin plutosdr_sdr_support loaded![m
+[13:41:01 - 20/11/2026] [37m(T) Loading plugin /usr/lib/satdump/plugins/libdvb_support.so...[m
+[13:41:01 - 20/11/2026] [37m(T) Plugin dvb_support loaded![m
+[13:41:01 - 20/11/2026] [36m(D) Loaded plugins (57) : [m
+[13:41:01 - 20/11/2026] [36m(D)  - aim_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - airspy_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - airspyhf_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - analog_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - aws_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - bladerf_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - bluewalker3_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - cluster_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - cubesat_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - dmsp_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - dscovr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - dvb_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_arktika_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - eos_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun2_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - fenyun4_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - gcom_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - geonetcast_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - gk2a_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - hackrf_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - himawari_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - hinode_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - jason3_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - jpss_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - landsat_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - limesdr_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - mats_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteosat_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - mirisdr_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - network_source_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_metop_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - oceansat_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - official_products_loader_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - official_products_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - others_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - plutosdr_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - proba_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - remote_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - rfnm_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - rtaudio_audio_sink[m
+[13:41:01 - 20/11/2026] [36m(D)  - rtlsdr_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - rtltcp_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - simd_avx2[m
+[13:41:01 - 20/11/2026] [36m(D)  - simd_sse41[m
+[13:41:01 - 20/11/2026] [36m(D)  - spacex_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - spyserver_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - standard_cpp_compos[m
+[13:41:01 - 20/11/2026] [36m(D)  - stereo_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - tubsat_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - umka_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - usrp_sdr_support[m
+[13:41:01 - 20/11/2026] [36m(D)  - wsf_support[m
+[13:41:01 - 20/11/2026] [36m(D) Registered modules (102) : [m
+[13:41:01 - 20/11/2026] [36m(D)  - aim_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - angels_argos[m
+[13:41:01 - 20/11/2026] [36m(D)  - aqua_db_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - aws_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - ax25_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - bw3_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - ccsds_conv_concat_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - ccsds_ldpc_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - ccsds_simple_psk_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - ccsds_turbo_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - cloudsat_cpr[m
+[13:41:01 - 20/11/2026] [36m(D)  - cluster_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - coriolis_windsat[m
+[13:41:01 - 20/11/2026] [36m(D)  - cryosat_siral[m
+[13:41:01 - 20/11/2026] [36m(D)  - dmsp_rtd_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - dmsp_rtd_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - dscovr_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - dvbs2_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - dvbs2_ts_extractor[m
+[13:41:01 - 20/11/2026] [36m(D)  - dvbs_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_arktika_msugs[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_lrit_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - eos_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - falcon_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun_ahrpt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun_mpt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun_svissr_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun_svissr_image_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - fsk_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - fy3_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - fy4_lrit_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - gcom1_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - generic_analog_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - geonetcast_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - geoscan_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - geoscan_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - gk2a_lrit_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_grb_cadu_extractor[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_grb_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_gvar_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_gvar_image_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_lrit_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_mdl_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_sd_image_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesn_sd_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesr_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - himawaricast_data_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - hinode_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_aero_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_aero_parser[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_stdc_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_stdc_parser[m
+[13:41:01 - 20/11/2026] [36m(D)  - jason3_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - jpss_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - ldcm_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - lucky7_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - lucky7_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - mats_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_hrpt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_lrpt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_msumr_lrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_qpsk_kmss_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_xband_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_xband_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - metop_ahrpt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - metop_dump_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - metop_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - msg_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - network_client[m
+[13:41:01 - 20/11/2026] [36m(D)  - network_server[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_apt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_apt_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_dsb_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_gac_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_hrpt_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - oceansat2_db_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - oceansat_ocm[m
+[13:41:01 - 20/11/2026] [36m(D)  - off2pro[m
+[13:41:01 - 20/11/2026] [36m(D)  - orb_decoder_test[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_plotter[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_stx_auto_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_stx_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - pm_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - proba_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - products_processor[m
+[13:41:01 - 20/11/2026] [36m(D)  - psk_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - s2_udp_cadu_extractor[m
+[13:41:01 - 20/11/2026] [36m(D)  - saral_argos[m
+[13:41:01 - 20/11/2026] [36m(D)  - scisat1_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - sdpsk_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - soft2hard[m
+[13:41:01 - 20/11/2026] [36m(D)  - spacex_tlm_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - spino_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - stereo_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - terra_db_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - tubin_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - umka1_decoder[m
+[13:41:01 - 20/11/2026] [36m(D)  - wsfm_instruments[m
+[13:41:01 - 20/11/2026] [36m(D)  - xfsk_burst_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - xrit_goesrecv_publisher[m
+[13:41:01 - 20/11/2026] [32m(I) Loading system pipelines from /usr/share/satdump/pipelines[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Tianwen.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/MetOp.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Work-In-Progress.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/VERONIKA.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/DMSP.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/WSF-M.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Insat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/NOAA.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Oceansat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/FengYun-2.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Cloudsat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/LandSat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/AWS.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/UmKA.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/ODIN.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Stereo.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/MSG.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/JPSS.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/AIM.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Inmarsat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Iris.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/ORX.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Sonate-2.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Others.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Integral.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/XMM-Newton.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Jason-3.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/GCOM.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/MATS.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/SLIM.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Hinode.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/FengYun-3.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Sentinel-6.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Cryosat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/FORMOSAT.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Coriolis.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Cosmos.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Aditya.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/ViaSat.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Elektro_Arktika.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/GOES.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Psyche.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/EOS.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/SpaceX.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/SAOCOM.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/GeoNetCast.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Orion.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/FengYun-4.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Peregrine.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/TGO.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Juice.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/KPLO.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/TUBSAT.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Test.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/DSCOVR.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Chandrayaan.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Queqiao.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/BlueWalker3.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Himawari.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/IM-1.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Lucky7.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/DVB_Test.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Orbcomm.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Proba.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/ACE.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Meteor-M.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/GK2A.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Cluster.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Geoscan.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/Hera.json[m
+[13:41:01 - 20/11/2026] [37m(T) Found system pipeline file /usr/share/satdump/pipelines/UVSQ.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/ACE.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/AIM.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/AWS.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Aditya.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/BlueWalker3.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Chandrayaan.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Cloudsat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Cluster.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Coriolis.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Cosmos.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Cryosat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/DMSP.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/DSCOVR.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/DVB_Test.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/EOS.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Elektro_Arktika.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/FORMOSAT.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/FengYun-2.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/FengYun-3.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/FengYun-4.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/GCOM.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/GK2A.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/GOES.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/GeoNetCast.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Geoscan.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Hera.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Himawari.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Hinode.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/IM-1.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Inmarsat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Insat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Integral.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Iris.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/JPSS.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Jason-3.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Juice.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/KPLO.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/LandSat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Lucky7.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/MATS.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/MSG.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/MetOp.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Meteor-M.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/NOAA.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/ODIN.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/ORX.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Oceansat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Orbcomm.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Orion.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Others.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Peregrine.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Proba.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Psyche.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Queqiao.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/SAOCOM.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/SLIM.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Sentinel-6.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Sonate-2.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/SpaceX.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Stereo.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/TGO.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/TUBSAT.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Test.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Tianwen.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/UVSQ.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/UmKA.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/VERONIKA.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/ViaSat.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/WSF-M.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/Work-In-Progress.json[m
+[13:41:01 - 20/11/2026] [32m(I) Loading pipelines from file /usr/share/satdump/pipelines/XMM-Newton.json[m
+[13:41:01 - 20/11/2026] [36m(D) Registered pipelines :[m
+[13:41:01 - 20/11/2026] [36m(D)  - ace_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - adityal1_tlm_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - aeolus_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - aim_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - spino_2400[m
+[13:41:01 - 20/11/2026] [36m(D)  - angels_l_band[m
+[13:41:01 - 20/11/2026] [36m(D)  - aqua_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - arktika_ggak[m
+[13:41:01 - 20/11/2026] [36m(D)  - arktika_rdas[m
+[13:41:01 - 20/11/2026] [36m(D)  - aura_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - aws_pfm[m
+[13:41:01 - 20/11/2026] [36m(D)  - bluewalker3_narrow[m
+[13:41:01 - 20/11/2026] [36m(D)  - bluewalker3_wide[m
+[13:41:01 - 20/11/2026] [36m(D)  - CALIPSO[m
+[13:41:01 - 20/11/2026] [36m(D)  - cfosat1_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - chandrayaan3_link_1k[m
+[13:41:01 - 20/11/2026] [36m(D)  - chandrayaan3_link_2k[m
+[13:41:01 - 20/11/2026] [36m(D)  - chandrayaan3_link_4k[m
+[13:41:01 - 20/11/2026] [36m(D)  - chandrayaan3_link_8k[m
+[13:41:01 - 20/11/2026] [36m(D)  - cheops_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - chinese_spaceplane_sband[m
+[13:41:01 - 20/11/2026] [36m(D)  - cloudsat_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - cluster_hr_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - cluster_lr_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - colibri_s_uhf[m
+[13:41:01 - 20/11/2026] [36m(D)  - coriolis_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - cosmos_2558_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - cosmos_2518_sband[m
+[13:41:01 - 20/11/2026] [36m(D)  - crew_dragon_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - cryosat_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - off2pro[m
+[13:41:01 - 20/11/2026] [36m(D)  - dmsp_rtd[m
+[13:41:01 - 20/11/2026] [36m(D)  - dscovr_hr[m
+[13:41:01 - 20/11/2026] [36m(D)  - dscovr_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - dvbs_test[m
+[13:41:01 - 20/11/2026] [36m(D)  - dvbs2_test[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_ggak[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_hrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_lrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - elektro_rdas[m
+[13:41:01 - 20/11/2026] [36m(D)  - eumetcast_africa[m
+[13:41:01 - 20/11/2026] [36m(D)  - falcon9_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun_svissr[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_ab_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_abc_dpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_abc_mpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_c_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_d_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_d_dpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_e_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_e_dpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_f_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_f_dpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_g_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_tlm_old[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun3_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun4_a_hrit23[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun4_a_lrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - fengyun4_b_lrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - formosat5_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - formosat7_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - gcom_s_band[m
+[13:41:01 - 20/11/2026] [36m(D)  - gcom_c1_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - gcom_w1_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - generic_analog_demod[m
+[13:41:01 - 20/11/2026] [36m(D)  - geonetcast[m
+[13:41:01 - 20/11/2026] [36m(D)  - gfsk_test[m
+[13:41:01 - 20/11/2026] [36m(D)  - gk2a_cdas[m
+[13:41:01 - 20/11/2026] [36m(D)  - gk2a_hrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - gk2a_lrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - gk2a_lrit_tcp[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_gvar[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesn_cda[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_lrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_mdl[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesn_sd[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesn_sounder[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesr_cda[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesr_cda_4k[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_grb[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_hrit[m
+[13:41:01 - 20/11/2026] [36m(D)  - goes_hrit_tcp[m
+[13:41:01 - 20/11/2026] [36m(D)  - goesr_raw[m
+[13:41:01 - 20/11/2026] [36m(D)  - grace_fo_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - hera_x_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - himawaricast[m
+[13:41:01 - 20/11/2026] [36m(D)  - hinode_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - hinode_s_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - horizon_uhf[m
+[13:41:01 - 20/11/2026] [36m(D)  - im1_s_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_aero_6[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_aero_12[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_aero_105[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_aero_84[m
+[13:41:01 - 20/11/2026] [36m(D)  - inmarsat_std_c[m
+[13:41:01 - 20/11/2026] [36m(D)  - insat_3d_imager[m
+[13:41:01 - 20/11/2026] [36m(D)  - inspiresat7_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - integral_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - iris_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - iris_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - jason3_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - jpss_hrd[m
+[13:41:01 - 20/11/2026] [36m(D)  - jpss_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - juice_x_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - kplo_sband_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - landsat_ldcm_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - landsat_ldcm_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - lucky7_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - tgo_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - mats_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_hrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_m2_lrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_m2-x_lrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_m2-x_lrpt_80k[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_m_kmss_bpsk_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_m_kmss_qpsk_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - meteor_m_mtvza_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - metop_ahrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - metop_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - msg_raw[m
+[13:41:01 - 20/11/2026] [36m(D)  - neossat_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_apt[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_dsb[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_gac[m
+[13:41:01 - 20/11/2026] [36m(D)  - noaa_hrpt[m
+[13:41:01 - 20/11/2026] [36m(D)  - oceansat2_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - oceansat3_argos[m
+[13:41:01 - 20/11/2026] [36m(D)  - oceansat3_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - odin_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - ominous_orb[m
+[13:41:01 - 20/11/2026] [36m(D)  - ops_sat_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_stx[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_stx_auto[m
+[13:41:01 - 20/11/2026] [36m(D)  - orbcomm_stx_auto_plotter[m
+[13:41:01 - 20/11/2026] [36m(D)  - orion_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - orx_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - gazelle_l_band[m
+[13:41:01 - 20/11/2026] [36m(D)  - paz_s_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - peregrine_x_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - pretty_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - prisma_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - proba1_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - proba2_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - probav_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - probav_x_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - pvcc_s_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - pvcc_x_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - psyche_hr[m
+[13:41:01 - 20/11/2026] [36m(D)  - queqiao2_bpsk_science_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - queqiao2_oqpsk_science_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - queqiao2_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - rtumirea1_uhf[m
+[13:41:01 - 20/11/2026] [36m(D)  - saocom_1ab_tlm_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - saral_l_band[m
+[13:41:01 - 20/11/2026] [36m(D)  - scisat1_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - sentinel6_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - sentinel6_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - slim_tlm_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - smap_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - smos_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - smos_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - sonate2_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - starship_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - stereo_hr[m
+[13:41:01 - 20/11/2026] [36m(D)  - stereo_lr[m
+[13:41:01 - 20/11/2026] [36m(D)  - stratosat_tk1_uhf[m
+[13:41:01 - 20/11/2026] [36m(D)  - npp_hrd[m
+[13:41:01 - 20/11/2026] [36m(D)  - swot_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - syracuse3b_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - terra_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - test_custom[m
+[13:41:01 - 20/11/2026] [36m(D)  - tiahne1_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - tianwen1_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - timed_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - tubin_x_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - tusur_go_uhf[m
+[13:41:01 - 20/11/2026] [36m(D)  - umka_1_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - veronika_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - viasat3_tlm_12200[m
+[13:41:01 - 20/11/2026] [36m(D)  - viasat3_tlm[m
+[13:41:01 - 20/11/2026] [36m(D)  - vizard_ion_uhf[m
+[13:41:01 - 20/11/2026] [36m(D)  - wsf_m_db[m
+[13:41:01 - 20/11/2026] [36m(D)  - xmm_newton_s_link[m
+[13:41:01 - 20/11/2026] [36m(D)  - youthsat_dump[m
+[13:41:01 - 20/11/2026] [36m(D)  - yunhai_ahrpt[m
+[13:41:01 - 20/11/2026] [32m(I) Found OpenCL Devices (0) :[m
+[13:41:01 - 20/11/2026] [32m(I) Loading TLEs from <USER_HOME>/.config/satdump/satdump_tles.txt[m
+[13:41:01 - 20/11/2026] [32m(I) 15854 TLEs loaded![m
+[13:41:01 - 20/11/2026] [32m(I) http://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle[m
+[13:50:04 - 20/11/2026] [32m(I) http://www.celestrak.org/NORAD/elements/gp.php?CATNR=29499[m
+[13:50:05 - 20/11/2026] [32m(I) Failed getting TLEs. Retrying...[m
+[13:50:05 - 20/11/2026] [31m[1m(E) Error updating TLE for 29499. Ignoring![m
+[13:50:05 - 20/11/2026] [32m(I) http://www.celestrak.org/NORAD/elements/gp.php?CATNR=35865[m
+[13:50:07 - 20/11/2026] [32m(I) Failed getting TLEs. Retrying...[m
+[13:50:07 - 20/11/2026] [31m[1m(E) Error updating TLE for 35865. Ignoring![m
+[13:50:07 - 20/11/2026] [32m(I) Saving user config at <USER_HOME>/.config/satdump/settings.json[m
+[13:50:07 - 20/11/2026] [32m(I) 15851 TLEs loaded![m
+[INFO] [UHD] linux; GNU C++ version 11.2.0; Boost_107400; UHD_4.1.0.5-3
+[13:50:08 - 20/11/2026] [36m(D) Device File Source[m
+[13:50:08 - 20/11/2026] [36m(D) Device Network Source[m
+[13:50:08 - 20/11/2026] [36m(D) Device PlutoSDR IP[m
+[13:50:08 - 20/11/2026] [36m(D) Device Generic RTL2832U #77771111153705700[m
+[13:50:08 - 20/11/2026] [36m(D) Device RTL-TCP[m
+[13:50:08 - 20/11/2026] [36m(D) Device SDR++ Server[m
+[13:50:08 - 20/11/2026] [36m(D) Device SpyServer[m
+Detached kernel driver
+Found Fitipower FC0013 tuner
+[13:50:08 - 20/11/2026] [36m(D) Set RTL-SDR samplerate to 1024000[m
+[13:50:08 - 20/11/2026] [36m(D) Set RTL-SDR frequency to 137900000[m
+[13:50:08 - 20/11/2026] [36m(D) Set RTL-SDR Bias to 0[m
+[13:50:08 - 20/11/2026] [36m(D) Set RTL-SDR AGC to 0[m
+[13:50:08 - 20/11/2026] [36m(D) Set RTL-SDR Gain to 19.7[m
+[13:50:08 - 20/11/2026] [37m(T) RTL-SDR Buffer size 17408[m
+Allocating 15 zero-copy buffers
+[13:50:08 - 20/11/2026] [32m(I) Wrote 0 MB[m
+[13:50:08 - 20/11/2026] [32m(I) Wrote 0 MB[m
+[13:50:08 - 20/11/2026] [32m(I) Wrote 0 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 5 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 5 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 6 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 6 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 6 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 7 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 7 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 8 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 8 MB[m
+[13:50:10 - 20/11/2026] [32m(I) Wrote 9 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 13 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 13 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 14 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 14 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 15 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 15 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 16 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 16 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 16 MB[m
+[13:50:12 - 20/11/2026] [32m(I) Wrote 17 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 21 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 22 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 22 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 23 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 23 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 23 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 24 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 24 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 25 MB[m
+[13:50:14 - 20/11/2026] [32m(I) Wrote 25 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 29 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 30 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 30 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 31 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 31 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 32 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 32 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 32 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 33 MB[m
+[13:50:16 - 20/11/2026] [32m(I) Wrote 33 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 38 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 38 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 39 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 39 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 39 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 40 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 40 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 41 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 41 MB[m
+[13:50:18 - 20/11/2026] [32m(I) Wrote 41 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 46 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 46 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 47 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 47 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 48 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 48 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 48 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 49 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 49 MB[m
+[13:50:20 - 20/11/2026] [32m(I) Wrote 50 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 54 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 55 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 55 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 55 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 56 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 56 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 57 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 57 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 57 MB[m
+[13:50:22 - 20/11/2026] [32m(I) Wrote 58 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 62 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 63 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 63 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 64 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 64 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 64 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 65 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 65 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 66 MB[m
+[13:50:24 - 20/11/2026] [32m(I) Wrote 66 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 71 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 71 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 71 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 72 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 72 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 73 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 73 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 73 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 74 MB[m
+[13:50:26 - 20/11/2026] [32m(I) Wrote 74 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 79 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 79 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 80 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 80 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 80 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 81 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 81 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 82 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 82 MB[m
+[13:50:28 - 20/11/2026] [32m(I) Wrote 82 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 87 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 87 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 88 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 88 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 89 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 89 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 89 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 90 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 90 MB[m
+[13:50:30 - 20/11/2026] [32m(I) Wrote 91 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 95 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 96 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 96 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 96 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 97 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 97 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 98 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 98 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 98 MB[m
+[13:50:32 - 20/11/2026] [32m(I) Wrote 99 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 103 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 104 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 104 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 105 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 105 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 105 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 106 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 106 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 107 MB[m
+[13:50:34 - 20/11/2026] [32m(I) Wrote 107 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 112 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 112 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 112 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 113 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 113 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 114 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 114 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 114 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 115 MB[m
+[13:50:36 - 20/11/2026] [32m(I) Wrote 115 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 120 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 120 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 121 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 121 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 121 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 122 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 122 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 123 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 123 MB[m
+[13:50:38 - 20/11/2026] [32m(I) Wrote 123 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 128 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 128 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 129 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 129 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 130 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 130 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 130 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 131 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 131 MB[m
+[13:50:40 - 20/11/2026] [32m(I) Wrote 132 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 136 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 137 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 137 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 137 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 138 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 138 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 139 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 139 MB[m
+[13:50:42 - 20/11/2026] [32m(I) Wrote 139 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 144 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 144 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 145 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 145 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 146 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 146 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 146 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 147 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 147 MB[m
+[13:50:44 - 20/11/2026] [32m(I) Wrote 148 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 152 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 153 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 153 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 153 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 154 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 154 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 155 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 155 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 155 MB[m
+[13:50:46 - 20/11/2026] [32m(I) Wrote 156 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 160 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 161 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 161 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 162 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 162 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 162 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 163 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 163 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 164 MB[m
+[13:50:48 - 20/11/2026] [32m(I) Wrote 164 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 169 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 169 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 169 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 170 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 170 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 171 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 171 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 171 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 172 MB[m
+[13:50:50 - 20/11/2026] [32m(I) Wrote 172 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 177 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 177 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 178 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 178 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 178 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 179 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 179 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 180 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 180 MB[m
+[13:50:52 - 20/11/2026] [32m(I) Wrote 181 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 185 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 185 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 186 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 186 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 187 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 187 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 188 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 188 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 188 MB[m
+[13:50:54 - 20/11/2026] [32m(I) Wrote 189 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 193 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 194 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 194 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 194 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 195 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 195 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 196 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 196 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 197 MB[m
+[13:50:56 - 20/11/2026] [32m(I) Wrote 197 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 201 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 202 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 202 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 203 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 203 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 203 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 204 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 204 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 205 MB[m
+[13:50:58 - 20/11/2026] [32m(I) Wrote 205 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 210 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 210 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 210 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 211 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 211 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 212 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 212 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 213 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 213 MB[m
+[13:51:00 - 20/11/2026] [32m(I) Wrote 213 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 218 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 218 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 219 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 219 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 220 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 220 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 220 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 221 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 221 MB[m
+[13:51:02 - 20/11/2026] [32m(I) Wrote 222 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 226 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 226 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 227 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 227 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 228 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 228 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 229 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 229 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 229 MB[m
+[13:51:04 - 20/11/2026] [32m(I) Wrote 230 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 234 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 235 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 235 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 236 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 236 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 236 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 237 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 237 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 238 MB[m
+[13:51:06 - 20/11/2026] [32m(I) Wrote 238 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 242 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 243 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 243 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 244 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 244 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 245 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 245 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 245 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 246 MB[m
+[13:51:08 - 20/11/2026] [32m(I) Wrote 246 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 251 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 251 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 252 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 252 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 252 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 253 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 253 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 254 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 254 MB[m
+[13:51:10 - 20/11/2026] [32m(I) Wrote 254 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 259 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 259 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 260 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 260 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 261 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 261 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 261 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 262 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 262 MB[m
+[13:51:12 - 20/11/2026] [32m(I) Wrote 263 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 267 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 268 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 268 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 268 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 269 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 269 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 270 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 270 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 270 MB[m
+[13:51:14 - 20/11/2026] [32m(I) Wrote 271 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 275 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 276 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 276 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 277 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 277 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 277 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 278 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 278 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 279 MB[m
+[13:51:16 - 20/11/2026] [32m(I) Wrote 279 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 284 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 284 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 284 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 285 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 285 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 286 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 286 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 286 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 287 MB[m
+[13:51:18 - 20/11/2026] [32m(I) Wrote 287 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 292 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 292 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 293 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 293 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 293 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 294 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 294 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 295 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 295 MB[m
+[13:51:20 - 20/11/2026] [32m(I) Wrote 295 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 300 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 300 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 301 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 301 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 302 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 302 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 302 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 303 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 303 MB[m
+[13:51:22 - 20/11/2026] [32m(I) Wrote 304 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 308 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 309 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 309 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 309 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 310 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 310 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 311 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 311 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 311 MB[m
+[13:51:24 - 20/11/2026] [32m(I) Wrote 312 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 316 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 317 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 317 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 318 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 318 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 318 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 319 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 319 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 320 MB[m
+[13:51:26 - 20/11/2026] [32m(I) Wrote 320 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 325 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 325 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 325 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 326 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 326 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 327 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 327 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 327 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 328 MB[m
+[13:51:28 - 20/11/2026] [32m(I) Wrote 328 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 333 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 333 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 334 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 334 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 334 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 335 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 335 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 336 MB[m
+[13:51:30 - 20/11/2026] [32m(I) Wrote 336 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 341 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 341 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 341 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 342 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 342 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 343 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 343 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 343 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 344 MB[m
+[13:51:32 - 20/11/2026] [32m(I) Wrote 344 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 349 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 349 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 350 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 350 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 350 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 351 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 351 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 352 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 352 MB[m
+[13:51:34 - 20/11/2026] [32m(I) Wrote 352 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 357 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 357 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 358 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 358 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 359 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 359 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 359 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 360 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 360 MB[m
+[13:51:36 - 20/11/2026] [32m(I) Wrote 361 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 365 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 366 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 366 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 366 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 367 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 367 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 368 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 368 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 368 MB[m
+[13:51:38 - 20/11/2026] [32m(I) Wrote 369 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 373 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 374 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 374 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 375 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 375 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 375 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 376 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 376 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 377 MB[m
+[13:51:40 - 20/11/2026] [32m(I) Wrote 377 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 382 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 382 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 382 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 383 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 383 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 384 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 384 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 384 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 385 MB[m
+[13:51:42 - 20/11/2026] [32m(I) Wrote 385 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 390 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 390 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 391 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 391 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 391 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 392 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 392 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 393 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 393 MB[m
+[13:51:44 - 20/11/2026] [32m(I) Wrote 394 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 398 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 398 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 399 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 399 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 400 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 400 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 400 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 401 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 401 MB[m
+[13:51:46 - 20/11/2026] [32m(I) Wrote 402 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 406 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 407 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 407 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 407 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 408 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 408 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 409 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 409 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 409 MB[m
+[13:51:48 - 20/11/2026] [32m(I) Wrote 410 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 414 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 415 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 415 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 416 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 416 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 416 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 417 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 417 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 418 MB[m
+[13:51:50 - 20/11/2026] [32m(I) Wrote 418 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 423 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 423 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 423 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 424 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 424 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 425 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 425 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 426 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 426 MB[m
+[13:51:52 - 20/11/2026] [32m(I) Wrote 426 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 431 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 431 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 432 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 432 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 433 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 433 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 433 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 434 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 434 MB[m
+[13:51:54 - 20/11/2026] [32m(I) Wrote 435 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 439 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 439 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 440 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 440 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 441 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 441 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 442 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 442 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 442 MB[m
+[13:51:56 - 20/11/2026] [32m(I) Wrote 443 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 447 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 448 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 448 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 448 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 449 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 449 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 450 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 450 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 451 MB[m
+[13:51:58 - 20/11/2026] [32m(I) Wrote 451 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 455 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 456 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 456 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 457 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 457 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 458 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 458 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 458 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 459 MB[m
+[13:52:00 - 20/11/2026] [32m(I) Wrote 459 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 464 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 464 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 465 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 465 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 465 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 466 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 466 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 467 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 467 MB[m
+[13:52:02 - 20/11/2026] [32m(I) Wrote 467 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 472 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 472 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 473 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 473 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 474 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 474 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 474 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 475 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 475 MB[m
+[13:52:04 - 20/11/2026] [32m(I) Wrote 476 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 480 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 481 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 481 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 481 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 482 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 482 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 483 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 483 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 483 MB[m
+[13:52:06 - 20/11/2026] [32m(I) Wrote 484 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 488 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 489 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 489 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 490 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 490 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 490 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 491 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 491 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 492 MB[m
+[13:52:08 - 20/11/2026] [32m(I) Wrote 492 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 497 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 497 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 497 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 498 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 498 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 499 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 499 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 499 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 500 MB[m
+[13:52:10 - 20/11/2026] [32m(I) Wrote 500 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 505 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 505 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 506 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 506 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 506 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 507 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 507 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 508 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 508 MB[m
+[13:52:12 - 20/11/2026] [32m(I) Wrote 508 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 513 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 513 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 514 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 514 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 515 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 515 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 515 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 516 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 516 MB[m
+[13:52:14 - 20/11/2026] [32m(I) Wrote 517 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 521 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 522 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 522 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 522 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 523 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 523 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 524 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 524 MB[m
+[13:52:16 - 20/11/2026] [32m(I) Wrote 524 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 529 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 529 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 530 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 530 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 531 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 531 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 531 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 532 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 532 MB[m
+[13:52:18 - 20/11/2026] [32m(I) Wrote 533 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 537 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 538 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 538 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 538 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 539 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 539 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 540 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 540 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 540 MB[m
+[13:52:20 - 20/11/2026] [32m(I) Wrote 541 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 545 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 546 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 546 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 547 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 547 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 547 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 548 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 548 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 549 MB[m
+[13:52:22 - 20/11/2026] [32m(I) Wrote 549 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 554 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 554 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 554 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 555 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 555 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 556 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 556 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 556 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 557 MB[m
+[13:52:24 - 20/11/2026] [32m(I) Wrote 557 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 562 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 562 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 563 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 563 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 563 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 564 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 564 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 565 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 565 MB[m
+[13:52:26 - 20/11/2026] [32m(I) Wrote 566 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 570 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 570 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 571 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 571 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 572 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 572 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 572 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 573 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 573 MB[m
+[13:52:28 - 20/11/2026] [32m(I) Wrote 574 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 578 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 579 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 579 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 579 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 580 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 580 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 581 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 581 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 582 MB[m
+[13:52:30 - 20/11/2026] [32m(I) Wrote 582 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 586 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 587 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 587 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 588 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 588 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 588 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 589 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 589 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 590 MB[m
+[13:52:32 - 20/11/2026] [32m(I) Wrote 590 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 595 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 595 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 595 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 596 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 596 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 597 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 597 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 598 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 598 MB[m
+[13:52:34 - 20/11/2026] [32m(I) Wrote 598 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 603 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 603 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 604 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 604 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 604 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 605 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 605 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 606 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 606 MB[m
+[13:52:36 - 20/11/2026] [32m(I) Wrote 607 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 611 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 611 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 612 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 612 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 613 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 613 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 614 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 614 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 614 MB[m
+[13:52:38 - 20/11/2026] [32m(I) Wrote 615 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 619 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 620 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 620 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 621 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 621 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 621 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 622 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 622 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 623 MB[m
+[13:52:40 - 20/11/2026] [32m(I) Wrote 623 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 627 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 628 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 628 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 629 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 629 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 630 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 630 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 630 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 631 MB[m
+[13:52:42 - 20/11/2026] [32m(I) Wrote 631 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 636 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 636 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 637 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 637 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 637 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 638 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 638 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 639 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 639 MB[m
+[13:52:44 - 20/11/2026] [32m(I) Wrote 639 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 644 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 644 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 645 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 645 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 646 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 646 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 646 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 647 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 647 MB[m
+[13:52:46 - 20/11/2026] [32m(I) Wrote 648 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 652 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 653 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 653 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 653 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 654 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 654 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 655 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 655 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 655 MB[m
+[13:52:48 - 20/11/2026] [32m(I) Wrote 656 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 660 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 661 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 661 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 662 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 662 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 662 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 663 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 663 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 664 MB[m
+[13:52:50 - 20/11/2026] [32m(I) Wrote 664 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 669 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 669 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 669 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 670 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 670 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 671 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 671 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 671 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 672 MB[m
+[13:52:52 - 20/11/2026] [32m(I) Wrote 672 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 677 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 677 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 678 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 678 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 678 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 679 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 679 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 680 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 680 MB[m
+[13:52:54 - 20/11/2026] [32m(I) Wrote 680 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 685 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 685 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 686 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 686 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 687 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 687 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 687 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 688 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 688 MB[m
+[13:52:56 - 20/11/2026] [32m(I) Wrote 689 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 693 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 694 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 694 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 694 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 695 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 695 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 696 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 696 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 696 MB[m
+[13:52:58 - 20/11/2026] [32m(I) Wrote 697 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 701 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 701 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 702 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 702 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 703 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 703 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 703 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 704 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 704 MB[m
+[13:53:00 - 20/11/2026] [32m(I) Wrote 705 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 709 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 710 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 710 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 710 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 711 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 711 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 712 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 712 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 712 MB[m
+[13:53:02 - 20/11/2026] [32m(I) Wrote 713 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 717 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 718 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 718 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 719 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 719 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 719 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 720 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 720 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 721 MB[m
+[13:53:04 - 20/11/2026] [32m(I) Wrote 721 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 726 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 726 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 726 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 727 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 727 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 728 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 728 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 728 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 729 MB[m
+[13:53:06 - 20/11/2026] [32m(I) Wrote 729 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 734 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 734 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 735 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 735 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 735 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 736 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 736 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 737 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 737 MB[m
+[13:53:08 - 20/11/2026] [32m(I) Wrote 737 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 742 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 742 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 743 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 743 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 744 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 744 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 744 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 745 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 745 MB[m
+[13:53:10 - 20/11/2026] [32m(I) Wrote 746 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 750 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 751 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 751 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 751 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 752 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 752 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 753 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 753 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 754 MB[m
+[13:53:12 - 20/11/2026] [32m(I) Wrote 754 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 758 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 759 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 759 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 760 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 760 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 760 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 761 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 761 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 762 MB[m
+[13:53:14 - 20/11/2026] [32m(I) Wrote 762 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 767 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 767 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 767 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 768 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 768 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 769 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 769 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 770 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 770 MB[m
+[13:53:16 - 20/11/2026] [32m(I) Wrote 770 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 775 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 775 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 776 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 776 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 776 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 777 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 777 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 778 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 778 MB[m
+[13:53:18 - 20/11/2026] [32m(I) Wrote 779 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 783 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 783 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 784 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 784 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 785 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 785 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 786 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 786 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 786 MB[m
+[13:53:20 - 20/11/2026] [32m(I) Wrote 787 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 791 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 792 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 792 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 793 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 793 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 793 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 794 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 794 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 795 MB[m
+[13:53:22 - 20/11/2026] [32m(I) Wrote 795 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 799 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 800 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 800 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 801 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 801 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 802 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 802 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 802 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 803 MB[m
+[13:53:24 - 20/11/2026] [32m(I) Wrote 803 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 808 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 808 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 808 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 809 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 809 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 810 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 810 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 811 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 811 MB[m
+[13:53:26 - 20/11/2026] [32m(I) Wrote 811 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 816 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 816 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 817 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 817 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 818 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 818 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 818 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 819 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 819 MB[m
+[13:53:28 - 20/11/2026] [32m(I) Wrote 820 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 824 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 824 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 825 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 825 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 826 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 826 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 827 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 827 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 827 MB[m
+[13:53:30 - 20/11/2026] [32m(I) Wrote 828 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 832 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 833 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 833 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 834 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 834 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 834 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 835 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 835 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 836 MB[m
+[13:53:32 - 20/11/2026] [32m(I) Wrote 836 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 841 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 841 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 841 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 842 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 842 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 843 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 843 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 843 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 844 MB[m
+[13:53:34 - 20/11/2026] [32m(I) Wrote 844 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 849 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 849 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 850 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 850 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 850 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 851 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 851 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 852 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 852 MB[m
+[13:53:36 - 20/11/2026] [32m(I) Wrote 852 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 857 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 857 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 858 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 858 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 859 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 859 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 859 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 860 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 860 MB[m
+[13:53:38 - 20/11/2026] [32m(I) Wrote 861 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 865 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 866 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 866 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 866 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 867 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 867 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 868 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 868 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 868 MB[m
+[13:53:40 - 20/11/2026] [32m(I) Wrote 869 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 873 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 874 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 874 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 875 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 875 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 875 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 876 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 876 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 877 MB[m
+[13:53:42 - 20/11/2026] [32m(I) Wrote 877 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 881 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 882 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 882 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 882 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 883 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 883 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 884 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 884 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 884 MB[m
+[13:53:44 - 20/11/2026] [32m(I) Wrote 885 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 889 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 890 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 890 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 891 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 891 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 891 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 892 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 892 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 893 MB[m
+[13:53:46 - 20/11/2026] [32m(I) Wrote 893 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 898 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 898 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 898 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 899 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 899 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 900 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 900 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 900 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 901 MB[m
+[13:53:48 - 20/11/2026] [32m(I) Wrote 901 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 906 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 906 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 907 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 907 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 907 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 908 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 908 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 909 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 909 MB[m
+[13:53:50 - 20/11/2026] [32m(I) Wrote 909 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 914 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 914 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 915 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 915 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 916 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 916 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 916 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 917 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 917 MB[m
+[13:53:52 - 20/11/2026] [32m(I) Wrote 918 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 922 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 923 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 923 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 923 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 924 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 924 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 925 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 925 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 926 MB[m
+[13:53:54 - 20/11/2026] [32m(I) Wrote 926 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 930 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 931 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 931 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 932 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 932 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 932 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 933 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 933 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 934 MB[m
+[13:53:56 - 20/11/2026] [32m(I) Wrote 934 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 939 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 939 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 939 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 940 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 940 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 941 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 941 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 942 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 942 MB[m
+[13:53:58 - 20/11/2026] [32m(I) Wrote 942 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 947 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 947 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 948 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 948 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 948 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 949 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 949 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 950 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 950 MB[m
+[13:54:00 - 20/11/2026] [32m(I) Wrote 951 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 955 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 955 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 956 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 956 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 957 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 957 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 958 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 958 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 958 MB[m
+[13:54:02 - 20/11/2026] [32m(I) Wrote 959 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 963 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 964 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 964 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 964 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 965 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 965 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 966 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 966 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 967 MB[m
+[13:54:04 - 20/11/2026] [32m(I) Wrote 967 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 971 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 972 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 972 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 973 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 973 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 974 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 974 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 974 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 975 MB[m
+[13:54:06 - 20/11/2026] [32m(I) Wrote 975 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 980 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 980 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 981 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 981 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 981 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 982 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 982 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 983 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 983 MB[m
+[13:54:08 - 20/11/2026] [32m(I) Wrote 983 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 988 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 988 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 989 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 989 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 990 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 990 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 990 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 991 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 991 MB[m
+[13:54:10 - 20/11/2026] [32m(I) Wrote 992 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 996 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 997 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 997 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 997 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 998 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 998 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 999 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 999 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 999 MB[m
+[13:54:12 - 20/11/2026] [32m(I) Wrote 1000 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1004 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1005 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1005 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1006 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1006 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1006 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1007 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1007 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1008 MB[m
+[13:54:14 - 20/11/2026] [32m(I) Wrote 1008 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1013 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1013 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1013 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1014 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1014 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1015 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1015 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1015 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1016 MB[m
+[13:54:16 - 20/11/2026] [32m(I) Wrote 1016 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1021 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1021 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1022 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1022 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1022 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1023 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1023 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1024 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1024 MB[m
+[13:54:18 - 20/11/2026] [32m(I) Wrote 1024 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1029 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1029 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1030 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1030 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1031 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1031 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1031 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1032 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1032 MB[m
+[13:54:20 - 20/11/2026] [32m(I) Wrote 1033 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1037 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1038 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1038 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1038 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1039 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1039 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1040 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1040 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1040 MB[m
+[13:54:22 - 20/11/2026] [32m(I) Wrote 1041 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1045 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1046 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1046 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1047 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1047 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1047 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1048 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1048 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1049 MB[m
+[13:54:24 - 20/11/2026] [32m(I) Wrote 1049 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1054 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1054 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1054 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1055 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1055 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1056 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1056 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1056 MB[m
+[13:54:26 - 20/11/2026] [32m(I) Wrote 1057 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1061 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1062 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1062 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1063 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1063 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1063 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1064 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1064 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1065 MB[m
+[13:54:28 - 20/11/2026] [32m(I) Wrote 1065 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1070 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1070 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1070 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1071 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1071 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1072 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1072 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1072 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1073 MB[m
+[13:54:30 - 20/11/2026] [32m(I) Wrote 1073 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1078 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1078 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1079 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1079 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1079 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1080 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1080 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1081 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1081 MB[m
+[13:54:32 - 20/11/2026] [32m(I) Wrote 1081 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1086 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1086 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1087 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1087 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1088 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1088 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1088 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1089 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1089 MB[m
+[13:54:34 - 20/11/2026] [32m(I) Wrote 1090 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1094 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1095 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1095 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1095 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1096 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1096 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1097 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1097 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1097 MB[m
+[13:54:36 - 20/11/2026] [32m(I) Wrote 1098 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1102 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1103 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1103 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1104 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1104 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1104 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1105 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1105 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1106 MB[m
+[13:54:38 - 20/11/2026] [32m(I) Wrote 1106 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1111 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1111 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1111 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1112 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1112 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1113 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1113 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1114 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1114 MB[m
+[13:54:40 - 20/11/2026] [32m(I) Wrote 1114 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1119 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1119 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1120 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1120 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1120 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1121 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1121 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1122 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1122 MB[m
+[13:54:42 - 20/11/2026] [32m(I) Wrote 1123 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1127 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1127 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1128 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1128 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1129 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1129 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1129 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1130 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1130 MB[m
+[13:54:44 - 20/11/2026] [32m(I) Wrote 1131 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1135 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1136 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1136 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1136 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1137 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1137 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1138 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1138 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1139 MB[m
+[13:54:46 - 20/11/2026] [32m(I) Wrote 1139 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1143 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1144 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1144 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1145 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1145 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1146 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1146 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1146 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1147 MB[m
+[13:54:48 - 20/11/2026] [32m(I) Wrote 1147 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1152 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1152 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1153 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1153 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1153 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1154 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1154 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1155 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1155 MB[m
+[13:54:50 - 20/11/2026] [32m(I) Wrote 1155 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1160 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1160 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1161 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1161 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1162 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1162 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1162 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1163 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1163 MB[m
+[13:54:52 - 20/11/2026] [32m(I) Wrote 1164 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1168 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1168 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1169 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1169 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1170 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1170 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1171 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1171 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1171 MB[m
+[13:54:54 - 20/11/2026] [32m(I) Wrote 1172 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1176 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1177 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1177 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1178 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1178 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1178 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1179 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1179 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1180 MB[m
+[13:54:56 - 20/11/2026] [32m(I) Wrote 1180 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1184 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1185 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1185 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1186 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1186 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1187 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1187 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1187 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1188 MB[m
+[13:54:58 - 20/11/2026] [32m(I) Wrote 1188 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1193 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1193 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1194 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1194 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1194 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1195 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1195 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1196 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1196 MB[m
+[13:55:00 - 20/11/2026] [32m(I) Wrote 1196 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1201 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1201 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1202 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1202 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1203 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1203 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1203 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1204 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1204 MB[m
+[13:55:02 - 20/11/2026] [32m(I) Wrote 1205 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1209 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1210 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1210 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1210 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1211 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1211 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1212 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1212 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1212 MB[m
+[13:55:04 - 20/11/2026] [32m(I) Wrote 1213 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1217 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1218 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1218 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1219 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1219 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1219 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1220 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1220 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1221 MB[m
+[13:55:06 - 20/11/2026] [32m(I) Wrote 1221 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1226 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1226 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1226 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1227 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1227 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1228 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1228 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1228 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1229 MB[m
+[13:55:08 - 20/11/2026] [32m(I) Wrote 1229 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1234 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1234 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1235 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1235 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1235 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1236 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1236 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1237 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1237 MB[m
+[13:55:10 - 20/11/2026] [32m(I) Wrote 1237 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1242 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1242 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1242 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1243 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1243 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1244 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1244 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1244 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1245 MB[m
+[13:55:12 - 20/11/2026] [32m(I) Wrote 1245 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1250 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1250 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1251 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1251 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1251 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1252 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1252 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1253 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1253 MB[m
+[13:55:14 - 20/11/2026] [32m(I) Wrote 1253 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1258 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1258 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1259 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1259 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1260 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1260 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1260 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1261 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1261 MB[m
+[13:55:16 - 20/11/2026] [32m(I) Wrote 1262 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1266 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1267 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1267 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1267 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1268 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1268 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1269 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1269 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1269 MB[m
+[13:55:18 - 20/11/2026] [32m(I) Wrote 1270 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1274 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1275 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1275 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1276 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1276 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1276 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1277 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1277 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1278 MB[m
+[13:55:20 - 20/11/2026] [32m(I) Wrote 1278 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1283 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1283 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1283 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1284 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1284 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1285 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1285 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1285 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1286 MB[m
+[13:55:22 - 20/11/2026] [32m(I) Wrote 1286 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1291 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1291 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1292 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1292 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1292 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1293 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1293 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1294 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1294 MB[m
+[13:55:24 - 20/11/2026] [32m(I) Wrote 1295 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1299 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1299 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1300 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1300 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1301 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1301 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1301 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1302 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1302 MB[m
+[13:55:26 - 20/11/2026] [32m(I) Wrote 1303 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1307 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1308 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1308 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1308 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1309 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1309 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1310 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1310 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1311 MB[m
+[13:55:28 - 20/11/2026] [32m(I) Wrote 1311 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1315 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1316 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1316 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1317 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1317 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1317 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1318 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1318 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1319 MB[m
+[13:55:30 - 20/11/2026] [32m(I) Wrote 1319 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1324 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1324 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1324 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1325 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1325 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1326 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1326 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1327 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1327 MB[m
+[13:55:32 - 20/11/2026] [32m(I) Wrote 1327 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1332 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1332 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1333 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1333 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1334 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1334 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1334 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1335 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1335 MB[m
+[13:55:34 - 20/11/2026] [32m(I) Wrote 1336 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1340 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1340 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1341 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1341 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1342 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1342 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1343 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1343 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1343 MB[m
+[13:55:36 - 20/11/2026] [32m(I) Wrote 1344 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1348 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1349 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1349 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1350 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1350 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1350 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1351 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1351 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1352 MB[m
+[13:55:38 - 20/11/2026] [32m(I) Wrote 1352 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1356 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1357 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1357 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1358 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1358 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1359 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1359 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1359 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1360 MB[m
+[13:55:40 - 20/11/2026] [32m(I) Wrote 1360 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1365 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1365 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1366 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1366 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1366 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1367 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1367 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1368 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1368 MB[m
+[13:55:42 - 20/11/2026] [32m(I) Wrote 1368 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1373 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1373 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1374 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1374 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1375 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1375 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1375 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1376 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1376 MB[m
+[13:55:44 - 20/11/2026] [32m(I) Wrote 1377 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1381 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1382 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1382 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1382 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1383 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1383 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1384 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1384 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1384 MB[m
+[13:55:46 - 20/11/2026] [32m(I) Wrote 1385 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1389 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1390 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1390 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1391 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1391 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1391 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1392 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1392 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1393 MB[m
+[13:55:48 - 20/11/2026] [32m(I) Wrote 1393 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1398 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1398 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1398 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1399 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1399 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1400 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1400 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1400 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1401 MB[m
+[13:55:50 - 20/11/2026] [32m(I) Wrote 1401 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1406 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1406 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1407 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1407 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1407 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1408 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1408 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1409 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1409 MB[m
+[13:55:52 - 20/11/2026] [32m(I) Wrote 1409 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1414 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1414 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1414 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1415 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1415 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1416 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1416 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1416 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1417 MB[m
+[13:55:54 - 20/11/2026] [32m(I) Wrote 1417 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1422 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1422 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1423 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1423 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1423 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1424 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1424 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1425 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1425 MB[m
+[13:55:56 - 20/11/2026] [32m(I) Wrote 1425 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1430 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1430 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1431 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1431 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1432 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1432 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1432 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1433 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1433 MB[m
+[13:55:58 - 20/11/2026] [32m(I) Wrote 1434 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1438 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1439 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1439 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1439 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1440 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1440 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1441 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1441 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1441 MB[m
+[13:56:00 - 20/11/2026] [32m(I) Wrote 1442 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1446 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1447 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1447 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1448 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1448 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1448 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1449 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1449 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1450 MB[m
+[13:56:02 - 20/11/2026] [32m(I) Wrote 1450 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1455 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1455 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1455 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1456 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1456 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1457 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1457 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1457 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1458 MB[m
+[13:56:04 - 20/11/2026] [32m(I) Wrote 1458 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1463 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1463 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1464 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1464 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1464 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1465 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1465 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1466 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1466 MB[m
+[13:56:06 - 20/11/2026] [32m(I) Wrote 1467 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1471 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1471 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1472 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1472 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1473 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1473 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1474 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1474 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1474 MB[m
+[13:56:08 - 20/11/2026] [32m(I) Wrote 1475 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1479 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1480 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1480 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1480 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1481 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1481 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1482 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1482 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1483 MB[m
+[13:56:10 - 20/11/2026] [32m(I) Wrote 1483 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1487 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1488 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1488 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1489 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1489 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1490 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1490 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1490 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1491 MB[m
+[13:56:12 - 20/11/2026] [32m(I) Wrote 1491 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1496 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1496 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1496 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1497 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1497 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1498 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1498 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1499 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1499 MB[m
+[13:56:14 - 20/11/2026] [32m(I) Wrote 1499 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1504 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1504 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1505 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1505 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1506 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1506 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1506 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1507 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1507 MB[m
+[13:56:16 - 20/11/2026] [32m(I) Wrote 1508 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1512 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1512 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1513 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1513 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1514 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1514 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1515 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1515 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1515 MB[m
+[13:56:18 - 20/11/2026] [32m(I) Wrote 1516 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1520 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1521 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1521 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1522 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1522 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1522 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1523 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1523 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1524 MB[m
+[13:56:20 - 20/11/2026] [32m(I) Wrote 1524 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1529 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1529 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1529 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1530 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1530 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1531 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1531 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1531 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1532 MB[m
+[13:56:22 - 20/11/2026] [32m(I) Wrote 1532 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1537 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1537 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1538 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1538 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1538 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1539 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1539 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1540 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1540 MB[m
+[13:56:24 - 20/11/2026] [32m(I) Wrote 1540 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1545 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1545 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1546 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1546 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1547 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1547 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1547 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1548 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1548 MB[m
+[13:56:26 - 20/11/2026] [32m(I) Wrote 1549 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1553 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1554 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1554 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1554 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1555 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1555 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1556 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1556 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1556 MB[m
+[13:56:28 - 20/11/2026] [32m(I) Wrote 1557 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1561 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1562 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1562 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1563 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1563 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1563 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1564 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1564 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1565 MB[m
+[13:56:30 - 20/11/2026] [32m(I) Wrote 1565 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1570 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1570 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1570 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1571 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1571 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1572 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1572 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1572 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1573 MB[m
+[13:56:32 - 20/11/2026] [32m(I) Wrote 1573 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1578 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1578 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1579 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1579 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1579 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1580 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1580 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1581 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1581 MB[m
+[13:56:34 - 20/11/2026] [32m(I) Wrote 1581 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1586 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1586 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1587 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1587 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1588 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1588 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1588 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1589 MB[m
+[13:56:36 - 20/11/2026] [32m(I) Wrote 1589 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1594 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1594 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1595 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1595 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1595 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1596 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1596 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1597 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1597 MB[m
+[13:56:38 - 20/11/2026] [32m(I) Wrote 1597 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1602 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1602 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1603 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1603 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1604 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1604 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1604 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1605 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1605 MB[m
+[13:56:40 - 20/11/2026] [32m(I) Wrote 1606 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1610 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1611 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1611 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1611 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1612 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1612 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1613 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1613 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1613 MB[m
+[13:56:42 - 20/11/2026] [32m(I) Wrote 1614 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1618 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1619 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1619 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1620 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1620 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1620 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1621 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1621 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1622 MB[m
+[13:56:44 - 20/11/2026] [32m(I) Wrote 1622 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1627 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1627 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1627 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1628 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1628 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1629 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1629 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1629 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1630 MB[m
+[13:56:46 - 20/11/2026] [32m(I) Wrote 1630 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1635 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1635 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1636 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1636 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1636 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1637 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1637 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1638 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1638 MB[m
+[13:56:48 - 20/11/2026] [32m(I) Wrote 1639 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1643 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1643 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1644 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1644 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1645 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1645 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1645 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1646 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1646 MB[m
+[13:56:50 - 20/11/2026] [32m(I) Wrote 1647 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1651 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1652 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1652 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1652 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1653 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1653 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1654 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1654 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1655 MB[m
+[13:56:52 - 20/11/2026] [32m(I) Wrote 1655 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1659 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1660 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1660 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1661 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1661 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1662 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1662 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1662 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1663 MB[m
+[13:56:54 - 20/11/2026] [32m(I) Wrote 1663 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1668 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1668 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1669 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1669 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1669 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1670 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1670 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1671 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1671 MB[m
+[13:56:56 - 20/11/2026] [32m(I) Wrote 1671 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1676 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1676 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1677 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1677 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1678 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1678 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1678 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1679 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1679 MB[m
+[13:56:58 - 20/11/2026] [32m(I) Wrote 1680 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1684 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1684 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1685 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1685 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1686 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1686 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1687 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1687 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1687 MB[m
+[13:57:00 - 20/11/2026] [32m(I) Wrote 1688 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1692 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1693 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1693 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1694 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1694 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1694 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1695 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1695 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1696 MB[m
+[13:57:02 - 20/11/2026] [32m(I) Wrote 1696 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1701 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1701 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1701 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1702 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1702 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1703 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1703 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1703 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1704 MB[m
+[13:57:04 - 20/11/2026] [32m(I) Wrote 1704 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1709 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1709 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1710 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1710 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1710 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1711 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1711 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1712 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1712 MB[m
+[13:57:06 - 20/11/2026] [32m(I) Wrote 1712 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1717 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1717 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1718 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1718 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1719 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1719 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1719 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1720 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1720 MB[m
+[13:57:08 - 20/11/2026] [32m(I) Wrote 1721 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1725 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1726 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1726 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1726 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1727 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1727 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1728 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1728 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1728 MB[m
+[13:57:10 - 20/11/2026] [32m(I) Wrote 1729 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1733 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1734 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1734 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1735 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1735 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1735 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1736 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1736 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1737 MB[m
+[13:57:12 - 20/11/2026] [32m(I) Wrote 1737 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1742 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1742 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1742 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1743 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1743 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1744 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1744 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1744 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1745 MB[m
+[13:57:14 - 20/11/2026] [32m(I) Wrote 1745 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1750 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1750 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1751 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1751 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1751 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1752 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1752 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1753 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1753 MB[m
+[13:57:16 - 20/11/2026] [32m(I) Wrote 1753 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1758 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1758 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1759 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1759 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1760 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1760 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1760 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1761 MB[m
+[13:57:18 - 20/11/2026] [32m(I) Wrote 1761 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1766 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1766 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1767 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1767 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1767 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1768 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1768 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1769 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1769 MB[m
+[13:57:20 - 20/11/2026] [32m(I) Wrote 1769 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1774 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1774 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1775 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1775 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1776 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1776 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1776 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1777 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1777 MB[m
+[13:57:22 - 20/11/2026] [32m(I) Wrote 1778 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1782 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1783 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1783 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1783 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1784 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1784 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1785 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1785 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1785 MB[m
+[13:57:24 - 20/11/2026] [32m(I) Wrote 1786 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1790 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1791 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1791 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1792 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1792 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1792 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1793 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1793 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1794 MB[m
+[13:57:26 - 20/11/2026] [32m(I) Wrote 1794 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1799 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1799 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1799 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1800 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1800 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1801 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1801 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1802 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1802 MB[m
+[13:57:28 - 20/11/2026] [32m(I) Wrote 1802 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1807 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1807 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1808 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1808 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1808 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1809 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1809 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1810 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1810 MB[m
+[13:57:30 - 20/11/2026] [32m(I) Wrote 1811 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1815 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1815 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1816 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1816 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1817 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1817 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1817 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1818 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1818 MB[m
+[13:57:32 - 20/11/2026] [32m(I) Wrote 1819 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1823 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1824 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1824 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1824 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1825 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1825 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1826 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1826 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1827 MB[m
+[13:57:34 - 20/11/2026] [32m(I) Wrote 1827 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1831 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1832 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1832 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1833 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1833 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1834 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1834 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1834 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1835 MB[m
+[13:57:36 - 20/11/2026] [32m(I) Wrote 1835 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1840 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1840 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1840 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1841 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1841 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1842 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1842 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1843 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1843 MB[m
+[13:57:38 - 20/11/2026] [32m(I) Wrote 1843 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1848 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1848 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1849 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1849 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1850 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1850 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1850 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1851 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1851 MB[m
+[13:57:40 - 20/11/2026] [32m(I) Wrote 1852 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1856 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1856 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1857 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1857 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1858 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1858 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1859 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1859 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1859 MB[m
+[13:57:42 - 20/11/2026] [32m(I) Wrote 1860 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1864 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1865 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1865 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1866 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1866 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1866 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1867 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1867 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1868 MB[m
+[13:57:44 - 20/11/2026] [32m(I) Wrote 1868 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1872 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1873 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1873 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1874 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1874 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1875 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1875 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1875 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1876 MB[m
+[13:57:46 - 20/11/2026] [32m(I) Wrote 1876 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1881 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1881 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1882 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1882 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1882 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1883 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1883 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1884 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1884 MB[m
+[13:57:48 - 20/11/2026] [32m(I) Wrote 1884 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1889 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1889 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1890 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1890 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1891 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1891 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1891 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1892 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1892 MB[m
+[13:57:50 - 20/11/2026] [32m(I) Wrote 1893 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1897 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1898 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1898 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1898 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1899 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1899 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1900 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1900 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1900 MB[m
+[13:57:52 - 20/11/2026] [32m(I) Wrote 1901 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1905 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1906 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1906 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1907 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1907 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1907 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1908 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1908 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1909 MB[m
+[13:57:54 - 20/11/2026] [32m(I) Wrote 1909 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1914 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1914 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1914 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1915 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1915 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1916 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1916 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1916 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1917 MB[m
+[13:57:56 - 20/11/2026] [32m(I) Wrote 1917 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1922 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1922 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1923 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1923 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1923 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1924 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1924 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1925 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1925 MB[m
+[13:57:58 - 20/11/2026] [32m(I) Wrote 1925 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1930 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1930 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1931 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1931 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1932 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1932 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1932 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1933 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1933 MB[m
+[13:58:00 - 20/11/2026] [32m(I) Wrote 1934 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1938 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1939 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1939 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1939 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1940 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1940 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1941 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1941 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1941 MB[m
+[13:58:02 - 20/11/2026] [32m(I) Wrote 1942 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1946 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1946 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1947 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1947 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1948 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1948 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1948 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1949 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1949 MB[m
+[13:58:04 - 20/11/2026] [32m(I) Wrote 1950 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1954 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1955 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1955 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1955 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1956 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1956 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1957 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1957 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1957 MB[m
+[13:58:06 - 20/11/2026] [32m(I) Wrote 1958 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1962 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1963 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1963 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1964 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1964 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1964 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1965 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1965 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1966 MB[m
+[13:58:08 - 20/11/2026] [32m(I) Wrote 1966 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1971 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1971 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1971 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1972 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1972 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1973 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1973 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1973 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1974 MB[m
+[13:58:10 - 20/11/2026] [32m(I) Wrote 1974 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1979 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1979 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1980 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1980 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1980 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1981 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1981 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1982 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1982 MB[m
+[13:58:12 - 20/11/2026] [32m(I) Wrote 1983 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1987 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1987 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1988 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1988 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1989 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1989 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1989 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1990 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1990 MB[m
+[13:58:14 - 20/11/2026] [32m(I) Wrote 1991 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1995 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1996 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1996 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1996 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1997 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1997 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1998 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1998 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1999 MB[m
+[13:58:16 - 20/11/2026] [32m(I) Wrote 1999 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2003 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2004 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2004 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2005 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2005 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2005 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2006 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2006 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2007 MB[m
+[13:58:18 - 20/11/2026] [32m(I) Wrote 2007 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2012 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2012 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2012 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2013 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2013 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2014 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2014 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2015 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2015 MB[m
+[13:58:20 - 20/11/2026] [32m(I) Wrote 2015 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2020 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2020 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2021 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2021 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2022 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2022 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2022 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2023 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2023 MB[m
+[13:58:22 - 20/11/2026] [32m(I) Wrote 2024 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2028 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2028 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2029 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2029 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2030 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2030 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2031 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2031 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2031 MB[m
+[13:58:24 - 20/11/2026] [32m(I) Wrote 2032 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2036 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2037 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2037 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2037 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2038 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2038 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2039 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2039 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2040 MB[m
+[13:58:26 - 20/11/2026] [32m(I) Wrote 2040 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2044 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2045 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2045 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2046 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2046 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2047 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2047 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2047 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2048 MB[m
+[13:58:28 - 20/11/2026] [32m(I) Wrote 2048 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2053 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2053 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2054 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2054 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2054 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2055 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2055 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2056 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2056 MB[m
+[13:58:30 - 20/11/2026] [32m(I) Wrote 2056 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2061 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2061 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2062 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2062 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2063 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2063 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2063 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2064 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2064 MB[m
+[13:58:32 - 20/11/2026] [32m(I) Wrote 2065 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2069 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2070 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2070 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2070 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2071 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2071 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2072 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2072 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2072 MB[m
+[13:58:34 - 20/11/2026] [32m(I) Wrote 2073 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2077 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2078 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2078 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2079 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2079 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2079 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2080 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2080 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2081 MB[m
+[13:58:36 - 20/11/2026] [32m(I) Wrote 2081 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2086 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2086 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2086 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2087 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2087 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2088 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2088 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2088 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2089 MB[m
+[13:58:38 - 20/11/2026] [32m(I) Wrote 2089 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2094 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2094 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2095 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2095 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2095 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2096 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2096 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2097 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2097 MB[m
+[13:58:40 - 20/11/2026] [32m(I) Wrote 2097 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2102 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2102 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2103 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2103 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2104 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2104 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2104 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2105 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2105 MB[m
+[13:58:42 - 20/11/2026] [32m(I) Wrote 2106 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2110 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2111 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2111 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2111 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2112 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2112 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2113 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2113 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2113 MB[m
+[13:58:44 - 20/11/2026] [32m(I) Wrote 2114 MB[m
+[13:58:46 - 20/11/2026] [32m(I) Wrote 2118 MB[m
+[13:58:46 - 20/11/2026] [33m[1m(W) Signal Received. Stopping.[m
+[13:58:46 - 20/11/2026] [32m(I) Waiting for the thread...[m
+[13:58:46 - 20/11/2026] [32m(I) Thread stopped[m
+Reattached kernel driver
+[13:58:46 - 20/11/2026] [32m(I) Done! Goodbye[m

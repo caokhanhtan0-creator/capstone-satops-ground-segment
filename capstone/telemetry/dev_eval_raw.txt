@@ -1,0 +1,10 @@
+normal_11      none                       detected=             lat=      false_alarms=0 
+dev_101        slow_drift                 detected=yes          lat=300   false_alarms=0 
+dev_102        benign_mode_change         detected=n/a (decoy)  lat=      false_alarms=0 
+dev_103        flatline_or_counter_stall  detected=yes          lat=180   false_alarms=0 
+dev_104        corrupted_frame_burst      detected=yes          lat=60    false_alarms=0 
+dev_105        ground_link_crc_drop       detected=yes          lat=60    false_alarms=0 
+dev_106        battery_voltage_sag        detected=yes          lat=60    false_alarms=0 
+dev_107        benign_mode_change         detected=n/a (decoy)  lat=      false_alarms=0 
+
+REQ-A1/REQ-A2: PASS

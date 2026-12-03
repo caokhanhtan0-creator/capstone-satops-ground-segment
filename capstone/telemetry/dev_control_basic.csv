@@ -1,0 +1,9 @@
+split,mode,case,seed,fault_family,domain,true_onset_utc,first_flag_utc,latency_sec,first_reasons,triggered_by,detected,false_alarms,false_alarm_reasons,total_flags,data_type
+dev,basic,normal_11,11,none,none,,,,,none,,0,,0,simulated
+dev,basic,dev_101,101,slow_drift,spacecraft,2026-11-27T01:49:00Z,2026-11-27T03:00:00Z,4260,out_of_range:bus_temp_c,range_check,yes,0,,60,simulated
+dev,basic,dev_102,102,benign_mode_change,none,2026-11-27T02:31:00Z,,,,none,n/a (decoy),0,,0,simulated
+dev,basic,dev_103,103,flatline_or_counter_stall,none,2026-11-27T02:56:00Z,,,,none,no,0,,0,simulated
+dev,basic,dev_104,104,corrupted_frame_burst,none,2026-11-27T01:20:00Z,,,,none,no,0,,0,simulated
+dev,basic,dev_105,105,ground_link_crc_drop,ground_chain,2026-11-27T01:30:00Z,2026-11-27T01:31:00Z,60,out_of_range:rssi_dbm,range_check,yes,0,,149,simulated
+dev,basic,dev_106,106,battery_voltage_sag,spacecraft,2026-11-27T01:40:00Z,2026-11-27T01:41:00Z,60,out_of_range:batt_v,range_check,yes,0,,139,simulated
+dev,basic,dev_107,107,benign_mode_change,none,2026-11-27T01:50:00Z,,,,none,n/a (decoy),0,,0,simulated

@@ -1,0 +1,26 @@
+{
+  "pass_id": "METEOR-M2_3_20261120T134201Z",
+  "satellite": "METEOR-M2 3",
+  "norad_id": 57166,
+  "frequency_hz": 137900000,
+  "pipeline_id": "meteor_m2-x_lrpt",
+  "aos_utc": "2026-11-20T13:42:01Z",
+  "los_utc": "2026-11-20T13:57:16Z",
+  "max_elevation_deg": 89.82,
+  "planned_duration_s": 1035,
+  "code_version": "9c846d78048810f3ee10b62e157e9481043a07f4",
+  "triggered_at_utc": "2026-11-20T13:41:01Z",
+  "trigger_abort_reason": null,
+  "capture_command": "satdump record <REPO_ROOT>/satops-pipeline/passes/METEOR-M2_3_20261120T134201Z/raw_baseband_tmp --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 35 --baseband_format cs16 --timeout 1035",
+  "actual_start_utc": "2026-11-20T13:41:01Z",
+  "actual_stop_utc": "2026-11-20T13:58:46Z",
+  "sample_rate_hz": 1024000,
+  "baseband_format": "cs16",
+  "raw_iq_bytes": 0,
+  "capture_abort_reason": "capture_timeout",
+  "outcome": "FAILED",
+  "outcome_reasons": [
+    "capture_timeout"
+  ],
+  "stored_at_utc": "2026-11-20T13:58:46Z"
+}

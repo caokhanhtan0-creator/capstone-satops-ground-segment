@@ -1,0 +1,1 @@
+contact_min_range=94.5..99.0 net_mb=21.77..22.81 gen_mb=48.50 deficit_min=25.69

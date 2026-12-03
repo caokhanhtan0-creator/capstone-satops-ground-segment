@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3.11
+cachedir: .pytest_cache
+rootdir: <USER_HOME>/dev/satops-internship
+plugins: anyio-4.15.1
+collecting ... collected 6 items
+
+fleet-scheduling/test_scheduler.py::test_case1_unweighted_earliest_finish_and_depth PASSED [ 16%]
+fleet-scheduling/test_scheduler.py::test_case2_weighted_greedy_vs_dp PASSED [ 33%]
+fleet-scheduling/test_scheduler.py::test_half_open_touching_intervals_do_not_conflict PASSED [ 50%]
+fleet-scheduling/test_scheduler.py::test_empty_window_list PASSED        [ 66%]
+fleet-scheduling/test_scheduler.py::test_identical_windows_same_station PASSED [ 83%]
+fleet-scheduling/test_scheduler.py::test_multi_station_independence_and_real_windows_csv PASSED [100%]
+
+============================== 6 passed in 0.02s ===============================

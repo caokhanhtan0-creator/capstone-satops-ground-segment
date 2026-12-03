@@ -1,0 +1,15 @@
+batt_v
+solar_current_a
+temp_panel_c
+temp_battery_c
+bus_current_a
+uptime_s
+mode
+eclipse_predicted
+attitude_rate_dps
+rx_snr_db
+frames_received
+frames_crc_fail
+reset_count
+vbat_v
+obc_temp_c

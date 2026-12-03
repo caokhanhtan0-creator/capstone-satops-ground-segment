@@ -1,0 +1,21 @@
+[Unit]
+Description=SatOps automated capture pipeline
+Wants=network-online.target time-sync.target
+After=network-online.target time-sync.target
+
+[Service]
+# Runs from a separate checkout pinned to a tag (see deploy/DEPLOY.md), never from the
+# folder used for development, so switching branches there cannot change the service.
+Type=simple
+User=khanhtan
+WorkingDirectory=<USER_HOME>/satops-run/satops-pipeline
+ExecStart=/usr/bin/python3.11 <USER_HOME>/satops-run/satops-pipeline/supervisor.py --base-dir <USER_HOME>/satops-run/satops-pipeline --config <USER_HOME>/satops-run/satops-pipeline/config/config.json
+Environment=PYTHONUNBUFFERED=1
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+Restart=on-failure
+RestartSec=30
+# supervisor waits up to 600 s for a running decode on stop; default 90 s would SIGKILL it
+TimeoutStopSec=660
+
+[Install]
+WantedBy=multi-user.target

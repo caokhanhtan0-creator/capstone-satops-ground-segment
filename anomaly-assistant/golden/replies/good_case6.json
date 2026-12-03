@@ -1,0 +1,33 @@
+{
+ "packet": "packets/case6_insufficient.json",
+ "expected": "ACCEPT",
+ "reply": {
+  "summary": "One large_residual flag on batt_v at 2026-10-09T01:38:00Z and 3 rows of data are not enough to name a cause. No hypothesis is ranked.",
+  "observations": [
+   {
+    "text": "large_residual flagged batt_v at 2026-10-09T01:38:00Z with severity OUT_OF_RANGE.",
+    "evidence_ids": [
+     "E1"
+    ]
+   },
+   {
+    "text": "batt_v ranged from 11.81882 to 11.91151 over the 3 rows given.",
+    "evidence_ids": [
+     "E2"
+    ]
+   }
+  ],
+  "hypotheses": [],
+  "next_checks": [
+   {
+    "check": "Collect the other channels, the command log and the link evidence for the same window and run the assistant again.",
+    "why": "The packet has one flag and 3 rows of one channel.",
+    "read_only": true
+   }
+  ],
+  "unknowns": [
+   "other channels, command log, link evidence, orbit and eclipse context are not available.",
+   "baseline provenance is not available, so it is unknown whether the flag reflects the data or the baseline."
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "total_runs": 60,
+  "accepted_runs": 0,
+  "validator_rejected_runs": 6,
+  "failed_runs": 54,
+  "category_accuracy": {
+    "correct": 0,
+    "total": 18,
+    "summary": "0 of 18",
+    "by_family": {
+      "ground_chain_fault": {
+        "correct": 0,
+        "total": 6
+      },
+      "solar_attitude_fault": {
+        "correct": 0,
+        "total": 3
+      },
+      "sensor_bias": {
+        "correct": 0,
+        "total": 3
+      },
+      "battery_degradation": {
+        "correct": 0,
+        "total": 6
+      }
+    }
+  },
+  "false_alarms": {
+    "count": 0,
+    "total_non_fault_windows": 42,
+    "summary": "0 of 42"
+  },
+  "validator_rejections": {
+    "count": 6,
+    "total_runs": 60,
+    "summary": "6 of 60",
+    "violated_rules": {
+      "rule2": 71,
+      "rule4": 17,
+      "rule5": 3,
+      "rule6": 2
+    }
+  },
+  "invented_numbers_in_accepted_replies": 0,
+  "usage_and_cost": {
+    "model_id": "claude-haiku-4-5-20251001",
+    "pricing_date": "2026-11-24",
+    "input_price_per_mtok_usd": 1.0,
+    "output_price_per_mtok_usd": 5.0,
+    "api_calls": 60,
+    "input_tokens": 14892,
+    "output_tokens": 6545,
+    "total_cost_usd": 0.047617,
+    "cost_per_window_run_usd": 0.000794
+  },
+  "run_to_run_spread": {
+    "full_agreement_windows": 20,
+    "total_multi_repeat_windows": 20,
+    "summary": "20 of 20"
+  }
+}

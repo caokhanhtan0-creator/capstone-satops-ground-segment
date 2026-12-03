@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 12 items
+
+anomaly-assistant/tests/test_validate.py::test_all_good_golden_replies_accepted PASSED [  8%]
+anomaly-assistant/tests/test_validate.py::test_bad_replies_rejected_for_expected_rules PASSED [ 16%]
+anomaly-assistant/tests/test_validate.py::test_mutation_check_disabling_each_rule_accepts_a_bad_reply PASSED [ 25%]
+anomaly-assistant/tests/test_validate.py::test_bypass_invented_timestamp_and_line_and_range_and_unit_glued_numbers PASSED [ 33%]
+anomaly-assistant/tests/test_validate.py::test_bypass_negated_stale_empty_summary_missing_key_and_command_verb PASSED [ 41%]
+anomaly-assistant/tests/test_validate.py::test_validate_allows_packet_metadata_keys_filenames_and_retrieve_correlate PASSED [ 50%]
+anomaly-assistant/tests/test_validate.py::test_validate_allows_pipeline_sidecar_tokens_and_fallback PASSED [ 58%]
+anomaly-assistant/tests/test_validate.py::test_validate_accepts_commanded_or_benign_on_w5_style_packet PASSED [ 66%]
+anomaly-assistant/tests/test_validate.py::test_repro_false_reject_1_iso_year_after_word_line PASSED [ 75%]
+anomaly-assistant/tests/test_validate.py::test_repro_false_reject_2_readonly_file_review_with_noun_issue PASSED [ 83%]
+anomaly-assistant/tests/test_evaluate_assistant.py::test_independent_number_checker_catches_invented_and_allows_packet_numbers PASSED [ 91%]
+anomaly-assistant/tests/test_evaluate_assistant.py::test_evaluate_assistant_dry_run_end_to_end PASSED [100%]
+
+============================== 12 passed in 1.96s ==============================

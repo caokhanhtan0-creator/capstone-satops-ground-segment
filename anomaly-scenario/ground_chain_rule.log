@@ -1,0 +1,12 @@
+==========================================================================
+GROUND-CHAIN RULE FEASIBILITY CHECK
+Rule: rx_snr_db < 6.0 dB AND frames_crc_fail > 0 for 10 consecutive min
+Generator: make_scenario.py (unseeded / secrets module), runs = 60
+Latency metric: (first_flag_timestamp - onset_timestamp) in minutes
+==========================================================================
+[Stage 1 Check] Benign burst (01:20-01:22) flags raised: 0
+[Hold-out Check] Total fresh scenarios: 60
+[Hold-out Check] ground_chain_fault detected: 9/9
+[Hold-out Check] Median detection latency: 15 min (latencies: [9, 9, 11, 14, 15, 16, 17, 18, 23])
+[Hold-out Check] Pre-onset false alarms (all 60 runs): 0
+==========================================================================

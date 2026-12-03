@@ -1,0 +1,72 @@
+# Command: python3.11 anomaly-scenario/run_stage1_check.py > anomaly-scenario/health_check_stage1.log   (run from repo root)
+# Baseline: anomaly-scenario/baseline_stage1_124.json (relearn_baseline.py --clean-rows 124)
+# Telemetry: anomaly-scenario/stages/stage1.csv
+# Thresholds: health-monitoring/thresholds.json
+# Code state: commit f2cb8ea (branch anomaly-report-fix)
+# Python: 3.11.13
+# Body: 1 column-header line + 63 flag rows
+================================================================================
+              timestamp            channel                  check      severity                                                                                 reason
+0   2026-10-09 04:59:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 10.80 > 10.0
+1   2026-10-09 05:00:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 10.66 > 10.0
+2   2026-10-09 05:01:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 11.73 > 10.0
+3   2026-10-09 05:02:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 13.57 > 10.0
+4   2026-10-09 05:03:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 11.12 > 10.0
+5   2026-10-09 05:04:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.56 > 10.0
+6   2026-10-09 05:05:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.40 > 10.0
+7   2026-10-09 05:06:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 13.48 > 10.0
+8   2026-10-09 05:07:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 13.35 > 10.0
+9   2026-10-09 05:08:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.44 > 10.0
+10  2026-10-09 05:09:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 13.51 > 10.0
+11  2026-10-09 05:10:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 14.40 > 10.0
+12  2026-10-09 05:11:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.43 > 10.0
+13  2026-10-09 05:12:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 14.06 > 10.0
+14  2026-10-09 05:13:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.45 > 10.0
+15  2026-10-09 05:14:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.56 > 10.0
+16  2026-10-09 05:15:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.07 > 10.0
+17  2026-10-09 05:16:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.43 > 10.0
+18  2026-10-09 05:17:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 11.70 > 10.0
+19  2026-10-09 05:18:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 11.04 > 10.0
+20  2026-10-09 05:19:00    solar_current_a         large_residual  OUT_OF_RANGE                                Immediate spike detected: Residual Z-Score 12.42 > 10.0
+21  2026-10-09 03:26:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 4.61 > 3.5 for 3 samples
+22  2026-10-09 03:27:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.71 > 3.5 for 3 samples
+23  2026-10-09 03:28:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.43 > 3.5 for 3 samples
+24  2026-10-09 03:29:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.69 > 3.5 for 3 samples
+25  2026-10-09 03:30:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.50 > 3.5 for 3 samples
+26  2026-10-09 03:31:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.42 > 3.5 for 3 samples
+27  2026-10-09 03:32:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.12 > 3.5 for 3 samples
+28  2026-10-09 03:33:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.78 > 3.5 for 3 samples
+29  2026-10-09 03:34:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.80 > 3.5 for 3 samples
+30  2026-10-09 03:35:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 7.02 > 3.5 for 3 samples
+31  2026-10-09 03:36:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.54 > 3.5 for 3 samples
+32  2026-10-09 03:37:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 7.66 > 3.5 for 3 samples
+33  2026-10-09 03:38:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.41 > 3.5 for 3 samples
+34  2026-10-09 03:39:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.78 > 3.5 for 3 samples
+35  2026-10-09 03:40:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 4.54 > 3.5 for 3 samples
+36  2026-10-09 03:41:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.77 > 3.5 for 3 samples
+37  2026-10-09 03:42:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.22 > 3.5 for 3 samples
+38  2026-10-09 03:43:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 4.98 > 3.5 for 3 samples
+39  2026-10-09 03:44:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.80 > 3.5 for 3 samples
+40  2026-10-09 03:45:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 4.22 > 3.5 for 3 samples
+41  2026-10-09 03:46:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.70 > 3.5 for 3 samples
+42  2026-10-09 03:47:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.14 > 3.5 for 3 samples
+43  2026-10-09 03:48:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 4.73 > 3.5 for 3 samples
+44  2026-10-09 03:49:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.72 > 3.5 for 3 samples
+45  2026-10-09 04:52:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.99 > 3.5 for 3 samples
+46  2026-10-09 04:53:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.94 > 3.5 for 3 samples
+47  2026-10-09 04:54:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.99 > 3.5 for 3 samples
+48  2026-10-09 04:55:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 8.46 > 3.5 for 3 samples
+49  2026-10-09 04:56:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 7.78 > 3.5 for 3 samples
+50  2026-10-09 04:57:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 9.78 > 3.5 for 3 samples
+51  2026-10-09 04:58:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 8.13 > 3.5 for 3 samples
+52  2026-10-09 05:20:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 7.88 > 3.5 for 3 samples
+53  2026-10-09 05:21:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 9.24 > 3.5 for 3 samples
+54  2026-10-09 05:22:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 9.55 > 3.5 for 3 samples
+55  2026-10-09 05:23:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 8.76 > 3.5 for 3 samples
+56  2026-10-09 05:24:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 8.02 > 3.5 for 3 samples
+57  2026-10-09 05:25:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 6.92 > 3.5 for 3 samples
+58  2026-10-09 05:26:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.19 > 3.5 for 3 samples
+59  2026-10-09 05:27:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 5.71 > 3.5 for 3 samples
+60  2026-10-09 05:28:00    solar_current_a        residual_zscore  OUT_OF_RANGE                                              Residual Z-Score 3.94 > 3.5 for 3 samples
+61  2026-10-09 02:05:00  attitude_rate_dps     attitude_step_rule  OUT_OF_RANGE  Attitude rate level changed by +0.099 dps (from ~0.010 to ~0.109); threshold 0.03 dps
+62  2026-10-09 03:31:00    solar_current_a  solar_peak_trend_rule  OUT_OF_RANGE                        Orbit peak 2.10 A is 0.81x previous orbit's 2.59 A (limit 0.85)

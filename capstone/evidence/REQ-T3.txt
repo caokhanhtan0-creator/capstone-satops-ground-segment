@@ -1,0 +1,16 @@
+=== REQ-T3 / REQ-O3: check_scope_claims.py (exit code 0 = pass) ===
+0 problem(s) in capstone/CAPSTONE_SCOPE.md
+exit=0
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- <INSTRUCTOR_HOME>/t36a/repo/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: <INSTRUCTOR_HOME>/s36
+plugins: anyio-4.16.0
+collecting ... collected 3 items
+
+capstone/evidence/test_scope_claims.py::test_unsourced_number_is_caught PASSED [ 33%]
+capstone/evidence/test_scope_claims.py::test_sourced_labelled_number_passes PASSED [ 66%]
+capstone/evidence/test_scope_claims.py::test_real_scope_document_passes PASSED [100%]
+
+============================== 3 passed in 0.02s ===============================

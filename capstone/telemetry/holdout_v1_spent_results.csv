@@ -1,0 +1,7 @@
+split,mode,case,seed,fault_family,domain,true_onset_utc,first_flag_utc,latency_sec,first_reasons,triggered_by,detected,false_alarms,total_flags,data_type
+holdout,extended,holdout_204,204,battery_voltage_sag,spacecraft,2026-11-27T01:21:00Z,2026-11-27T01:22:00Z,60,out_of_range:batt_v,range_check,yes,2,160,simulated
+holdout,extended,holdout_205,205,battery_voltage_sag,spacecraft,2026-11-27T03:03:00Z,2026-11-27T03:04:00Z,60,out_of_range:batt_v,range_check,yes,7,63,simulated
+holdout,extended,holdout_206,206,ground_link_crc_drop,ground_chain,2026-11-27T01:20:00Z,2026-11-27T01:21:00Z,60,out_of_range:rssi_dbm,range_check,yes,1,160,simulated
+holdout,extended,holdout_207,207,slow_drift,spacecraft,2026-11-27T01:56:00Z,2026-11-27T02:01:00Z,300,slow_drift:bus_temp_c,extended_rule,yes,10,108,simulated
+holdout,extended,holdout_208,208,corrupted_frame_burst,ground_chain,2026-11-27T01:50:00Z,2026-11-27T01:51:00Z,60,ground_link_crc_drop,extended_rule,yes,10,25,simulated
+holdout,extended,holdout_209,209,slow_drift,spacecraft,2026-11-27T01:05:00Z,2026-11-27T01:09:00Z,240,slow_drift:bus_temp_c,extended_rule,yes,1,154,simulated

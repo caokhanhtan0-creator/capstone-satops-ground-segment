@@ -1,0 +1,7 @@
+[2026-11-19T02:29:04Z] [PLAN] Refreshing schedule (dry_run=True)
+[2026-11-19T02:29:04Z] [TRIGGER] Running trigger guards for DRYRUN_20261119T023104Z
+[2026-11-19T02:29:04Z] [CAPTURE] Capturing DRYRUN_20261119T023104Z (duration=10s)
+[2026-11-19T02:29:05Z] [DECODE] Decoding DRYRUN_20261119T023104Z
+[2026-11-19T02:29:05Z] [CHECK] Checking products for DRYRUN_20261119T023104Z
+[2026-11-19T02:29:05Z] [STORE] Cataloguing & pruning for DRYRUN_20261119T023104Z
+[2026-11-19T02:29:05Z] [SUPERVISOR] Shutting down cleanly and releasing supervisor.lock

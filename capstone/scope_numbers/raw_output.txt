@@ -1,0 +1,201 @@
+{
+  "generated_utc": "2026-11-30T13:33:31Z",
+  "sanity_reference_500km": {
+    "period_min": 94.62,
+    "revs_per_day": 15.22,
+    "sso_inclination_approx_deg": 97.4,
+    "max_pass_above_10deg_approx_min": 7.4
+  },
+  "analytical_500km_sso": {
+    "altitude_km": 500.0,
+    "eccentricity": 0.0,
+    "inclination_sso_deg": 97.4018,
+    "period_min": 94.6163,
+    "revs_per_day": 15.2194,
+    "theoretical_max_pass_above_mask_min": 7.3833
+  },
+  "stand_in_tle_note": "Synthetic/stand-in TLE generated for 500 km near-circular SSO (NOT a real operational satellite TLE).",
+  "window_utc": "2026-11-27T00:00:00Z to 2026-11-28T00:00:00Z (10 s step)",
+  "multi_phase_24h": [
+    {
+      "raan_deg": 45.0,
+      "tle_line1": "1 99500U 26050A   26331.00000000  .00001000  00000-0  50000-4 0  9991",
+      "tle_line2": "2 99500  97.4018  45.0000 0000100   0.0000   0.0000 15.21936487    101",
+      "stations": [
+        {
+          "station": "Hanoi",
+          "lat_deg": 21.0285,
+          "lon_deg": 105.8542,
+          "kind": "hypothetical/local reference station",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 2,
+          "total_contact_min_24h": 13.67,
+          "shortest_pass_min": 6.33,
+          "longest_pass_min": 7.33
+        },
+        {
+          "station": "Svalbard",
+          "lat_deg": 78.2232,
+          "lon_deg": 15.6267,
+          "kind": "SatNOGS / polar reference site",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 10,
+          "total_contact_min_24h": 68.0,
+          "shortest_pass_min": 5.0,
+          "longest_pass_min": 7.5
+        },
+        {
+          "station": "Nairobi",
+          "lat_deg": -1.2921,
+          "lon_deg": 36.8219,
+          "kind": "hypothetical reference station",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 2,
+          "total_contact_min_24h": 12.83,
+          "shortest_pass_min": 6.0,
+          "longest_pass_min": 6.83
+        }
+      ],
+      "total_passes_across_stations_24h": 14,
+      "total_contact_min_across_stations_24h": 94.5,
+      "shortest_pass_overall_min": 5.0,
+      "longest_pass_overall_min": 7.5
+    },
+    {
+      "raan_deg": 135.0,
+      "tle_line1": "1 99500U 26050A   26331.00000000  .00001000  00000-0  50000-4 0  9991",
+      "tle_line2": "2 99500  97.4018 135.0000 0000100   0.0000   0.0000 15.21936487    101",
+      "stations": [
+        {
+          "station": "Hanoi",
+          "lat_deg": 21.0285,
+          "lon_deg": 105.8542,
+          "kind": "hypothetical/local reference station",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 3,
+          "total_contact_min_24h": 16.17,
+          "shortest_pass_min": 4.33,
+          "longest_pass_min": 6.67
+        },
+        {
+          "station": "Svalbard",
+          "lat_deg": 78.2232,
+          "lon_deg": 15.6267,
+          "kind": "SatNOGS / polar reference site",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 11,
+          "total_contact_min_24h": 68.83,
+          "shortest_pass_min": 1.67,
+          "longest_pass_min": 7.5
+        },
+        {
+          "station": "Nairobi",
+          "lat_deg": -1.2921,
+          "lon_deg": 36.8219,
+          "kind": "hypothetical reference station",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 3,
+          "total_contact_min_24h": 14.0,
+          "shortest_pass_min": 3.33,
+          "longest_pass_min": 5.83
+        }
+      ],
+      "total_passes_across_stations_24h": 17,
+      "total_contact_min_across_stations_24h": 99.0,
+      "shortest_pass_overall_min": 1.67,
+      "longest_pass_overall_min": 7.5
+    },
+    {
+      "raan_deg": 250.0,
+      "tle_line1": "1 99500U 26050A   26331.00000000  .00001000  00000-0  50000-4 0  9991",
+      "tle_line2": "2 99500  97.4018 250.0000 0000100   0.0000   0.0000 15.21936487    109",
+      "stations": [
+        {
+          "station": "Hanoi",
+          "lat_deg": 21.0285,
+          "lon_deg": 105.8542,
+          "kind": "hypothetical/local reference station",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 3,
+          "total_contact_min_24h": 16.17,
+          "shortest_pass_min": 3.0,
+          "longest_pass_min": 7.33
+        },
+        {
+          "station": "Svalbard",
+          "lat_deg": 78.2232,
+          "lon_deg": 15.6267,
+          "kind": "SatNOGS / polar reference site",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 11,
+          "total_contact_min_24h": 68.33,
+          "shortest_pass_min": 1.83,
+          "longest_pass_min": 7.5
+        },
+        {
+          "station": "Nairobi",
+          "lat_deg": -1.2921,
+          "lon_deg": 36.8219,
+          "kind": "hypothetical reference station",
+          "min_elevation_deg": 10.0,
+          "pass_count_24h": 2,
+          "total_contact_min_24h": 13.0,
+          "shortest_pass_min": 6.17,
+          "longest_pass_min": 6.83
+        }
+      ],
+      "total_passes_across_stations_24h": 16,
+      "total_contact_min_across_stations_24h": 97.5,
+      "shortest_pass_overall_min": 1.83,
+      "longest_pass_overall_min": 7.5
+    }
+  ],
+  "phase_contact_min_range": {
+    "min_total_contact_min_24h": 94.5,
+    "max_total_contact_min_24h": 99.0
+  },
+  "skyfield_24h_propagation": {
+    "raan_deg": 45.0,
+    "tle_line1": "1 99500U 26050A   26331.00000000  .00001000  00000-0  50000-4 0  9991",
+    "tle_line2": "2 99500  97.4018  45.0000 0000100   0.0000   0.0000 15.21936487    101",
+    "stations": [
+      {
+        "station": "Hanoi",
+        "lat_deg": 21.0285,
+        "lon_deg": 105.8542,
+        "kind": "hypothetical/local reference station",
+        "min_elevation_deg": 10.0,
+        "pass_count_24h": 2,
+        "total_contact_min_24h": 13.67,
+        "shortest_pass_min": 6.33,
+        "longest_pass_min": 7.33
+      },
+      {
+        "station": "Svalbard",
+        "lat_deg": 78.2232,
+        "lon_deg": 15.6267,
+        "kind": "SatNOGS / polar reference site",
+        "min_elevation_deg": 10.0,
+        "pass_count_24h": 10,
+        "total_contact_min_24h": 68.0,
+        "shortest_pass_min": 5.0,
+        "longest_pass_min": 7.5
+      },
+      {
+        "station": "Nairobi",
+        "lat_deg": -1.2921,
+        "lon_deg": 36.8219,
+        "kind": "hypothetical reference station",
+        "min_elevation_deg": 10.0,
+        "pass_count_24h": 2,
+        "total_contact_min_24h": 12.83,
+        "shortest_pass_min": 6.0,
+        "longest_pass_min": 6.83
+      }
+    ],
+    "total_passes_across_stations_24h": 14,
+    "total_contact_min_across_stations_24h": 94.5,
+    "shortest_pass_overall_min": 5.0,
+    "longest_pass_overall_min": 7.5
+  }
+}

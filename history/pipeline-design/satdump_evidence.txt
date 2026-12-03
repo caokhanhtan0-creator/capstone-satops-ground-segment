@@ -1,0 +1,122 @@
+=== SATDUMP EVIDENCE LOG ===
+Date (UTC): 2026-11-16T07:56:00Z
+Host: khanhtan (Ubuntu Linux, RTL2832U + R820T2 SDR)
+
+--- 1. CLI Help Output: satdump --version (prints general CLI usage) ---
+Command:
+  satdump --version
+Output:
+  [01:59:09 - 16/11/2026] (E) Usage : satdump [pipeline_id] [input_level] [input_file] [output_file_or_directory] [additional options as required]
+  [01:59:09 - 16/11/2026] (E) Extra options (examples. Any parameter used in modules can be used here) :
+  [01:59:09 - 16/11/2026] (E)  --samplerate [baseband_samplerate] --baseband_format [cf32/cs16/cs8/cu8] --dc_block --iq_swap
+  [01:59:09 - 16/11/2026] (E) Sample command :
+  [01:59:09 - 16/11/2026] (E) ./satdump metop_ahrpt baseband <HOME_DIR>/user/metop_baseband.cs16 metop_output_directory --samplerate 6e6 --baseband_format s16
+
+--- 2. CLI Help Output: satdump record --help ---
+Command:
+  satdump record --help
+Output:
+  [07:52:48 - 16/11/2026] (E) Usage : satdump record [output_baseband (without extension!)] [additional options as required]
+  [07:52:48 - 16/11/2026] (E) Extra options (examples. Any parameter used in sources can be used here) :
+  [07:52:48 - 16/11/2026] (E)  --samplerate [baseband_samplerate] --baseband_format [cf32/cs32/cs16/cs8/cu8/wav16/ziq] --dc_block --iq_swap
+  [07:52:48 - 16/11/2026] (E)  --source [airspy/rtlsdr/etc] --gain 20 --bias
+  [07:52:48 - 16/11/2026] (E) As well as --timeout in seconds
+  [07:52:48 - 16/11/2026] (E) Sample command :
+  [07:52:48 - 16/11/2026] (E) ./satdump record baseband_name --source airspy --samplerate 6e6 --frequency 1701.3e6 --general_gain 18 --bias --timeout 780
+
+--- 3. Real Capture Evidence (2026-09-04 NOAA-18 Live Pass) ---
+Command:
+  cat "<USER_HOME>/live_output/2026-09-04_07-35_noaa_apt_137.912 MHz/dataset.json"
+  python3.11 -c 'from PIL import Image; import numpy as np, os; p="<USER_HOME>/live_output/2026-09-04_07-35_noaa_apt_137.912 MHz/APT-A.png"; im=Image.open(p); arr=np.array(im, dtype=np.float64)/257.0; print(f"bytes={os.path.getsize(p)}, size={im.size}, mode={im.mode}, 8bit_std={arr.std():.2f}")'
+Output:
+  {
+      "products": [
+          "."
+      ],
+      "satellite": "NOAA-18",
+      "timestamp": 1788507327.0
+  }
+  bytes=5114284, size=(909, 3085), mode=I;16, 8bit_std=13.74
+
+--- 4. Synthetic 4 MB Random Bytes Baseband Test ---
+Command:
+  dd if=/dev/urandom of=/tmp/satdump_probe/noise.cs16 bs=4096 count=1000 status=none
+  satdump noaa_apt baseband /tmp/satdump_probe/noise.cs16 /tmp/satdump_probe/out --samplerate 1.024e6 --baseband_format cs16
+Output:
+  SATDUMP_EXIT_CODE=0
+  -rw-rw-r-- 1 khanhtan khanhtan 80 /tmp/satdump_probe/out/APT-A.png
+  -rw-rw-r-- 1 khanhtan khanhtan 87 /tmp/satdump_probe/out/dataset.json
+  {
+      "products": [
+          "."
+      ],
+      "satellite": "NOAA",
+      "timestamp": -1.0
+  }
+
+--- 5. Real Off-Pass 120s RF Noise Capture & Offline Decode (137.9125 MHz, RTL-SDR) ---
+Command:
+  satdump record /tmp/offpass_test/noise_120s --source rtlsdr --samplerate 1.024e6 --frequency 137.9125e6 --gain 35 --baseband_format cs16 --timeout 120
+  satdump noaa_apt baseband /tmp/offpass_test/noise_120s.cs16 /tmp/offpass_test/out --samplerate 1.024e6 --baseband_format cs16
+Output:
+  RECORD_EXIT_CODE=0
+  -rw-rw-r-- 1 khanhtan khanhtan 466M /tmp/offpass_test/noise_120s.cs16
+  DECODE_EXIT_CODE=0
+  -rw-rw-r-- 1 khanhtan khanhtan 426585 /tmp/offpass_test/out/APT-A.png
+  -rw-rw-r-- 1 khanhtan khanhtan 426680 /tmp/offpass_test/out/APT-B.png
+  -rw-rw-r-- 1 khanhtan khanhtan     87 /tmp/offpass_test/out/dataset.json
+  {
+      "products": [
+          "."
+      ],
+      "satellite": "NOAA",
+      "timestamp": -1.0
+  }
+  Off-pass 120s RF noise APT-A.png: bytes=426585, size=(909, 238), mode=I;16, 8bit_std=45.73
+--- 6. Real Satellite Pass Recorded & Decoded Offline (NOAA-18, Max El 57.6 deg) ---
+Date (UTC): 2026-11-17T14:50:21Z
+Command:
+  satdump record /tmp/real_pass --source rtlsdr --samplerate 1.024e6 --frequency 137.9125e6 --gain 35 --baseband_format cs16 --timeout 1044
+  satdump noaa_apt baseband /tmp/real_pass.cs16 /tmp/real_pass_out --samplerate 1.024e6 --baseband_format cs16
+Output:
+  RECORD_EXIT_CODE=0
+  DECODE_EXIT_CODE=0
+  -rw-rw-r-- 1 khanhtan khanhtan 4.0G /tmp/real_pass.cs16
+  -rw-rw-r-- 1 khanhtan khanhtan 3.6M /tmp/real_pass_out/APT-A.png
+  -rw-rw-r-- 1 khanhtan khanhtan 3.6M /tmp/real_pass_out/APT-B.png
+  -rw-rw-r-- 1 khanhtan khanhtan   87 /tmp/real_pass_out/dataset.json
+  {
+      "products": [
+          "."
+      ],
+      "satellite": "NOAA",
+      "timestamp": -1.0
+  }
+  Real offline APT-A.png: size=(909, 2086), mode=I;16, 8bit_std=45.50
+
+--- 7. Visual Confirmation of APT Signal Loss (Meteor-M Migration) ---
+Date (UTC): 2026-11-18
+Check performed: I visually inspected both `APT-A.png` from the 2026-09-04 live capture and the 2026-11-17 offline capture.
+Result: Neither image shows any cloud structures, coastlines, or discernible Earth features. Both contain only gray static and noise banding. This aligns with POES status pages confirming NOAA-15, -18, and -19 ceased APT transmissions by August 2025.
+
+--- 8. Meteor-M LRPT 3-Way Alive Check, 30s Size Check & 120s Noise Decode ---
+Date (UTC): 2026-11-19
+1. SatNOGS DB & Recent Observations (checked 2026-11-18/19 UTC):
+   - METEOR-M2 3 (NORAD 57166): Active LRPT 137.900 MHz, 72k (meteor_m2-x_lrpt); recent good obs 2026-11-18 09:54:38 UTC (station CGBSAT-VHF-JO32eu).
+   - METEOR-M2 4 (NORAD 59051): Active LRPT 137.900 MHz, 72k (meteor_m2-x_lrpt); recent good obs 2026-11-18 04:19:19 UTC (station CGBSAT-VHF-JO32eu).
+2. Local SatDump v1.2.2 Pipelines Confirmed: meteor_m2-x_lrpt (72k) and meteor_m2-x_lrpt_80k (80k); /usr/share/satdump/pipelines/Meteor-M.json line 191 confirms cadu_size = 8192 bits (1024 bytes/frame).
+3. 30s RTL-SDR Capture Size Check (1.024 MS/s, cs16, 137.900 MHz):
+   - Expected: 122,880,000 bytes | Actual: 121,507,840 bytes | Diff: -1,372,160 bytes (-1.12%).
+4. 120s Off-Pass RF Noise Decoded with meteor_m2-x_lrpt:
+   - DECODE_EXIT=0; outputs: meteor_m2-x_lrpt.cadu = 0 bytes (0 CADU frames), MSU-MR/product.cbor = 444 bytes, dataset.json = 101 bytes, telemetry.json = 4 bytes, 0 PNGs.
+
+--- 9. Step 4 Cross-Check: plan.py (Skyfield) vs. Gpredict (Hanoi 21.03N, 105.85E) ---
+Date (UTC): 2026-11-19
+- METEOR-M2 4 (2026-11-19 daytime pass):
+  plan.py : AOS 06:52:04Z | LOS 07:06:45Z | Max El 37.88 deg
+  Gpredict: AOS 06:52:04Z | LOS 07:06:45Z | Max El 37.89 deg
+  Delta   : AOS 0s, LOS 0s, Max El -0.01 deg
+- METEOR-M2 3 (2026-11-19 evening pass):
+  plan.py : AOS 14:05:21Z | LOS 14:20:22Z | Max El 49.38 deg
+  Gpredict: AOS 14:05:21Z | LOS 14:20:22Z | Max El 49.36 deg
+  Delta   : AOS 0s, LOS 0s, Max El +0.02 deg

@@ -1,0 +1,38 @@
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/normal_seed11.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed101.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed102.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed103.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed104.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed105.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed106.csv
+wrote /tmp/satops-partA-clone/capstone/telemetry/sim_data/dev_seed107.csv
+normal_11      none                       detected=             lat=      false_alarms=0 
+dev_101        slow_drift                 detected=yes          lat=300   false_alarms=0 
+dev_102        benign_mode_change         detected=n/a (decoy)  lat=      false_alarms=0 
+dev_103        flatline_or_counter_stall  detected=yes          lat=180   false_alarms=0 
+dev_104        corrupted_frame_burst      detected=yes          lat=60    false_alarms=0 
+dev_105        ground_link_crc_drop       detected=yes          lat=60    false_alarms=0 
+dev_106        battery_voltage_sag        detected=yes          lat=60    false_alarms=0 
+dev_107        benign_mode_change         detected=n/a (decoy)  lat=      false_alarms=0 
+
+REQ-A1/REQ-A2: PASS
+split,mode,case,seed,fault_family,domain,true_onset_utc,first_flag_utc,latency_sec,first_reasons,triggered_by,detected,false_alarms,false_alarm_reasons,total_flags,data_type
+dev,extended,normal_11,11,none,none,,,,,none,,0,,0,simulated
+dev,extended,dev_101,101,slow_drift,spacecraft,2026-11-27T01:49:00Z,2026-11-27T01:54:00Z,300,slow_drift:bus_temp_c,extended_rule,yes,0,,126,simulated
+dev,extended,dev_102,102,benign_mode_change,none,2026-11-27T02:31:00Z,,,,none,n/a (decoy),0,,0,simulated
+dev,extended,dev_103,103,flatline_or_counter_stall,spacecraft,2026-11-27T02:56:00Z,2026-11-27T02:59:00Z,180,counter_stall:uptime_s,extended_rule,yes,0,,61,simulated
+dev,extended,dev_104,104,corrupted_frame_burst,ground_chain,2026-11-27T01:20:00Z,2026-11-27T01:21:00Z,60,ground_link_crc_drop,extended_rule,yes,0,,8,simulated
+dev,extended,dev_105,105,ground_link_crc_drop,ground_chain,2026-11-27T01:30:00Z,2026-11-27T01:31:00Z,60,out_of_range:rssi_dbm,range_check,yes,0,,149,simulated
+dev,extended,dev_106,106,battery_voltage_sag,spacecraft,2026-11-27T01:40:00Z,2026-11-27T01:41:00Z,60,out_of_range:batt_v,range_check,yes,0,,139,simulated
+dev,extended,dev_107,107,benign_mode_change,none,2026-11-27T01:50:00Z,,,,none,n/a (decoy),0,,0,simulated
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 14 items / 12 deselected / 2 selected
+
+capstone/telemetry/test_telemetry_component.py::test_negative_nominal_no_false_alarms PASSED [ 50%]
+capstone/telemetry/test_telemetry_component.py::test_decoy_is_never_counted_as_detected PASSED [100%]
+
+======================= 2 passed, 12 deselected in 0.01s =======================

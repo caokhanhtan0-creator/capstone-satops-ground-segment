@@ -1,0 +1,44 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3.11
+cachedir: .pytest_cache
+rootdir: <USER_HOME>/dev/satops-internship
+plugins: anyio-4.15.1
+collecting ... collected 29 items
+
+telemetry-dashboard/test_status.py::test_nominal_values PASSED           [  3%]
+telemetry-dashboard/test_status.py::test_exact_boundary_values PASSED    [  6%]
+telemetry-dashboard/test_status.py::test_marginal_values PASSED          [ 10%]
+telemetry-dashboard/test_status.py::test_out_of_range_values PASSED      [ 13%]
+telemetry-dashboard/test_status.py::test_no_data_and_invalid_inputs PASSED [ 17%]
+telemetry-dashboard/test_status.py::test_freshness_fresh_stale_unknown PASSED [ 20%]
+telemetry-dashboard/test_status.py::test_banner_never_green_when_freshness_unknown PASSED [ 24%]
+telemetry-dashboard/test_status.py::test_banner_worst_status_wins PASSED [ 27%]
+telemetry-dashboard/test_status.py::test_app_unknown_timestamp_is_not_green PASSED [ 31%]
+telemetry-dashboard/test_status.py::test_app_fault_files_show_expected_banner PASSED [ 34%]
+telemetry-dashboard/test_status.py::test_app_integer_fields_display_their_values PASSED [ 37%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[30-FRESH] PASSED [ 41%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[1800-STALE] PASSED [ 44%]
+telemetry-dashboard/test_status.py::test_parsed_values_assertion PASSED  [ 48%]
+telemetry-dashboard/test_status.py::test_app_missing_timestamp_and_missing_column_renders_without_crash PASSED [ 51%]
+capstone/telemetry/test_telemetry_component.py::test_negative_nominal_no_false_alarms PASSED [ 55%]
+capstone/telemetry/test_telemetry_component.py::test_boundary_exact_limits_not_flagged PASSED [ 58%]
+capstone/telemetry/test_telemetry_component.py::test_positive_range_check_and_battery_sag PASSED [ 62%]
+capstone/telemetry/test_telemetry_component.py::test_positive_drift_inside_limits PASSED [ 65%]
+capstone/telemetry/test_telemetry_component.py::test_normal_orbit_warmup_is_not_drift PASSED [ 68%]
+capstone/telemetry/test_telemetry_component.py::test_baseline_seeds_do_not_overlap_the_fixture_or_dev_seeds PASSED [ 72%]
+capstone/telemetry/test_telemetry_component.py::test_decoy_is_never_counted_as_detected PASSED [ 75%]
+capstone/telemetry/test_telemetry_component.py::test_requirements_check_fails_on_late_or_missing_detection PASSED [ 79%]
+capstone/telemetry/test_telemetry_component.py::test_dev_files_regenerate_from_the_recorded_cases PASSED [ 82%]
+capstone/telemetry/test_telemetry_component.py::test_positive_corrupted_burst_and_reset_count PASSED [ 86%]
+capstone/telemetry/test_telemetry_component.py::test_positive_ground_link_crc_drop_detected PASSED [ 89%]
+capstone/telemetry/test_telemetry_component.py::test_positive_flatline_and_counter_stall_detected PASSED [ 93%]
+capstone/telemetry/test_telemetry_component.py::test_orbit_period_matches_equatorial_hand_formula PASSED [ 96%]
+capstone/telemetry/test_telemetry_component.py::test_dashboard_status_on_capstone_channels PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../../usr/lib/python3/dist-packages/pytz/__init__.py:31
+  /usr/lib/python3/dist-packages/pytz/__init__.py:31: DeprecationWarning: invalid escape sequence '\s'
+    match = re.match("^#\s*version\s*([0-9a-z]*)\s*$", line)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 29 passed, 1 warning in 2.13s =========================

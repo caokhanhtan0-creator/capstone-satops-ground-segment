@@ -1,0 +1,43 @@
+{
+  "pass_id": "METEOR-M2_4_20261119T191933Z",
+  "satellite": "METEOR-M2 4",
+  "norad_id": 59051,
+  "frequency_hz": 137900000,
+  "pipeline_id": "meteor_m2-x_lrpt",
+  "aos_utc": "2026-11-19T19:19:33Z",
+  "los_utc": "2026-11-19T19:34:21Z",
+  "max_elevation_deg": 38.25,
+  "planned_duration_s": 1008,
+  "code_version": "9c846d78048810f3ee10b62e157e9481043a07f4",
+  "triggered_at_utc": "2026-11-19T19:18:33Z",
+  "trigger_abort_reason": null,
+  "capture_command": "satdump record <REPO_ROOT>/satops-pipeline/passes/METEOR-M2_4_20261119T191933Z/raw_baseband_tmp --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 35 --baseband_format cs16 --timeout 1008",
+  "actual_start_utc": "2026-11-19T19:18:33Z",
+  "actual_stop_utc": "2026-11-19T19:35:22Z",
+  "sample_rate_hz": 1024000,
+  "baseband_format": "cs16",
+  "raw_iq_bytes": 4125870080,
+  "capture_abort_reason": null,
+  "decode_command": "satdump meteor_m2-x_lrpt baseband <REPO_ROOT>/satops-pipeline/passes/METEOR-M2_4_20261119T191933Z/raw_baseband.cs16 <REPO_ROOT>/satops-pipeline/passes/METEOR-M2_4_20261119T191933Z/products --samplerate 1024000 --baseband_format cs16",
+  "tool_version": "SatDump v1.2.2",
+  "decode_started_utc": "2026-11-19T19:35:22Z",
+  "decode_ended_utc": "2026-11-19T19:35:42Z",
+  "decode_abort_reason": null,
+  "decode_progress_pct": 89.9,
+  "decode_complete": true,
+  "checked_at_utc": "2026-11-19T19:35:42Z",
+  "outcome": "FAILED",
+  "outcome_reasons": [
+    "no_signal_lock_or_flat_image"
+  ],
+  "checks": {
+    "cadu_bytes": 0,
+    "cadu_frames_decoded": 0,
+    "png_count": 0,
+    "expected_iq_bytes": 4128768000,
+    "sample_completeness_ratio": 0.9993
+  },
+  "raw_iq_kept": true,
+  "raw_iq_delete_after_utc": "2026-11-26T19:35:22Z",
+  "stored_at_utc": "2026-11-19T19:35:42Z"
+}

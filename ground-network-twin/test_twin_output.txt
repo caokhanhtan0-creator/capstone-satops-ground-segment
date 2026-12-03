@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3.11
+cachedir: .pytest_cache
+rootdir: <USER_HOME>/dev/satops-internship
+plugins: anyio-4.15.1
+collecting ... collected 7 items
+
+ground-network-twin/tests/test_twin.py::test_overlap_rejection PASSED    [ 14%]
+ground-network-twin/tests/test_twin.py::test_lead_time_rejection PASSED  [ 28%]
+ground-network-twin/tests/test_twin.py::test_prediction_error_and_setup_formula PASSED [ 42%]
+ground-network-twin/tests/test_twin.py::test_station_failure_mid_pass PASSED [ 57%]
+ground-network-twin/tests/test_twin.py::test_double_cancel_idempotent PASSED [ 71%]
+ground-network-twin/tests/test_twin.py::test_nominal_lifecycle_and_windows_csv PASSED [ 85%]
+ground-network-twin/tests/test_twin.py::test_runner_sanity_and_committed_results PASSED [100%]
+
+============================== 7 passed in 0.03s ===============================

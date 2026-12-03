@@ -1,0 +1,73 @@
+{
+ "packet": "packets/case1_spacecraft.json",
+ "expected": "ACCEPT",
+ "reply": {
+  "summary": "Attitude rate stepped from about 0.00992 to 0.10894 dps (detector flag at 2026-10-09T02:05:00Z, threshold 0.03). Bus current and battery voltage show no matching change, the only command was a NO_OP, and the link evidence is clean with 0 CRC failures.",
+  "observations": [
+   {
+    "text": "attitude_step_rule flagged attitude_rate_dps at 2026-10-09T02:05:00Z: recent median 0.10894 against a reference median of 0.00992 (delta 0.09902, threshold 0.03).",
+    "evidence_ids": [
+     "E1"
+    ]
+   },
+   {
+    "text": "In the 29 rows of the window the median before line 126 is 0.00945 and from line 126 on it is 0.11028.",
+    "evidence_ids": [
+     "E2"
+    ]
+   },
+   {
+    "text": "bus_current_a stayed between 1.18502 and 1.21879 and batt_v between 11.49 and 11.91151 over the 29 rows; the only command was NO_OP with status SUCCESS at 2026-10-09T01:40:00Z.",
+    "evidence_ids": [
+     "E3",
+     "E4"
+    ]
+   },
+   {
+    "text": "Link evidence in the 29 rows: rx_snr_db from 13.51497 to 16.50168 and frames_crc_fail 0 in every row.",
+    "evidence_ids": [
+     "E5"
+    ]
+   },
+   {
+    "text": "The detector also raised 108 large_residual flags and 28 residual_zscore flags in the same window; the packet does not say why.",
+    "evidence_ids": [
+     "E6"
+    ]
+   }
+  ],
+  "hypotheses": [
+   {
+    "cause": "A sustained step in attitude rate on the spacecraft that no command and no link problem explains.",
+    "category": "spacecraft",
+    "confidence": "medium",
+    "supporting_ids": [
+     "E1",
+     "E2",
+     "E4"
+    ],
+    "contradicting_ids": []
+   },
+   {
+    "cause": "A link or decoding problem corrupting the attitude field.",
+    "category": "ground_chain",
+    "confidence": "low",
+    "supporting_ids": [],
+    "contradicting_ids": [
+     "E5"
+    ]
+   }
+  ],
+  "next_checks": [
+   {
+    "check": "Read lines 100 to 128 of anomaly-scenario/stages/stage1.csv and compare attitude_rate_dps with solar_current_a.",
+    "why": "Shows whether another channel changed at the same minutes.",
+    "read_only": true
+   }
+  ],
+  "unknowns": [
+   "reaction_wheel_speeds_rpm and gyro_bias_dps are not available, so an attitude-control cause cannot be confirmed.",
+   "Why the other residual flags were raised is not in the packet."
+  ]
+ }
+}

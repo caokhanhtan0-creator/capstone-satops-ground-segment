@@ -1,0 +1,60 @@
+{
+  "data_type": "simulated",
+  "pass_id": "PASS-001",
+  "station": "Hanoi",
+  "seed": 11,
+  "detector_ran": true,
+  "flag_count": 0,
+  "first_flag_utc": "",
+  "ground_awareness_utc": "",
+  "data_to_awareness_s": null,
+  "delivering_pass_start_utc": "2026-11-27T03:47:30Z",
+  "delivering_pass_end_utc": "2026-11-27T03:54:50Z",
+  "rows_recorded": 240,
+  "rows_delivered": 235,
+  "first_reasons": [],
+  "domain": "none",
+  "worst_channel_status": "OK",
+  "dashboard_freshness": "FRESH",
+  "freshness_age_s": 50.0,
+  "dashboard_latest_row_level": "success",
+  "dashboard_overall_level": "success",
+  "dashboard_banner": "\ud83d\udfe2 OVERALL SYSTEM STATUS: NOMINAL (ALL SYSTEMS OK)",
+  "assistant_no_key_summary": {
+    "mode": "no_key_fallback",
+    "validator_accepted": true,
+    "reply": {
+      "summary": "Deterministic fallback summary for capstone_detector on batt_v.",
+      "observations": [
+        {
+          "text": "Detector evidence recorded for capstone_detector on batt_v.",
+          "evidence_ids": [
+            "E1"
+          ]
+        }
+      ],
+      "hypotheses": [
+        {
+          "cause": "Candidate spacecraft or onboard condition requiring operator review.",
+          "category": "spacecraft",
+          "confidence": "low",
+          "supporting_ids": [
+            "E1"
+          ],
+          "contradicting_ids": []
+        }
+      ],
+      "next_checks": [
+        {
+          "check": "Inspect raw telemetry rows and detector logs for the incident window.",
+          "why": "Verifies channel behaviour and detector thresholds using read-only inspection.",
+          "read_only": true
+        }
+      ],
+      "unknowns": [
+        "No-key deterministic fallback mode active; model explanation was not requested or key is absent.",
+        "Unavailable in packet: real flight telemetry (simulated capstone pass data)"
+      ]
+    }
+  }
+}
