@@ -1,0 +1,27 @@
+2026/11/13 15:36:45.315 (SCRIPTRUNNER): Starting script: cosmos_es_healthcheck.rb
+2026/11/13 15:36:45.669 (cosmos_es_healthcheck.rb:9): ==================================================
+2026/11/13 15:36:45.772 (cosmos_es_healthcheck.rb:10):  Starting CFE_ES Telemetry & Command Health Check 
+2026/11/13 15:36:45.875 (cosmos_es_healthcheck.rb:11): ==================================================
+2026/11/13 15:36:46.167 (cosmos_es_healthcheck.rb:17): [INFO] Initial Baseline Telemetry:
+2026/11/13 15:36:46.273 (cosmos_es_healthcheck.rb:18):        CFE_ES CMD_VALID_COUNT = 1
+2026/11/13 15:36:46.370 (cosmos_es_healthcheck.rb:19):        CFE_ES CMD_ERROR_COUNT = 0
+2026/11/13 15:36:46.475 (cosmos_es_healthcheck.rb:20): --------------------------------------------------
+2026/11/13 15:36:46.572 (cosmos_es_healthcheck.rb:23): [TEST 1] Sending CFE_ES NOOP Command...
+2026/11/13 15:36:46.694 (cosmos_es_healthcheck.rb:24): cmd("CFE_ES NOOP")
+2026/11/13 15:36:47.899 (cosmos_es_healthcheck.rb:28): CHECK: CFE_ES HK_TLM_PKT CMD_VALID_COUNT == 2 success with value == 2 after waiting 1.031624231 seconds
+2026/11/13 15:36:47.932 (cosmos_es_healthcheck.rb:29): [PASS] NOOP Command verified: CMD_VALID_COUNT incremented to 2.
+2026/11/13 15:36:48.126 (cosmos_es_healthcheck.rb:34): --------------------------------------------------
+2026/11/13 15:36:48.227 (cosmos_es_healthcheck.rb:37): [TEST 2] Sending CFE_ES Reset Counters Command...
+2026/11/13 15:36:48.324 (cosmos_es_healthcheck.rb:38): cmd("CFE_ES RESET_CTRS")
+2026/11/13 15:36:52.108 (cosmos_es_healthcheck.rb:41): CHECK: CFE_ES HK_TLM_PKT CMD_VALID_COUNT == 0 success with value == 0 after waiting 3.684345375 seconds
+2026/11/13 15:36:52.108 (cosmos_es_healthcheck.rb:41): CHECK: CFE_ES HK_TLM_PKT CMD_ERROR_COUNT == 0 success with value == 0 after waiting 0.000309557 seconds
+2026/11/13 15:36:52.141 (cosmos_es_healthcheck.rb:42): [PASS] Reset Counters verified: Both CMD_VALID_COUNT and CMD_ERR_COUNT returned to 0.
+2026/11/13 15:36:52.341 (cosmos_es_healthcheck.rb:47): --------------------------------------------------
+2026/11/13 15:36:52.436 (cosmos_es_healthcheck.rb:50): [TEST 3] Sending Deliberately Invalid Command (Function Code / Length Mismatch)...
+2026/11/13 15:36:52.533 (cosmos_es_healthcheck.rb:56): cmd("CFE_ES RESET_CTRS with CCSDS_FUNCCODE 2")
+2026/11/13 15:36:56.053 (cosmos_es_healthcheck.rb:59): CHECK: CFE_ES HK_TLM_PKT CMD_ERROR_COUNT == 1 success with value == 1 after waiting 3.421255116 seconds
+2026/11/13 15:36:56.084 (cosmos_es_healthcheck.rb:60): [PASS] Command Rejection verified: CMD_ERROR_COUNT incremented to 1 as expected.
+2026/11/13 15:36:56.279 (cosmos_es_healthcheck.rb:65): ==================================================
+2026/11/13 15:36:56.382 (cosmos_es_healthcheck.rb:66):  CFE_ES Health Check Script Execution Completed 
+2026/11/13 15:36:56.485 (cosmos_es_healthcheck.rb:67): ==================================================
+2026/11/13 15:36:56.486 (SCRIPTRUNNER): Script completed: cosmos_es_healthcheck.rb

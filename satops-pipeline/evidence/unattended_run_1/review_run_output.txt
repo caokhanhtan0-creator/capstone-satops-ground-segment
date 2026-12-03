@@ -1,0 +1,19 @@
+review_run.py  base=<USER_HOME>/dev/satops-internship/satops-pipeline  window=2026-11-19T17:08:06Z .. 2026-11-21T17:08:06Z
+
+pass_id                                  satellite    max_el outcome   frames  reason
+METEOR-M2_3_20261120T023210Z             METEOR-M2 3    49.2 FAILED         -  no_signal_lock_or_flat_image
+METEOR-M2_3_20261120T134201Z             METEOR-M2 3    89.8 FAILED         -  capture_timeout
+METEOR-M2_3_20261121T020850Z             METEOR-M2 3    89.4 FAILED         -  no_signal_lock_or_flat_image
+METEOR-M2_3_20261121T131901Z             METEOR-M2 3    49.4 FAILED         -  no_signal_lock_or_flat_image
+METEOR-M2_4_20261119T191933Z             METEOR-M2 4    38.2 FAILED         -  no_signal_lock_or_flat_image
+METEOR-M2_4_20261121T074828Z             METEOR-M2 4    49.7 FAILED         -  no_signal_lock_or_flat_image
+
+[PASS] Coverage: 6 expected, 6 catalogued (pass list RECONSTRUCTED after the run)
+[FAIL] One outcome: METEOR-M2_4_20261119T191933Z: FAILED with no reason; METEOR-M2_3_20261120T023210Z: FAILED with no reason; METEOR-M2_3_20261120T134201Z: FAILED with no reason; METEOR-M2_3_20261121T020850Z: FAILED with no reason; METEOR-M2_4_20261121T074828Z: FAILED with no reason; METEOR-M2_3_20261121T131901Z: FAILED with no reason
+[PASS] Timing: worst +0 s (METEOR-M2_4_20261121T074828Z), tolerance 10 s, 6 passes
+[FAIL] Size: lowest ratio 0.0000 (METEOR-M2_3_20261120T134201Z), 6 passes
+[PASS] Decode: 5 decodes finished
+[FAIL] Clean state: passes/METEOR-M2_3_20261120T134201Z/raw_baseband_tmp.cs16
+[PASS] Retention: 5 passes ok at 2026-11-22T02:04:19Z
+[FAIL] Code version: 9c846d78048810f3ee10b62e157e9481043a07f4: 6 passes
+review_run.py exit code: 1

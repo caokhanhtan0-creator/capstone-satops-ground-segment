@@ -1,0 +1,178 @@
+contact_min_range=94.5..99.0 net_mb=21.77..22.81 gen_mb=48.50 deficit_min=25.69
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 3 items / 2 deselected / 1 selected
+
+capstone/integration/test_stage_components.py::test_downlink_known_answer_single_pass_and_raan45_day PASSED [100%]
+
+======================= 1 passed, 2 deselected in 0.01s ========================
+{
+  "data_type": "simulated",
+  "placeholder_params": {
+    "rate_kbps": 38.4,
+    "efficiency": 0.8,
+    "hk_generated_mb": 0.5,
+    "payload_generated_mb": 48.0,
+    "image_size_mb": 8.0,
+    "chunk_size_mb": 0.25,
+    "buffer_capacity_mb": 128.0
+  },
+  "total_usable_contact_min": 94.5,
+  "total_capacity_mb": 21.7728,
+  "total_delivered_mb": 21.7728,
+  "hk_generated_mb": 0.5,
+  "hk_delivered_mb": 0.5,
+  "hk_backlog_mb": 0.0,
+  "payload_generated_mb": 48.0,
+  "payload_delivered_mb": 21.2728,
+  "payload_backlog_mb": 26.7272,
+  "payload_dropped_mb": 0.0,
+  "dropped_images": [],
+  "completed_images": 2,
+  "partial_image_progress_mb": 5.2728,
+  "pass_breakdown": [
+    {
+      "pass_id": "PASS-001",
+      "station": "Hanoi",
+      "state": "COMPLETED",
+      "usable_time_s": 440.0,
+      "capacity_mb": 1.6896,
+      "hk_delivered_mb": 0.5,
+      "payload_delivered_mb": 1.1896,
+      "total_delivered_mb": 1.6896
+    },
+    {
+      "pass_id": "PASS-002",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 300.0,
+      "capacity_mb": 1.152,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.152,
+      "total_delivered_mb": 1.152
+    },
+    {
+      "pass_id": "PASS-003",
+      "station": "Nairobi",
+      "state": "COMPLETED",
+      "usable_time_s": 360.0,
+      "capacity_mb": 1.3824,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.3824,
+      "total_delivered_mb": 1.3824
+    },
+    {
+      "pass_id": "PASS-004",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 410.0,
+      "capacity_mb": 1.5744,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.5744,
+      "total_delivered_mb": 1.5744
+    },
+    {
+      "pass_id": "PASS-005",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 450.0,
+      "capacity_mb": 1.728,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.728,
+      "total_delivered_mb": 1.728
+    },
+    {
+      "pass_id": "PASS-006",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 440.0,
+      "capacity_mb": 1.6896,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.6896,
+      "total_delivered_mb": 1.6896
+    },
+    {
+      "pass_id": "PASS-007",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 430.0,
+      "capacity_mb": 1.6512,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.6512,
+      "total_delivered_mb": 1.6512
+    },
+    {
+      "pass_id": "PASS-008",
+      "station": "Hanoi",
+      "state": "COMPLETED",
+      "usable_time_s": 380.0,
+      "capacity_mb": 1.4592,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.4592,
+      "total_delivered_mb": 1.4592
+    },
+    {
+      "pass_id": "PASS-009",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 420.0,
+      "capacity_mb": 1.6128,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.6128,
+      "total_delivered_mb": 1.6128
+    },
+    {
+      "pass_id": "PASS-010",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 440.0,
+      "capacity_mb": 1.6896,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.6896,
+      "total_delivered_mb": 1.6896
+    },
+    {
+      "pass_id": "PASS-011",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 440.0,
+      "capacity_mb": 1.6896,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.6896,
+      "total_delivered_mb": 1.6896
+    },
+    {
+      "pass_id": "PASS-012",
+      "station": "Nairobi",
+      "state": "COMPLETED",
+      "usable_time_s": 410.0,
+      "capacity_mb": 1.5744,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.5744,
+      "total_delivered_mb": 1.5744
+    },
+    {
+      "pass_id": "PASS-013",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 420.0,
+      "capacity_mb": 1.6128,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.6128,
+      "total_delivered_mb": 1.6128
+    },
+    {
+      "pass_id": "PASS-014",
+      "station": "Svalbard",
+      "state": "COMPLETED",
+      "usable_time_s": 330.0,
+      "capacity_mb": 1.2672,
+      "hk_delivered_mb": 0.0,
+      "payload_delivered_mb": 1.2672,
+      "total_delivered_mb": 1.2672
+    }
+  ]
+}

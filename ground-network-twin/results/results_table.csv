@@ -1,0 +1,49 @@
+scenario_id,scenario_name,scenario_group,policy_id,policy_label,total_data_delivered_mb,total_data_delivered_mbit,total_delivered_value,windows_served,windows_failed,windows_cancelled,windows_rejected,polar_fleet_latency_min,iss_latency_min,oldest_undelivered_age_min,real_reservations_changed,raw_cancellations_and_rebookings,event_log_entries
+S1_normal_day,S1 Normal Day,original,P1_count_first,P1: Count First (Earliest-Finish),4963.09,39704.73,5636.6935,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S1_normal_day,S1 Normal Day,original,P2_value_first,P2: Value First (Greedy),5702.11,45616.85,6384.6485,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S1_normal_day,S1 Normal Day,original,P3_best_value,P3: Best Value (Weighted DP Static),5702.11,45616.85,6384.6485,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S1_normal_day,S1 Normal Day,original,P4a_margin_15s,P4a: Best Value + 15s Margin,5548.89,44391.15,6217.6414,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S1_normal_day,S1 Normal Day,original,P4b_margin_30s,P4b: Best Value + 30s Margin,5211.66,41693.25,5839.7539,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S1_normal_day,S1 Normal Day,original,P5_best_value_replan,P5: Best Value + Dynamic Replan,5702.11,45616.85,6384.6485,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S2_outage,S2 Station Outage,original,P1_count_first,P1: Count First (Earliest-Finish),3598.49,28787.89,4064.8185,54,16,0,0,0.0,1440.0,1440.0,0,0,267
+S2_outage,S2 Station Outage,original,P2_value_first,P2: Value First (Greedy),4145.7,33165.61,4630.5635,54,16,0,0,0.0,1440.0,1440.0,0,0,267
+S2_outage,S2 Station Outage,original,P3_best_value,P3: Best Value (Weighted DP Static),4145.7,33165.61,4630.5635,54,16,0,0,0.0,1440.0,1440.0,0,0,267
+S2_outage,S2 Station Outage,original,P4a_margin_15s,P4a: Best Value + 15s Margin,3980.04,31840.31,4442.8564,56,17,0,0,0.0,1440.0,1440.0,0,0,278
+S2_outage,S2 Station Outage,original,P4b_margin_30s,P4b: Best Value + 30s Margin,3726.35,29810.81,4159.4689,56,17,0,0,0.0,1440.0,1440.0,0,0,278
+S2_outage,S2 Station Outage,original,P5_best_value_replan,P5: Best Value + Dynamic Replan,4090.76,32726.09,4575.6235,53,0,58,0,0.0,1440.0,1440.0,43,99,389
+S3_urgent_request,S3 Urgent Request,original,P1_count_first,P1: Count First (Earliest-Finish),4963.09,39704.73,7461.3985,70,0,0,0,0.0,1440.0,1440.0,0,0,281
+S3_urgent_request,S3 Urgent Request,original,P2_value_first,P2: Value First (Greedy),5702.11,45616.85,7766.7185,70,0,0,0,0.0,1440.0,1440.0,0,0,281
+S3_urgent_request,S3 Urgent Request,original,P3_best_value,P3: Best Value (Weighted DP Static),5702.11,45616.85,7766.7185,70,0,0,0,0.0,1440.0,1440.0,0,0,281
+S3_urgent_request,S3 Urgent Request,original,P4a_margin_15s,P4a: Best Value + 15s Margin,5548.89,44391.15,7717.0114,73,0,0,0,0.0,1440.0,1440.0,0,0,293
+S3_urgent_request,S3 Urgent Request,original,P4b_margin_30s,P4b: Best Value + 30s Margin,5211.66,41693.25,7235.6239,73,0,0,0,0.0,1440.0,1440.0,0,0,293
+S3_urgent_request,S3 Urgent Request,original,P5_best_value_replan,P5: Best Value + Dynamic Replan,5577.56,44620.45,8091.5935,70,0,44,0,0.0,1440.0,1440.0,4,88,413
+S4_prediction_error,S4 Prediction Error (20 s),original,P1_count_first,P1: Count First (Earliest-Finish),4560.79,36486.33,5180.9937,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S4_prediction_error,S4 Prediction Error (20 s),original,P2_value_first,P2: Value First (Greedy),5266.96,42135.65,5897.1987,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S4_prediction_error,S4 Prediction Error (20 s),original,P3_best_value,P3: Best Value (Weighted DP Static),5266.96,42135.65,5897.1987,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S4_prediction_error,S4 Prediction Error (20 s),original,P4a_margin_15s,P4a: Best Value + 15s Margin,5436.48,43491.85,6091.6787,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S4_prediction_error,S4 Prediction Error (20 s),original,P4b_margin_30s,P4b: Best Value + 30s Margin,5211.66,41693.25,5839.7539,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S4_prediction_error,S4 Prediction Error (20 s),original,P5_best_value_replan,P5: Best Value + Dynamic Replan,5266.96,42135.65,5897.1987,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S5_combined,S5 Combined Stress,original,P1_count_first,P1: Count First (Earliest-Finish),3444.04,27552.29,4846.6639,54,16,0,0,720.0,1440.0,1440.0,0,0,268
+S5_combined,S5 Combined Stress,original,P2_value_first,P2: Value First (Greedy),3980.83,31846.61,5402.2339,54,16,0,0,720.0,1440.0,1440.0,0,0,268
+S5_combined,S5 Combined Stress,original,P3_best_value,P3: Best Value (Weighted DP Static),3980.83,31846.61,5402.2339,54,16,0,0,720.0,1440.0,1440.0,0,0,268
+S5_combined,S5 Combined Stress,original,P4a_margin_15s,P4a: Best Value + 15s Margin,3980.04,31840.31,5374.7014,56,17,0,0,720.0,1440.0,1440.0,0,0,279
+S5_combined,S5 Combined Stress,original,P4b_margin_30s,P4b: Best Value + 30s Margin,3726.35,29810.81,5018.8639,56,17,0,0,850.0,1440.0,1440.0,0,0,279
+S5_combined,S5 Combined Stress,original,P5_best_value_replan,P5: Best Value + Dynamic Replan,3927.56,31420.49,5348.9689,53,0,76,0,720.0,1440.0,1440.0,43,135,444
+S6_error_10s,S6 Prediction Error (10 s),post_review_new,P1_count_first,P1: Count First (Earliest-Finish),4761.94,38095.53,5408.8439,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S6_error_10s,S6 Prediction Error (10 s),post_review_new,P2_value_first,P2: Value First (Greedy),5484.53,43876.25,6140.9239,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S6_error_10s,S6 Prediction Error (10 s),post_review_new,P3_best_value,P3: Best Value (Weighted DP Static),5484.53,43876.25,6140.9239,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S6_error_10s,S6 Prediction Error (10 s),post_review_new,P4a_margin_15s,P4a: Best Value + 15s Margin,5548.89,44391.15,6217.6414,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S6_error_10s,S6 Prediction Error (10 s),post_review_new,P4b_margin_30s,P4b: Best Value + 30s Margin,5211.66,41693.25,5839.7539,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S6_error_10s,S6 Prediction Error (10 s),post_review_new,P5_best_value_replan,P5: Best Value + Dynamic Replan,5484.53,43876.25,6140.9239,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S7_error_30s,S7 Prediction Error (30 s),post_review_new,P1_count_first,P1: Count First (Earliest-Finish),4359.64,34877.13,4953.1439,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S7_error_30s,S7 Prediction Error (30 s),post_review_new,P2_value_first,P2: Value First (Greedy),5049.38,40395.05,5653.4739,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S7_error_30s,S7 Prediction Error (30 s),post_review_new,P3_best_value,P3: Best Value (Weighted DP Static),5049.38,40395.05,5653.4739,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S7_error_30s,S7 Prediction Error (30 s),post_review_new,P4a_margin_15s,P4a: Best Value + 15s Margin,5211.66,41693.25,5839.7539,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S7_error_30s,S7 Prediction Error (30 s),post_review_new,P4b_margin_30s,P4b: Best Value + 30s Margin,5211.66,41693.25,5839.7539,73,0,0,0,0.0,1440.0,1440.0,0,0,292
+S7_error_30s,S7 Prediction Error (30 s),post_review_new,P5_best_value_replan,P5: Best Value + Dynamic Replan,5049.38,40395.05,5653.4739,70,0,0,0,0.0,1440.0,1440.0,0,0,280
+S8_greedy_trap_pattern,S8 Greedy-Trap Window Pattern,post_review_new,P1_count_first,P1: Count First (Earliest-Finish),1084.5,8676.0,1257.75,16,0,0,0,1440.0,1440.0,1440.0,0,0,64
+S8_greedy_trap_pattern,S8 Greedy-Trap Window Pattern,post_review_new,P2_value_first,P2: Value First (Greedy),844.5,6756.0,903.75,10,0,0,0,1440.0,1440.0,1440.0,0,0,40
+S8_greedy_trap_pattern,S8 Greedy-Trap Window Pattern,post_review_new,P3_best_value,P3: Best Value (Weighted DP Static),1084.5,8676.0,1257.75,16,0,0,0,1440.0,1440.0,1440.0,0,0,64
+S8_greedy_trap_pattern,S8 Greedy-Trap Window Pattern,post_review_new,P4a_margin_15s,P4a: Best Value + 15s Margin,1021.09,8168.7,1183.9125,16,0,0,0,1440.0,1440.0,1440.0,0,0,64
+S8_greedy_trap_pattern,S8 Greedy-Trap Window Pattern,post_review_new,P4b_margin_30s,P4b: Best Value + 30s Margin,957.68,7661.4,1110.075,16,0,0,0,1440.0,1440.0,1440.0,0,0,64
+S8_greedy_trap_pattern,S8 Greedy-Trap Window Pattern,post_review_new,P5_best_value_replan,P5: Best Value + Dynamic Replan,1084.5,8676.0,1257.75,16,0,0,0,1440.0,1440.0,1440.0,0,0,64

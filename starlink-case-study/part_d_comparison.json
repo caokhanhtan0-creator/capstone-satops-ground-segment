@@ -1,0 +1,36 @@
+{
+  "session_28_source_files": [
+    "fleet-scheduling/part_b_summary.json",
+    "fleet-scheduling/part_c_results.json",
+    "fleet-scheduling/windows.csv"
+  ],
+  "session_29_source_files": [
+    "starlink-case-study/starlink_20261125T091933Z.tle",
+    "starlink-case-study/analysis_summary.json",
+    "starlink-case-study/hanoi_24h_counts.csv",
+    "starlink-case-study/hanoi_1h_handovers_10s.csv",
+    "starlink-case-study/hanoi_1h_handovers_5s.csv"
+  ],
+  "comparison": {
+    "number_of_satellites": {
+      "session_28": 5,
+      "session_29": 10590
+    },
+    "ground_stations_used": {
+      "session_28": "3 fixed stations (Hanoi, Nairobi, Svalbard)",
+      "session_29": "1 observer location measured (Hanoi; global gateway + user terminal network in operation)"
+    },
+    "contact_windows_per_day_per_satellite_at_hanoi": {
+      "session_28_above_10deg": "2 to 4 passes/day (avg 3.40)",
+      "session_29_above_25deg": "18270 total passes across 10590 sats (avg 1.73 passes/day/sat; 26-57 sats simultaneously visible)"
+    },
+    "typical_useful_time_per_satellite_at_ground_point": {
+      "session_28": "1.10 to 11.17 min per pass (median 9.62 min above 10.0 deg)",
+      "session_29": "1 to 5 min above 25.0 deg (median 3 min), while highest-elevation dwell is 10-70 s (median 30 s) at 10 s sampling (118 switches/h) and 5-65 s (median 30 s) at 5 s sampling (120 switches/h)"
+    },
+    "what_decides_scheduling": {
+      "session_28": "Pre-planned discrete pass windows per antenna (weighted_interval_dp / earliest_finish_first)",
+      "session_29": "Continuous real-time phased-array beam steering and elevation-based handover without pre-scheduled pass windows"
+    }
+  }
+}

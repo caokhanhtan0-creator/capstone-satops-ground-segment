@@ -1,0 +1,95 @@
+{
+  "read_date": "2026-11-27",
+  "claims": [
+    {
+      "id": "C1",
+      "category": "Technical (Fleet Size & Tracking Data)",
+      "claim": "Public NORAD GP orbital element data from CelesTrak lists 10,590 tracked Starlink objects in the saved snapshot as of 2026-11-25T09:19:33Z UTC.",
+      "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle",
+      "date_read": "2026-11-26",
+      "confidence": "primary data (CelesTrak file saved locally; count computed from the file)",
+      "quote": "",
+      "quote_location": "Browser shows raw TLE lines (STARLINK 1008, STARLINK 1012, etc.) with no prose sentence on the page; count 10,590 comes from local starlink_20261125T091933Z.tle."
+    },
+    {
+      "id": "C2",
+      "category": "Technical (Orbital Shells & Altitude)",
+      "claim": "Wikipedia's first-generation and second-generation tables list Starlink groups at about 53, 70 and 97.6 degrees (first generation) and 43 and 53 degrees (second generation), at roughly 530-570 km altitude.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "Group 3: \"560 km (350 mi)\" at \"97.6°\"; Group 2: \"570 km (350 mi)\" at \"70°\"; Group 1: \"550 km (340 mi)\" at \"53.05°\"; Second generation table: \"530 km (330 mi)\" at \"43°\". Sections: Constellation design and status > First generation / Second generation (table cells, not sentences). (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": ""
+    },
+    {
+      "id": "C3",
+      "category": "Technical (Minimum Elevation Angle)",
+      "claim": "A 2018 FCC filing requested a lower minimum elevation angle for user beams: 25 degrees instead of 40.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"a requested lower minimum elevation angle of beams to improve reception: 25° rather than the 40°\" - section Launches (body text); the sentence cites an FCC filing (fcc20181108a) but Cao has not opened the filing itself. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Launches (body text); the sentence cites an FCC filing (fcc20181108a) but Cao has not opened the filing itself. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    },
+    {
+      "id": "C4",
+      "category": "Technical (Electric Propulsion)",
+      "claim": "Starlink satellites use Hall-effect thrusters with krypton or argon as reaction mass for orbit raising and station keeping.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"Starlink satellites use Hall-effect thrusters with krypton or argon gas as the reaction mass\" and \"for orbit raising and station keeping\" - section Technology > Satellite hardware. The v0.9 test-satellite entry adds deorbit: \"for position adjustment on orbit, altitude maintenance, and deorbit\". (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Technology > Satellite hardware. The v0.9 test-satellite entry adds deorbit: \"for position adjustment on orbit, altitude maintenance, and deorbit\". (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    },
+    {
+      "id": "C5",
+      "category": "Technical (Optical Inter-Satellite Links)",
+      "claim": "Starlink satellites carry optical inter-satellite laser links.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"The satellites employ optical inter-satellite links and phased array beam-forming\" and \"The inter-satellite laser links were successfully tested in late 2020.\" - section Technology > Satellite hardware. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Technology > Satellite hardware. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    },
+    {
+      "id": "C6",
+      "category": "Technical (Phased-Array Antennas & Continuous Handover)",
+      "claim": "Starlink user terminals use phased-array antennas that track the satellites (no mechanical dish pointing at one satellite).",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"flat user terminals the size of a pizza box, which have phased array antennas and track the satellites\" - section Technology > User terminals. The page does not use the words 'electronic beam steering' or describe handover timing, so those parts of the older C6 wording were dropped. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Technology > User terminals. The page does not use the words 'electronic beam steering' or describe handover timing, so those parts of the older C6 wording were dropped. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    },
+    {
+      "id": "C7",
+      "category": "Operations (Low-Altitude Injection & Deorbit)",
+      "claim": "Wikipedia states SpaceX chose a low 550 km altitude because of debris concerns, and that failed satellites are expected to deorbit within five years without propulsion.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"SpaceX decided to place the satellites at a relatively low 550 km (340 mi) due to concerns associated with space debris\" - section Technology > Satellite hardware; \"failed satellites are expected to deorbit within five years without propulsion\" - section Increased risk of satellite collision. The earlier claim that launches go to a low checkout orbit was NOT found on the page and has been removed. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Increased risk of satellite collision. The earlier claim that launches go to a low checkout orbit was NOT found on the page and has been removed. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    },
+    {
+      "id": "C8",
+      "category": "Operations (Automated Collision Avoidance)",
+      "claim": "Wikipedia reports SpaceX's stated rule that its satellites maneuver when collision probability exceeds 1 in 1,000,000, and about 50,000 avoidance maneuvers in a six-month period.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"SpaceX satellites will maneuver if the probability of collision is greater than 10−6 (1 in 1,000,000 chance of collision)\" and \"Starlink satellites performed approximately 50,000 collision-avoidance maneuvers between December 1, 2023, and May 31, 2024\" - section Increased risk of satellite collision. The word 'autonomous' does not appear in the text read, so the old 'autonomous onboard' wording was dropped. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Increased risk of satellite collision. The word 'autonomous' does not appear in the text read, so the old 'autonomous onboard' wording was dropped. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    },
+    {
+      "id": "C9",
+      "category": "Incident / Failure (February 2022 Geomagnetic Storm)",
+      "claim": "49 Starlink satellites were launched on February 3, 2022; a geomagnetic storm raised drag, up to 40 were predicted lost, and 38 had reentered by February 12 while 11 raised their orbits.",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date_read": "2026-11-27",
+      "confidence": "from an encyclopedia page (secondary source)",
+      "quote": "\"On February 3, 2022, 49 satellites were launched as Starlink Group 4–7.\" / \"Predictions were that up to 40 of the 49 satellites might be lost due to drag.\" / \"After the event, 38 satellites reentered the atmosphere by February 12 while the remaining 11 were able to raise their orbits\" - section Constellation design and status > First generation. Note: 'up to 40' was a prediction; the page reports 38. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)",
+      "quote_location": "section Constellation design and status > First generation. Note: 'up to 40' was a prediction; the page reports 38. (instructor re-read 2026-11-27, Wikipedia revision oldid=1387757834; Cao must open the page himself and confirm the sentence before relying on it)"
+    }
+  ]
+}

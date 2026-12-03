@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 18 items / 15 deselected / 3 selected
+
+capstone/integration/test_run_capstone.py::test_e4_half_link_rate_preserves_housekeeping_req_o2 PASSED [ 33%]
+capstone/integration/test_integration_review_r1.py::test_8_buffer_eviction_drops_oldest_and_conserves_volume PASSED [ 66%]
+capstone/integration/test_integration_review_r1.py::test_9_chunk_size_is_recorded_but_not_modelled PASSED [100%]
+
+======================= 3 passed, 15 deselected in 0.85s =======================

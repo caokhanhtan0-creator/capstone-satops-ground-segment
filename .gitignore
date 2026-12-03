@@ -1,0 +1,15 @@
+*.cs16
+*.cf32
+*.wav
+*.raw
+*.iq
+.pytest_cache/
+__pycache__/
+.pytest_cache/
+
+# Session 19 external key protection
+~/satops-scenario-key/
+
+# AI Anomaly Assistant runtime logs and daily call cap state
+anomaly-assistant/logs/
+__pycache__/

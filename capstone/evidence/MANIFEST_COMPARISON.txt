@@ -1,0 +1,3 @@
+MANIFEST DETERMINISTIC MATCH: PASS
+Compared identical fields: run_id, data_type, seeds, outcome, failed_stage, failure_reason, and stages[*].(stage, status, output_file, detail)
+Expected differing fields: git_commit, tle_file prefix, stages[*].(started_utc, finished_utc)

@@ -1,0 +1,140 @@
+{
+ "incident_id": "INC-SEED101-LINK-001",
+ "clock": "replay (scenario time, not wall clock)",
+ "built_at_utc": "2026-10-09T03:02:00Z",
+ "newest_row_utc": "2026-10-09T03:01:00Z",
+ "data_age_s": 60,
+ "stale_limit_s": 3600,
+ "limits": {
+  "max_evidence_items": 12,
+  "max_packet_chars": 6000
+ },
+ "window": {
+  "start_utc": "2026-10-09T02:33:00Z",
+  "end_utc": "2026-10-09T03:01:00Z"
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "flag",
+   "check": "ground_chain_rule",
+   "channel": "rx_snr_db",
+   "time_utc": "2026-10-09T03:01:00Z",
+   "rule": "rx_snr_db < 6.0 AND frames_crc_fail > 0 for 10 consecutive samples",
+   "run_first_line": 174,
+   "run_last_line": 183,
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage1.csv:174-183",
+   "ref_expect": [
+    {
+     "ref": "anomaly-assistant/golden/data/seed101_stage1.csv:183",
+     "text": "2026-10-09 03:01:00"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-assistant/golden/data/seed101_stage1.csv",
+    "first_line": 155,
+    "last_line": 183
+   },
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage1.csv:155-183",
+   "channels": {
+    "rx_snr_db": {
+     "n": 29,
+     "min": 2.2216,
+     "median": 13.75819,
+     "max": 16.98679
+    }
+   },
+   "split": {
+    "column": "rx_snr_db",
+    "line": 174,
+    "time_utc": "2026-10-09T02:52:00Z",
+    "before_median": 15.01809,
+    "after_median": 3.11426,
+    "delta": -11.90383
+   }
+  },
+  {
+   "id": "E3",
+   "kind": "ground",
+   "source": {
+    "file": "anomaly-assistant/golden/data/seed101_stage1.csv",
+    "first_line": 155,
+    "last_line": 183
+   },
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage1.csv:155-183",
+   "channels": {
+    "rx_snr_db": {
+     "n": 29,
+     "min": 2.2216,
+     "median": 13.75819,
+     "max": 16.98679
+    },
+    "frames_received": {
+     "n": 29,
+     "min": 51.0,
+     "median": 60.0,
+     "max": 60.0
+    },
+    "frames_crc_fail": {
+     "n": 29,
+     "min": 0.0,
+     "median": 0.0,
+     "max": 9.0
+    }
+   }
+  },
+  {
+   "id": "E4",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-assistant/golden/data/seed101_stage1.csv",
+    "first_line": 155,
+    "last_line": 183
+   },
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage1.csv:155-183",
+   "channels": {
+    "batt_v": {
+     "n": 29,
+     "min": 12.2477,
+     "median": 12.44386,
+     "max": 12.52984
+    },
+    "bus_current_a": {
+     "n": 29,
+     "min": 1.17707,
+     "median": 1.20223,
+     "max": 1.22508
+    },
+    "attitude_rate_dps": {
+     "n": 29,
+     "min": 0.00599,
+     "median": 0.00954,
+     "max": 0.01292
+    },
+    "temp_battery_c": {
+     "n": 29,
+     "min": 9.77033,
+     "median": 10.63668,
+     "max": 12.6839
+    }
+   }
+  },
+  {
+   "id": "E5",
+   "kind": "commands",
+   "items": [],
+   "ref_expect": [],
+   "note": "no command logged inside the window"
+  }
+ ],
+ "not_available": [
+  "reaction_wheel_speeds_rpm",
+  "gyro_bias_dps",
+  "ground_station_log",
+  "satops_pipeline_pass_sidecar_for_window"
+ ]
+}

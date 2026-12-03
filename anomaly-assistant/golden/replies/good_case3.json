@@ -1,0 +1,57 @@
+{
+ "packet": "packets/case3_benign_command.json",
+ "expected": "ACCEPT",
+ "reply": {
+  "summary": "mode was STANDBY for 10 rows from 2026-10-09T06:40:00Z, and the command log shows MODE_CHANGE_STANDBY with status SUCCESS at the same time. Bus current and battery voltage show no unusual change. This looks like a commanded mode change that the mode check does not whitelist.",
+  "observations": [
+   {
+    "text": "The mode check flagged an unrecognised mode value at 2026-10-09T06:40:00Z; it raised 10 flags in this run.",
+    "evidence_ids": [
+     "E1"
+    ]
+   },
+   {
+    "text": "In the 27 rows of the window the mode was NOMINAL in 17 rows and STANDBY in 10 rows.",
+    "evidence_ids": [
+     "E2"
+    ]
+   },
+   {
+    "text": "bus_current_a stayed between 1.18848 and 1.21393 and batt_v between 11.47539 and 11.7585.",
+    "evidence_ids": [
+     "E3"
+    ]
+   },
+   {
+    "text": "MODE_CHANGE_STANDBY with status SUCCESS is logged at 2026-10-09T06:40:00Z, the same time as the first flag.",
+    "evidence_ids": [
+     "E4"
+    ]
+   }
+  ],
+  "hypotheses": [
+   {
+    "cause": "A commanded change to STANDBY that the mode check does not treat as an expected mode.",
+    "category": "commanded_or_benign",
+    "confidence": "medium",
+    "supporting_ids": [
+     "E1",
+     "E2",
+     "E4"
+    ],
+    "contradicting_ids": []
+   }
+  ],
+  "next_checks": [
+   {
+    "check": "Look in the operator plan or pass log for a planned STANDBY at that time.",
+    "why": "Confirms the command was intended, not only logged as successful.",
+    "read_only": true
+   }
+  ],
+  "unknowns": [
+   "Whether this STANDBY was planned is not in the packet.",
+   "satops_pipeline_pass_sidecar_for_window is not available."
+  ]
+ }
+}

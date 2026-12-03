@@ -1,0 +1,73 @@
+{
+  "run_id": "nominal_raan45_s11",
+  "data_type": "simulated",
+  "git_commit": "36ef6ee",
+  "tle_file": "/mnt/c/Users/HomePC/AppData/Local/Temp/claude/6003d86c7e9ec301/9edc4071-1070-4540-93c7-3433eb1680fc/scratchpad/r35/capstone/integration/out/nominal_raan45_s11/standin_tle_config.json",
+  "seeds": {
+    "raan_deg": 45.0,
+    "tle_age_hours": 6.0,
+    "telemetry_seed": 11,
+    "telemetry_normal_only": true
+  },
+  "stages": [
+    {
+      "stage": "stage1_tle",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:50Z",
+      "finished_utc": "2026-12-01T17:50:50Z",
+      "output_file": "standin_tle_config.json",
+      "detail": "tle_age=6.0h, stale=False"
+    },
+    {
+      "stage": "stage2_windows",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:50Z",
+      "finished_utc": "2026-12-01T17:50:51Z",
+      "output_file": "windows_capstone_simulated.csv",
+      "detail": "passes=14, contact_min=94.5"
+    },
+    {
+      "stage": "stage3_schedule",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:51Z",
+      "finished_utc": "2026-12-01T17:50:51Z",
+      "output_file": "schedule_simulated.json",
+      "detail": "policy=P3_best_value, served=14"
+    },
+    {
+      "stage": "stage4_twin",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:51Z",
+      "finished_utc": "2026-12-01T17:50:51Z",
+      "output_file": "twin_passes_simulated.csv",
+      "detail": "completed=14, failed=0"
+    },
+    {
+      "stage": "stage5_downlink",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:51Z",
+      "finished_utc": "2026-12-01T17:50:51Z",
+      "output_file": "downlink_queue_simulated.json",
+      "detail": "hk_delivered=0.5MB, payload_delivered=21.2728MB, backlog=26.7272MB"
+    },
+    {
+      "stage": "stage6_telemetry",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:51Z",
+      "finished_utc": "2026-12-01T17:50:51Z",
+      "output_file": "pass_PASS-001_telemetry_delivered_simulated.csv",
+      "detail": "pass_id=PASS-001, seed=11"
+    },
+    {
+      "stage": "stage7_detector_dashboard",
+      "status": "PASSED",
+      "started_utc": "2026-12-01T17:50:51Z",
+      "finished_utc": "2026-12-01T17:50:51Z",
+      "output_file": "telemetry_analysis_simulated.json",
+      "detail": "flags=0, domain=none, dashboard=success"
+    }
+  ],
+  "outcome": "PASSED",
+  "failed_stage": null,
+  "failure_reason": null
+}

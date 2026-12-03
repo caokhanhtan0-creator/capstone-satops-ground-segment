@@ -1,0 +1,25 @@
+=== E3 SVALBARD STATION OUTAGE SUMMARY (SIMULATED) ===
+outcome                : PASSED
+failed_stage           : None
+scheduled_passes       : 14
+completed_passes       : 12
+failed_passes          : 2
+usable_contact_min     : 79.67
+lost_contact_min       : 14.83
+total_capacity_mb      : 18.3552
+hk_delivered_mb        : 0.5000
+hk_backlog_mb          : 0.0000
+payload_delivered_mb   : 17.8552
+payload_backlog_mb     : 30.1448
+payload_dropped_mb     : 0.0000
+completed_images       : 2
+detector_flags         : 0
+dashboard_overall_level: success
+=== MANIFEST STAGES ===
+  stage1_tle: PASSED (tle_age=6.0h, stale=False)
+  stage2_windows: PASSED (passes=14, contact_min=94.5)
+  stage3_schedule: PASSED (policy=P3_best_value, served=14)
+  stage4_twin: PASSED (completed=12, failed=2)
+  stage5_downlink: PASSED (hk_delivered=0.5MB, payload_delivered=17.8552MB, backlog=30.1448MB)
+  stage6_telemetry: PASSED (pass_id=PASS-001, seed=11)
+  stage7_detector_dashboard: PASSED (flags=0, domain=none, dashboard=success)

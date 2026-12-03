@@ -1,0 +1,92 @@
+{
+  "reset_count": {
+    "unit": "count",
+    "nominal_low": 0,
+    "nominal_high": 50,
+    "outer_low": 0,
+    "outer_high": 200,
+    "source": "placeholder",
+    "note": "Estimated operational threshold pending official CELESTA OBC documentation."
+  },
+  "vbat_v": {
+    "unit": "V",
+    "nominal_low": 3.70,
+    "nominal_high": 4.20,
+    "outer_low": 3.20,
+    "outer_high": 4.35,
+    "source": "placeholder",
+    "note": "Estimated single-cell Li-ion voltage band. Requires verification against power subsystem ICD."
+  },
+  "uptime_s": {
+    "unit": "s",
+    "nominal_low": 0,
+    "nominal_high": 31536000,
+    "outer_low": 0,
+    "outer_high": 63072000,
+    "source": "placeholder",
+    "note": "Standard 32-bit unsigned integer counter range representing up to 1 year of continuous operation."
+  },
+  "obc_temp_c": {
+    "unit": "°C",
+    "nominal_low": -10.0,
+    "nominal_high": 45.0,
+    "outer_low": -25.0,
+    "outer_high": 60.0,
+    "source": "placeholder",
+    "note": "Standard CubeSat thermal operating band. Subject to update upon receiving thermal model datasheets."
+  },
+  "batt_v": {
+    "unit": "V",
+    "nominal_low": 11.40,
+    "nominal_high": 12.60,
+    "outer_low": 10.80,
+    "outer_high": 13.00,
+    "source": "placeholder",
+    "note": "Placeholder 3S bus battery voltage band for 500 km SSO capstone mission (DATA_CONTRACT.md)."
+  },
+  "bus_current_a": {
+    "unit": "A",
+    "nominal_low": 0.20,
+    "nominal_high": 2.50,
+    "outer_low": 0.0,
+    "outer_high": 3.50,
+    "source": "placeholder",
+    "note": "Placeholder bus current range for 500 km SSO capstone mission (DATA_CONTRACT.md)."
+  },
+  "panel_temp_c": {
+    "unit": "degC",
+    "nominal_low": -20.0,
+    "nominal_high": 60.0,
+    "outer_low": -35.0,
+    "outer_high": 75.0,
+    "source": "placeholder",
+    "note": "Placeholder solar panel temperature band for 500 km SSO capstone mission (DATA_CONTRACT.md)."
+  },
+  "bus_temp_c": {
+    "unit": "degC",
+    "nominal_low": 0.0,
+    "nominal_high": 40.0,
+    "outer_low": -10.0,
+    "outer_high": 50.0,
+    "source": "placeholder",
+    "note": "Placeholder spacecraft bus temperature band for 500 km SSO capstone mission (DATA_CONTRACT.md)."
+  },
+  "attitude_rate_dps": {
+    "unit": "deg/s",
+    "nominal_low": 0.0,
+    "nominal_high": 1.0,
+    "outer_low": 0.0,
+    "outer_high": 3.0,
+    "source": "placeholder",
+    "note": "Placeholder attitude body rate band for 500 km SSO capstone mission (DATA_CONTRACT.md)."
+  },
+  "rssi_dbm": {
+    "unit": "dBm",
+    "nominal_low": -105.0,
+    "nominal_high": -75.0,
+    "outer_low": -120.0,
+    "outer_high": -50.0,
+    "source": "placeholder",
+    "note": "Placeholder downlink RSSI band for 500 km SSO capstone mission (DATA_CONTRACT.md)."
+  }
+}

@@ -1,0 +1,117 @@
+Date (UTC): 2026-12-02T08:27:25Z
+Tag commit (git rev-parse HEAD): d50e537c4563a8b0413fb40e7b0fe0c9560b1e33
+------------------------------------------------------------
+Cloning into '/tmp/satops-v1.1-verify'...
+done.
+Note: switching to 'd50e537c4563a8b0413fb40e7b0fe0c9560b1e33'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+telemetry-dashboard/test_status.py::test_marginal_values PASSED          [ 93%]
+telemetry-dashboard/test_status.py::test_out_of_range_values PASSED      [ 94%]
+telemetry-dashboard/test_status.py::test_no_data_and_invalid_inputs PASSED [ 94%]
+telemetry-dashboard/test_status.py::test_freshness_fresh_stale_unknown PASSED [ 95%]
+telemetry-dashboard/test_status.py::test_banner_never_green_when_freshness_unknown PASSED [ 95%]
+telemetry-dashboard/test_status.py::test_banner_worst_status_wins PASSED [ 96%]
+telemetry-dashboard/test_status.py::test_app_unknown_timestamp_is_not_green PASSED [ 96%]
+telemetry-dashboard/test_status.py::test_app_fault_files_show_expected_banner PASSED [ 97%]
+telemetry-dashboard/test_status.py::test_app_integer_fields_display_their_values PASSED [ 97%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[30-FRESH] PASSED [ 98%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[1800-STALE] PASSED [ 98%]
+telemetry-dashboard/test_status.py::test_parsed_values_assertion PASSED  [ 99%]
+telemetry-dashboard/test_status.py::test_app_missing_timestamp_and_missing_column_renders_without_crash PASSED [100%]
+
+============================= 198 passed in 35.75s =============================
+{
+  "run_id": "quickstart_nominal",
+  "outcome": "PASSED",
+  "failed_stage": null,
+  "failure_reason": null,
+  "manifest_path": "/tmp/capstone_quickstart/quickstart_nominal/manifest.json"
+}
+{
+  "run_id": "quickstart_nominal",
+  "data_type": "simulated",
+  "git_commit": "d50e537",
+  "tle_file": "/tmp/capstone_quickstart/quickstart_nominal/standin_tle_config.json",
+  "seeds": {
+    "raan_deg": 45.0,
+    "tle_age_hours": 6.0,
+    "telemetry_seed": 11,
+    "telemetry_normal_only": true
+  },
+  "stages": [
+    {
+      "stage": "stage1_tle",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "standin_tle_config.json",
+      "detail": "tle_age=6.0h, stale=False"
+    },
+    {
+      "stage": "stage2_windows",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "windows_capstone_simulated.csv",
+      "detail": "passes=14, contact_min=94.5"
+    },
+    {
+      "stage": "stage3_schedule",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "schedule_simulated.json",
+      "detail": "policy=P3_best_value, served=14"
+    },
+    {
+      "stage": "stage4_twin",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "twin_passes_simulated.csv",
+      "detail": "completed=14, failed=0"
+    },
+    {
+      "stage": "stage5_downlink",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "downlink_queue_simulated.json",
+      "detail": "hk_delivered=0.5MB, payload_delivered=21.2728MB, backlog=26.7272MB"
+    },
+    {
+      "stage": "stage6_telemetry",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "pass_PASS-001_telemetry_delivered_simulated.csv",
+      "detail": "pass_id=PASS-001, seed=11"
+    },
+    {
+      "stage": "stage7_detector_dashboard",
+      "status": "PASSED",
+      "started_utc": "2026-12-02T08:28:17Z",
+      "finished_utc": "2026-12-02T08:28:17Z",
+      "output_file": "telemetry_analysis_simulated.json",
+      "detail": "flags=0, domain=none, dashboard=success"
+    }
+  ],
+  "outcome": "PASSED",
+  "failed_stage": null,
+  "failure_reason": null
+}

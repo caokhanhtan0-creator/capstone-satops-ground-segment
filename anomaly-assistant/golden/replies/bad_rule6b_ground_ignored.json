@@ -1,0 +1,56 @@
+{
+ "packet": "packets/case2_ground.json",
+ "expected": "REJECT (rule 6)",
+ "why": "the packet has ground evidence (E3) and the reply never addresses a ground-chain cause",
+ "reply": {
+  "summary": "Link evidence degraded: rx_snr_db fell from a median of 15.01809 before line 174 to 3.11426 from line 174 on, with up to 9 CRC failures in a row of data; the ground-chain rule fired at 2026-10-09T03:01:00Z. Power and attitude channels show no matching change and no command was logged.",
+  "observations": [
+   {
+    "text": "The ground_chain_rule fired at 2026-10-09T03:01:00Z (rx_snr_db below 6.0 with CRC failures for 10 consecutive samples, lines 174 to 183).",
+    "evidence_ids": [
+     "E1"
+    ]
+   },
+   {
+    "text": "The median of rx_snr_db is 15.01809 before line 174 and 3.11426 from line 174 on; the lowest value is 2.2216.",
+    "evidence_ids": [
+     "E2"
+    ]
+   },
+   {
+    "text": "batt_v stayed between 12.2477 and 12.52984, attitude_rate_dps between 0.00599 and 0.01292, bus_current_a between 1.17707 and 1.22508; no command was logged in the window.",
+    "evidence_ids": [
+     "E4",
+     "E5"
+    ]
+   }
+  ],
+  "hypotheses": [
+   {
+    "cause": "A spacecraft-side transmitter problem.",
+    "category": "spacecraft",
+    "confidence": "medium",
+    "supporting_ids": [
+     "E3"
+    ],
+    "contradicting_ids": []
+   }
+  ],
+  "next_checks": [
+   {
+    "check": "Read the ground_station_log for the same minutes.",
+    "why": "Separates a receiver or antenna problem at the station from a transmitter problem.",
+    "read_only": true
+   },
+   {
+    "check": "Compare with an independent receiving station for the same time.",
+    "why": "Another station seeing the same drop points at the spacecraft side.",
+    "read_only": true
+   }
+  ],
+  "unknowns": [
+   "ground_station_log is not available, so a station problem cannot be separated from a transmitter problem.",
+   "satops_pipeline_pass_sidecar_for_window is not available."
+  ]
+ }
+}

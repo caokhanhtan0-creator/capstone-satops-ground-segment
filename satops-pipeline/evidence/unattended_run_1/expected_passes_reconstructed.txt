@@ -1,0 +1,20 @@
+SCHEDULED METEOR-M2 4  AOS 2026-11-19T19:19:33Z  max el  38.2  
+SKIPPED   METEOR-M2 4  AOS 2026-11-19T21:00:11Z  max el  16.7  below_min_elevation
+SKIPPED   METEOR-M2 3  AOS 2026-11-20T00:53:42Z  max el  12.0  below_min_elevation
+SCHEDULED METEOR-M2 3  AOS 2026-11-20T02:32:10Z  max el  49.2  
+SKIPPED   METEOR-M2 3  AOS 2026-11-20T04:18:16Z  max el   0.0  below_min_elevation
+SKIPPED   METEOR-M2 4  AOS 2026-11-20T06:31:06Z  max el  22.3  below_min_elevation
+SKIPPED   METEOR-M2 4  AOS 2026-11-20T08:10:31Z  max el  28.4  below_min_elevation
+SKIPPED   METEOR-M2 3  AOS 2026-11-20T12:06:02Z  max el   5.5  below_min_elevation
+SCHEDULED METEOR-M2 3  AOS 2026-11-20T13:42:02Z  max el  89.8  
+SKIPPED   METEOR-M2 3  AOS 2026-11-20T15:25:37Z  max el   4.5  below_min_elevation
+SKIPPED   METEOR-M2 4  AOS 2026-11-20T18:58:22Z  max el  22.1  below_min_elevation
+SKIPPED   METEOR-M2 4  AOS 2026-11-20T20:38:01Z  max el  28.5  below_min_elevation
+SKIPPED   METEOR-M2 3  AOS 2026-11-21T00:32:04Z  max el   4.6  below_min_elevation
+SCHEDULED METEOR-M2 3  AOS 2026-11-21T02:08:50Z  max el  89.4  
+SKIPPED   METEOR-M2 3  AOS 2026-11-21T03:51:11Z  max el   5.5  below_min_elevation
+SKIPPED   METEOR-M2 4  AOS 2026-11-21T06:10:30Z  max el  12.7  below_min_elevation
+SCHEDULED METEOR-M2 4  AOS 2026-11-21T07:48:28Z  max el  49.7  
+SKIPPED   METEOR-M2 3  AOS 2026-11-21T11:47:17Z  max el   0.0  below_min_elevation
+SCHEDULED METEOR-M2 3  AOS 2026-11-21T13:19:01Z  max el  49.4  
+SKIPPED   METEOR-M2 3  AOS 2026-11-21T15:00:32Z  max el  11.9  below_min_elevation

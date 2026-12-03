@@ -1,0 +1,7 @@
+{
+  "model_id": "claude-haiku-4-5-20251001",
+  "timeout_s": 30.0,
+  "max_tokens": 2048,
+  "daily_call_cap": 10,
+  "model_selection_reason": "Pinned claude-haiku-4-5-20251001 for low-latency, low-cost structured JSON triage over bounded ~1,300-token evidence packets where deterministic Python code handles all statistics and validation."
+}

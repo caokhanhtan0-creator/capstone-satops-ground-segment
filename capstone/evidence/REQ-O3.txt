@@ -1,0 +1,3 @@
+=== REQ-O3: python capstone/evidence/check_scope_claims.py (exit code 0 = pass) ===
+0 problem(s) in capstone/CAPSTONE_SCOPE.md
+exit=0

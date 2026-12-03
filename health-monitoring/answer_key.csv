@@ -1,0 +1,7 @@
+event_id,type,start_time,end_time,channel,is_real_anomaly
+1,spike,2026-10-09 02:00:00,2026-10-09 02:00:00,bus_current_a,True
+2,step_change,2026-10-09 05:00:00,2026-10-09 07:30:00,bus_current_a,True
+3,slow_drift,2026-10-09 10:00:00,2026-10-09 14:59:00,batt_v,True
+4,flatline,2026-10-09 15:50:00,2026-10-09 18:20:00,temp_battery_c,True
+5,reset,2026-10-09 19:10:00,2026-10-09 19:40:00,"uptime_s, reset_count, mode",True
+6,commanded_change,2026-10-09 21:40:00,2026-10-09 22:10:00,mode,False

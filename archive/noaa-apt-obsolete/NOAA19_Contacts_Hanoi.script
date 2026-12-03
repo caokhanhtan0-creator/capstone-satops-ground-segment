@@ -1,0 +1,93 @@
+%
+%   NOAA19_Contacts
+%
+%   NOAA-19 propagated from a live TLE (fetched from CelesTrak),
+%   with a ground station, ContactLocator, ReportFile, and GroundTrackPlot.
+%
+%   TLE is in SupportFiles/NOAA19_TLE.txt. The Spacecraft.Id must match
+%   the TLE "line 0" name ('NOAA19') or the 5-digit catalog number (33591) -
+%   either works.
+%
+%   PLACEHOLDER: myStation is set to Hanoi, Vietnam (21.0285N, 105.8542E)
+%   as a stand-in. Replace Location1/Location2 with the actual ground
+%   location before running this with a student.
+%
+
+%----------------------------------------
+%---------- Spacecraft
+%----------------------------------------
+
+Create Spacecraft NOAA19Sat
+
+NOAA19Sat.EphemerisName = '../samples/SupportFiles/NOAA19_TLE.txt'
+NOAA19Sat.Id            = 'NOAA19'
+% NOAA19Sat.Id           = 33591 % catalog number also works
+
+%----------------------------------------
+%---------- Propagators
+%----------------------------------------
+
+Create Propagator TLEProp
+
+TLEProp.Type            = SPICESGP4
+TLEProp.InitialStepSize = 300
+
+%----------------------------------------
+%---------- GroundStations
+%----------------------------------------
+
+Create GroundStation Hanoi
+
+Hanoi.CentralBody            	= Earth
+Hanoi.StateType 		= Spherical
+Hanoi.Location1  		= 21.167      % latitude, deg N  (PLACEHOLDER - Hanoi)
+Hanoi.Location2  		= 105.8       % longitude, deg E (PLACEHOLDER - Hanoi)
+Hanoi.Location3  		= 0.006       % altitude, km
+Hanoi.MinimumElevationAngle  	= 0           % match Gpredict's 0 deg horizon
+
+%----------------------------------------
+%---------- EventLocators
+%----------------------------------------
+
+Create ContactLocator NOAA19Contacts
+
+NOAA19Contacts.Target               	= NOAA19Sat
+NOAA19Contacts.Observers            	= {Hanoi}
+NOAA19Contacts.Filename             	= 'NOAA19_Contacts.txt'
+NOAA19Contacts.InputEpochFormat     	= UTCGregorian
+NOAA19Contacts.UseEntireInterval    	= true
+NOAA19Contacts.StepSize             	= 10
+NOAA19Contacts.UseLightTimeDelay        = false
+NOAA19Contacts.UseStellarAberration     = false
+NOAA19Contacts.WriteReport              = true
+NOAA19Contacts.RunMode                  = Automatic
+
+%----------------------------------------
+%---------- Subscribers
+%----------------------------------------
+
+Create ReportFile RF
+
+RF.Filename     = 'NOAA19_Propagation.txt'
+RF.Precision    = 16
+RF.Add          = { ...
+    NOAA19Sat.UTCGregorian, NOAA19Sat.Latitude, NOAA19Sat.Longitude, NOAA19Sat.Altitude}
+
+RF.WriteHeaders = True
+RF.FixedWidth   = True
+RF.Delimiter    = ' '
+RF.ColumnWidth  = 23
+RF.WriteReport  = True
+
+Create GroundTrackPlot NOAA19GroundTrack
+
+NOAA19GroundTrack.Add = {NOAA19Sat, Hanoi}
+NOAA19GroundTrack.CentralBody     = Earth
+NOAA19GroundTrack.ShowPlot        = true
+
+%----------------------------------------
+%---------- Mission Sequence
+%----------------------------------------
+BeginMissionSequence
+
+Propagate TLEProp(NOAA19Sat) {NOAA19Sat.ElapsedDays = 3.5}

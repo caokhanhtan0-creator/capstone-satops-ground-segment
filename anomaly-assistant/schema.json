@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AnomalyAssistantReply",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "observations",
+    "hypotheses",
+    "next_checks",
+    "unknowns"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "evidence_ids"],
+        "properties": {
+          "text": { "type": "string" },
+          "evidence_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "cause",
+          "category",
+          "confidence",
+          "supporting_ids",
+          "contradicting_ids"
+        ],
+        "properties": {
+          "cause": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "spacecraft",
+              "ground_chain",
+              "data_processing",
+              "commanded_or_benign"
+            ]
+          },
+          "confidence": {
+            "type": "string",
+            "enum": ["low", "medium", "high"]
+          },
+          "supporting_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "contradicting_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "next_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check", "why", "read_only"],
+        "properties": {
+          "check": { "type": "string" },
+          "why": { "type": "string" },
+          "read_only": { "type": "boolean" }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

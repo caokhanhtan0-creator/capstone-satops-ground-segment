@@ -1,0 +1,106 @@
+{
+ "incident_id": "INC-SEED101-MODE-001",
+ "clock": "replay (scenario time, not wall clock)",
+ "built_at_utc": "2026-10-09T07:01:00Z",
+ "newest_row_utc": "2026-10-09T07:00:00Z",
+ "data_age_s": 60,
+ "stale_limit_s": 3600,
+ "limits": {
+  "max_evidence_items": 12,
+  "max_packet_chars": 6000
+ },
+ "window": {
+  "start_utc": "2026-10-09T06:34:00Z",
+  "end_utc": "2026-10-09T07:00:00Z"
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "flag",
+   "check": "flag_rule",
+   "channel": "mode",
+   "time_utc": "2026-10-09T06:40:00Z",
+   "severity": "MARGINAL",
+   "detector_reason": "Unrecognised mode value 'STANDBY'",
+   "flags_in_run": 10,
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage2.csv:42",
+   "ref_expect": [
+    {
+     "ref": "anomaly-assistant/golden/data/seed101_stage2.csv:42",
+     "text": "STANDBY"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-assistant/golden/data/seed101_stage2.csv",
+    "first_line": 36,
+    "last_line": 62
+   },
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage2.csv:36-62",
+   "channels": {
+    "mode": {
+     "counts": {
+      "NOMINAL": 17,
+      "STANDBY": 10
+     }
+    },
+    "uptime_s": {
+     "n": 27,
+     "min": 23640.0,
+     "median": 24420.0,
+     "max": 25200.0
+    }
+   }
+  },
+  {
+   "id": "E3",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-assistant/golden/data/seed101_stage2.csv",
+    "first_line": 36,
+    "last_line": 62
+   },
+   "source_ref": "anomaly-assistant/golden/data/seed101_stage2.csv:36-62",
+   "channels": {
+    "bus_current_a": {
+     "n": 27,
+     "min": 1.18848,
+     "median": 1.19941,
+     "max": 1.21393
+    },
+    "batt_v": {
+     "n": 27,
+     "min": 11.47539,
+     "median": 11.56902,
+     "max": 11.7585
+    }
+   }
+  },
+  {
+   "id": "E4",
+   "kind": "commands",
+   "items": [
+    {
+     "time_utc": "2026-10-09T06:40:00Z",
+     "command": "MODE_CHANGE_STANDBY",
+     "status": "SUCCESS",
+     "source_ref": "anomaly-assistant/golden/data/seed101_command_log_stage2.csv:2"
+    }
+   ],
+   "ref_expect": [
+    {
+     "ref": "anomaly-assistant/golden/data/seed101_command_log_stage2.csv:2",
+     "text": "MODE_CHANGE_STANDBY"
+    }
+   ],
+   "note": "commands logged inside the window"
+  }
+ ],
+ "not_available": [
+  "satops_pipeline_pass_sidecar_for_window",
+  "link channels (rx_snr_db, frames_*): not included, separate incident"
+ ]
+}

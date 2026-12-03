@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.13, pytest-9.2.0, pluggy-1.7.0 -- /tmp/satops-partA-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /tmp/satops-partA-clone
+plugins: anyio-4.16.0
+collecting ... collected 14 items / 10 deselected / 4 selected
+
+telemetry-dashboard/test_status.py::test_freshness_fresh_stale_unknown PASSED [ 25%]
+telemetry-dashboard/test_status.py::test_banner_never_green_when_freshness_unknown PASSED [ 50%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[30-FRESH] PASSED [ 75%]
+telemetry-dashboard/test_status.py::test_app_freshness_built_at_test_time[1800-STALE] PASSED [100%]
+
+======================= 4 passed, 10 deselected in 0.59s =======================

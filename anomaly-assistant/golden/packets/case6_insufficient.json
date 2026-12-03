@@ -1,0 +1,53 @@
+{
+ "incident_id": "INC-STAGE1-THIN-001",
+ "clock": "replay (scenario time, not wall clock)",
+ "built_at_utc": "2026-10-09T01:41:00Z",
+ "newest_row_utc": "2026-10-09T01:40:00Z",
+ "data_age_s": 60,
+ "stale_limit_s": 3600,
+ "limits": {
+  "max_evidence_items": 12,
+  "max_packet_chars": 6000
+ },
+ "window": {
+  "start_utc": "2026-10-09T01:38:00Z",
+  "end_utc": "2026-10-09T01:40:00Z"
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "kind": "flag",
+   "check": "large_residual",
+   "channel": "batt_v",
+   "time_utc": "2026-10-09T01:38:00Z",
+   "severity": "OUT_OF_RANGE",
+   "detector_reason": "Immediate spike detected: Residual Z-Score 198.90 > 10.0",
+   "source_ref": "anomaly-scenario/stages/stage1.csv: row at 2026-10-09 01:38:00"
+  },
+  {
+   "id": "E2",
+   "kind": "stat",
+   "source": {
+    "file": "anomaly-scenario/stages/stage1.csv",
+    "first_line": 100,
+    "last_line": 102
+   },
+   "source_ref": "anomaly-scenario/stages/stage1.csv:100-102",
+   "channels": {
+    "batt_v": {
+     "n": 3,
+     "min": 11.81882,
+     "median": 11.86822,
+     "max": 11.91151
+    }
+   }
+  }
+ ],
+ "not_available": [
+  "other channels",
+  "command log",
+  "link evidence",
+  "orbit/eclipse context",
+  "baseline provenance"
+ ]
+}

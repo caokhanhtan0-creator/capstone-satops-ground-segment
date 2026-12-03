@@ -1,0 +1,3 @@
+SPOT-CHECK 01_empty.csv: PASS (exceptions=0, success=0, warning=1, error=1)
+SPOT-CHECK 02_single_bad_row.csv: PASS (exceptions=0, success=0, warning=1, error=1)
+SPOT-CHECK 03_missing_col.csv: PASS (exceptions=0, success=0, warning=1, error=0)

@@ -1,0 +1,55 @@
+{
+ "packet": "packets/case4_missing_data.json",
+ "expected": "ACCEPT",
+ "reply": {
+  "summary": "The attitude check returned NO_DATA because attitude_rate_dps is missing, so nothing can be said about attitude. Bus current stayed between 1.18502 and 1.21879, the link shows 0 CRC failures, and the only command was a NO_OP.",
+  "observations": [
+   {
+    "text": "The detector status for attitude_rate_dps is NO_DATA: the column is not in the file.",
+    "evidence_ids": [
+     "E1"
+    ]
+   },
+   {
+    "text": "bus_current_a stayed between 1.18502 and 1.21879 and batt_v between 11.49 and 11.91151 over 29 rows.",
+    "evidence_ids": [
+     "E2"
+    ]
+   },
+   {
+    "text": "The only command was NO_OP with status SUCCESS at 2026-10-09T01:40:00Z.",
+    "evidence_ids": [
+     "E3"
+    ]
+   },
+   {
+    "text": "Link evidence over 29 rows: rx_snr_db from 13.51497 to 16.50168 and frames_crc_fail 0 in every row.",
+    "evidence_ids": [
+     "E4"
+    ]
+   }
+  ],
+  "hypotheses": [
+   {
+    "cause": "A link problem.",
+    "category": "ground_chain",
+    "confidence": "low",
+    "supporting_ids": [],
+    "contradicting_ids": [
+     "E4"
+    ]
+   }
+  ],
+  "next_checks": [
+   {
+    "check": "Open the header of the source file and the parser output to find out why attitude_rate_dps is missing.",
+    "why": "Tells a missing channel from a parsing problem.",
+    "read_only": true
+   }
+  ],
+  "unknowns": [
+   "attitude_rate_dps is not available, so no statement about attitude can be made.",
+   "reaction_wheel_speeds_rpm and gyro_bias_dps are not available."
+  ]
+ }
+}

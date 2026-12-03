@@ -1,0 +1,59 @@
+{
+  "window_start_utc": "2026-11-25T00:00:00Z",
+  "window_end_utc": "2026-11-26T00:00:00Z",
+  "elevation_mask_deg": 10.0,
+  "boundary_rule": "Keep passes with AOS in [window_start_utc, window_end_utc); allow LOS up to +30 min past window_end_utc.",
+  "total_windows": 83,
+  "satellites": {
+    "METEOR-M2 3": {
+      "passes_by_station": {
+        "Hanoi": 2,
+        "Nairobi": 3,
+        "Svalbard": 14
+      },
+      "total_passes": 19,
+      "total_contact_minutes": 158.64,
+      "longest_gap_minutes_3_stations": 116.07
+    },
+    "METEOR-M2 4": {
+      "passes_by_station": {
+        "Hanoi": 4,
+        "Nairobi": 3,
+        "Svalbard": 13
+      },
+      "total_passes": 20,
+      "total_contact_minutes": 175.55,
+      "longest_gap_minutes_3_stations": 117.7
+    },
+    "NOAA 19": {
+      "passes_by_station": {
+        "Hanoi": 4,
+        "Nairobi": 3,
+        "Svalbard": 12
+      },
+      "total_passes": 19,
+      "total_contact_minutes": 177.42,
+      "longest_gap_minutes_3_stations": 116.8
+    },
+    "NOAA 20 (JPSS-1)": {
+      "passes_by_station": {
+        "Hanoi": 4,
+        "Nairobi": 3,
+        "Svalbard": 13
+      },
+      "total_passes": 20,
+      "total_contact_minutes": 173.65,
+      "longest_gap_minutes_3_stations": 119.05
+    },
+    "ISS (ZARYA)": {
+      "passes_by_station": {
+        "Hanoi": 3,
+        "Nairobi": 2,
+        "Svalbard": 0
+      },
+      "total_passes": 5,
+      "total_contact_minutes": 28.82,
+      "longest_gap_minutes_3_stations": 310.82
+    }
+  }
+}

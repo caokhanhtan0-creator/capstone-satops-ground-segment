@@ -1,0 +1,16 @@
+# Ignore real configuration (only track config.example.json)
+config/config.json
+# Ignore dynamic state files
+state/*
+!state/.gitkeep
+# Ignore heavy log files
+logs/*
+!logs/.gitkeep
+# Ignore pass output and heavy IQ files
+passes/*
+!passes/.gitkeep
+# Python artifacts
+__pycache__/
+*.pyc
+# live catalogue only; evidence/*/catalogue.jsonl copies must stay committable
+/catalogue.jsonl

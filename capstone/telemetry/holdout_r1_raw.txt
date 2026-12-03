@@ -1,0 +1,14 @@
+holdout_301    ground_link_crc_drop       detected=yes          lat=60    false_alarms=0 
+holdout_302    benign_mode_change         detected=n/a (decoy)  lat=      false_alarms=0 
+holdout_303    corrupted_frame_burst      detected=yes          lat=60    false_alarms=0 
+holdout_304    battery_voltage_sag        detected=yes          lat=60    false_alarms=0 
+holdout_305    slow_drift                 detected=yes          lat=360   false_alarms=0 
+holdout_306    flatline_or_counter_stall  detected=yes          lat=180   false_alarms=0 
+holdout_307    ground_link_crc_drop       detected=yes          lat=60    false_alarms=0 
+holdout_308    benign_mode_change         detected=n/a (decoy)  lat=      false_alarms=0 
+holdout_309    corrupted_frame_burst      detected=yes          lat=60    false_alarms=0 
+holdout_310    battery_voltage_sag        detected=yes          lat=60    false_alarms=0 
+holdout_311    slow_drift                 detected=yes          lat=360   false_alarms=0 
+holdout_312    flatline_or_counter_stall  detected=yes          lat=180   false_alarms=0 
+
+REQ-A1/REQ-A2: PASS
